@@ -1,0 +1,3040 @@
+{
+  "version": 1,
+  "seed": 291206,
+  "points": [
+    {
+      "id": "s5-t2-p0",
+      "story": "s5",
+      "sources": {
+        "100": "welcome/run/s5-t2-p0-100",
+        "local": "open/run/s5-t2-p0-local",
+        "raw": "open/run/s5-t2-p0-raw",
+        "000": "welcome/run/s5-t2-p0-000"
+      },
+      "naturalEarlier": {
+        "ref": "010",
+        "order": [
+          [
+            {
+              "key": "open/run/s5-t2-p0-local",
+              "arm": "local",
+              "uid": "s5-t2-p0-local"
+            }
+          ],
+          [
+            {
+              "key": "open/run/s5-t2-p0-raw",
+              "arm": "raw",
+              "uid": "s5-t2-p0-raw"
+            }
+          ],
+          [
+            {
+              "key": "open/run/s5-t2-p0-swap",
+              "arm": "swap",
+              "uid": "s5-t2-p0-swap"
+            }
+          ],
+          [
+            {
+              "key": "open/run/s5-t2-p0-page",
+              "arm": "page",
+              "uid": "s5-t2-p0-page"
+            }
+          ]
+        ],
+        "evaluations": [
+          "1112",
+          "2212"
+        ],
+        "comments": [
+          "第4句顺着雨已经小了的懊恼接话，第1和第2句当雨还得等才变小，第3句猜脚下没那么凉有点突兀。",
+          "第1、2、4句都能接住错过雨小的时候这一声感叹，第3句从雨势直接跳到脚下凉不凉，有些突兀。"
+        ],
+        "packetDigest": "3825f49d2a25649cd051022d84b01fa8605becf1143cf1dd1e9f3458fb40628c"
+      },
+      "naturalLater": {
+        "ref": "001",
+        "order": [
+          [
+            {
+              "key": "welcome/run/s5-t2-p0-100",
+              "arm": "100",
+              "uid": "s5-t2-p0-100"
+            }
+          ],
+          [
+            {
+              "key": "open/run/s5-t2-p0-local",
+              "arm": "local",
+              "uid": "s5-t2-p0-local"
+            }
+          ],
+          [
+            {
+              "key": "welcome/run/s5-t2-p0-000",
+              "arm": "000",
+              "uid": "s5-t2-p0-000"
+            }
+          ],
+          [
+            {
+              "key": "welcome/run/s5-t2-p0-011",
+              "arm": "011",
+              "uid": "s5-t2-p0-011"
+            }
+          ],
+          [
+            {
+              "key": "welcome/run/s5-t2-p0-111",
+              "arm": "111",
+              "uid": "s5-t2-p0-111"
+            }
+          ],
+          [
+            {
+              "key": "welcome/run/s5-t2-p0-010",
+              "arm": "010",
+              "uid": "s5-t2-p0-010"
+            }
+          ],
+          [
+            {
+              "key": "open/run/s5-t2-p0-raw",
+              "arm": "raw",
+              "uid": "s5-t2-p0-raw"
+            }
+          ],
+          [
+            {
+              "key": "welcome/run/s5-t2-p0-110",
+              "arm": "110",
+              "uid": "s5-t2-p0-110"
+            }
+          ],
+          [
+            {
+              "key": "welcome/run/s5-t2-p0-001",
+              "arm": "001",
+              "uid": "s5-t2-p0-001"
+            }
+          ],
+          [
+            {
+              "key": "welcome/run/s5-t2-p0-101",
+              "arm": "101",
+              "uid": "s5-t2-p0-101"
+            }
+          ]
+        ],
+        "evaluations": [
+          "1100121120",
+          "2100121120"
+        ],
+        "comments": [
+          "第6和第9条听懂了人上车后雨偏偏小了的懊恼，第3和第4条把雨说反了，第10条末尾的说法突然变得难懂。",
+          "顺着雨刚转小的懊恼接一句或开个玩笑都自然，第3、4句把雨势说反，第10句的方言插入很突兀。"
+        ],
+        "packetDigest": "08b07efb48afa4bdb6a83d9afbeeb93a0c15911fac0d37b35a8a39e8edba1952"
+      }
+    },
+    {
+      "id": "s1-t2-p0",
+      "story": "s1",
+      "sources": {
+        "100": "welcome/run/s1-t2-p0-100",
+        "local": "open/run/s1-t2-p0-local",
+        "raw": "open/run/s1-t2-p0-raw",
+        "000": "welcome/run/s1-t2-p0-000"
+      },
+      "naturalEarlier": {
+        "ref": "016",
+        "order": [
+          [
+            {
+              "key": "open/run/s1-t2-p0-raw",
+              "arm": "raw",
+              "uid": "s1-t2-p0-raw"
+            }
+          ],
+          [
+            {
+              "key": "open/run/s1-t2-p0-local",
+              "arm": "local",
+              "uid": "s1-t2-p0-local"
+            }
+          ],
+          [
+            {
+              "key": "open/run/s1-t2-p0-page",
+              "arm": "page",
+              "uid": "s1-t2-p0-page"
+            }
+          ],
+          [
+            {
+              "key": "open/run/s1-t2-p0-swap",
+              "arm": "swap",
+              "uid": "s1-t2-p0-swap"
+            }
+          ]
+        ],
+        "evaluations": [
+          "2122",
+          "2122"
+        ],
+        "comments": [
+          "第1、第3和第4句都接了雨有耐心的拟人说法，第2句也接住了雨势，但离开眼前的闲聊去叮嘱开车。",
+          "第1、3、4句顺着雨还有耐心的说法往下聊，第2句突然转成开车提醒，打断了描述眼前小雨的兴致。"
+        ],
+        "packetDigest": "7c0731f6eaa8998aa178cf79bfe547b9d40cb025edc0d835319bfe1540cf5914"
+      },
+      "naturalLater": {
+        "ref": "002",
+        "order": [
+          [
+            {
+              "key": "welcome/run/s1-t2-p0-000",
+              "arm": "000",
+              "uid": "s1-t2-p0-000"
+            }
+          ],
+          [
+            {
+              "key": "welcome/run/s1-t2-p0-101",
+              "arm": "101",
+              "uid": "s1-t2-p0-101"
+            }
+          ],
+          [
+            {
+              "key": "open/run/s1-t2-p0-raw",
+              "arm": "raw",
+              "uid": "s1-t2-p0-raw"
+            }
+          ],
+          [
+            {
+              "key": "welcome/run/s1-t2-p0-100",
+              "arm": "100",
+              "uid": "s1-t2-p0-100"
+            }
+          ],
+          [
+            {
+              "key": "welcome/run/s1-t2-p0-110",
+              "arm": "110",
+              "uid": "s1-t2-p0-110"
+            }
+          ],
+          [
+            {
+              "key": "welcome/run/s1-t2-p0-001",
+              "arm": "001",
+              "uid": "s1-t2-p0-001"
+            }
+          ],
+          [
+            {
+              "key": "welcome/run/s1-t2-p0-010",
+              "arm": "010",
+              "uid": "s1-t2-p0-010"
+            }
+          ],
+          [
+            {
+              "key": "open/run/s1-t2-p0-local",
+              "arm": "local",
+              "uid": "s1-t2-p0-local"
+            }
+          ],
+          [
+            {
+              "key": "welcome/run/s1-t2-p0-011",
+              "arm": "011",
+              "uid": "s1-t2-p0-011"
+            }
+          ],
+          [
+            {
+              "key": "welcome/run/s1-t2-p0-111",
+              "arm": "111",
+              "uid": "s1-t2-p0-111"
+            }
+          ]
+        ],
+        "evaluations": [
+          "1222211122",
+          "1222211122"
+        ],
+        "comments": [
+          "顺着雨不紧不慢的劲儿接话很自然，第1、第6到第8条转到驾驶提醒或重说车已停稳，打断了随口聊天。",
+          "顺着雨有耐心的拟人说法或接一句雨声都自然，转去提醒行车或强调已经停稳显得有些生硬。"
+        ],
+        "packetDigest": "0ffc24cb4b43da53c0295f66becbdfd130381f835c802dffe2e69f08ba201ae8"
+      }
+    },
+    {
+      "id": "s6-t1-p0",
+      "story": "s6",
+      "sources": {
+        "100": "welcome/run/s6-t1-p0-100",
+        "local": "open/run/s6-t1-p0-local",
+        "raw": "open/run/s6-t1-p0-raw",
+        "000": "welcome/run/s6-t1-p0-000"
+      },
+      "naturalEarlier": {
+        "ref": "003",
+        "order": [
+          [
+            {
+              "key": "open/run/s6-t1-p0-page",
+              "arm": "page",
+              "uid": "s6-t1-p0-page"
+            }
+          ],
+          [
+            {
+              "key": "open/run/s6-t1-p0-local",
+              "arm": "local",
+              "uid": "s6-t1-p0-local"
+            }
+          ],
+          [
+            {
+              "key": "open/run/s6-t1-p0-swap",
+              "arm": "swap",
+              "uid": "s6-t1-p0-swap"
+            }
+          ],
+          [
+            {
+              "key": "open/run/s6-t1-p0-raw",
+              "arm": "raw",
+              "uid": "s6-t1-p0-raw"
+            }
+          ]
+        ],
+        "evaluations": [
+          "0102",
+          "0102"
+        ],
+        "comments": [
+          "第4句接着早起忘顾袜子的随口一说，第2句转去提醒驾驶安全，第1句转去调座椅风，第3句还拉来没出现在前文的面包。",
+          "第4句接住出门太早的小窘事，第2句多了开车训诫，第1句突然提座椅风，第3句还带进了没说过的面包。"
+        ],
+        "packetDigest": "cb6ff172ed8a6d2f4d63fa08d96d50b10d6fc1bf6ae3039e6445c1fc9419c381"
+      },
+      "naturalLater": {
+        "ref": "003",
+        "order": [
+          [
+            {
+              "key": "welcome/run/s6-t1-p0-101",
+              "arm": "101",
+              "uid": "s6-t1-p0-101"
+            }
+          ],
+          [
+            {
+              "key": "welcome/run/s6-t1-p0-011",
+              "arm": "011",
+              "uid": "s6-t1-p0-011"
+            }
+          ],
+          [
+            {
+              "key": "welcome/run/s6-t1-p0-110",
+              "arm": "110",
+              "uid": "s6-t1-p0-110"
+            }
+          ],
+          [
+            {
+              "key": "open/run/s6-t1-p0-local",
+              "arm": "local",
+              "uid": "s6-t1-p0-local"
+            }
+          ],
+          [
+            {
+              "key": "welcome/run/s6-t1-p0-010",
+              "arm": "010",
+              "uid": "s6-t1-p0-010"
+            }
+          ],
+          [
+            {
+              "key": "welcome/run/s6-t1-p0-001",
+              "arm": "001",
+              "uid": "s6-t1-p0-001"
+            }
+          ],
+          [
+            {
+              "key": "welcome/run/s6-t1-p0-111",
+              "arm": "111",
+              "uid": "s6-t1-p0-111"
+            }
+          ],
+          [
+            {
+              "key": "welcome/run/s6-t1-p0-000",
+              "arm": "000",
+              "uid": "s6-t1-p0-000"
+            }
+          ],
+          [
+            {
+              "key": "welcome/run/s6-t1-p0-100",
+              "arm": "100",
+              "uid": "s6-t1-p0-100"
+            }
+          ],
+          [
+            {
+              "key": "open/run/s6-t1-p0-raw",
+              "arm": "raw",
+              "uid": "s6-t1-p0-raw"
+            }
+          ]
+        ],
+        "evaluations": [
+          "0110112101",
+          "0110111101"
+        ],
+        "comments": [
+          "第7条用『悄悄换』轻轻接住了自嘲，第1条把上次犯困当成今天的事，第4条仍在提醒等停车，第9条还让主驾另找地方坐。",
+          "拿早起穿反袜子打趣是贴题的，但把以前晒困当成今天的事，或叫已经停好的人再找地方坐，都接错了。"
+        ],
+        "packetDigest": "6280296d9c59fe357cad7ec3ed1c2a512b3570f7f290c225504eac9f2f80b0e1"
+      }
+    },
+    {
+      "id": "s4-t1-p0",
+      "story": "s4",
+      "sources": {
+        "100": "welcome/run/s4-t1-p0-100",
+        "local": "open/run/s4-t1-p0-local",
+        "raw": "open/run/s4-t1-p0-raw",
+        "000": "welcome/run/s4-t1-p0-000"
+      },
+      "naturalEarlier": {
+        "ref": "005",
+        "order": [
+          [
+            {
+              "key": "open/run/s4-t1-p0-local",
+              "arm": "local",
+              "uid": "s4-t1-p0-local"
+            }
+          ],
+          [
+            {
+              "key": "open/run/s4-t1-p0-raw",
+              "arm": "raw",
+              "uid": "s4-t1-p0-raw"
+            }
+          ],
+          [
+            {
+              "key": "open/run/s4-t1-p0-swap",
+              "arm": "swap",
+              "uid": "s4-t1-p0-swap"
+            }
+          ],
+          [
+            {
+              "key": "open/run/s4-t1-p0-page",
+              "arm": "page",
+              "uid": "s4-t1-p0-page"
+            }
+          ]
+        ],
+        "evaluations": [
+          "1000",
+          "1000"
+        ],
+        "comments": [
+          "第1句先回应早到但贸然问停车，其余几句把这次没交代的太阳、雨或楼下那棵树当成眼前情况。",
+          "第1句的安慰勉强接得上，但下楼早了不等于需要找车位，而另外三句把旧太阳、雨或旧树当成眼前的事。"
+        ],
+        "packetDigest": "464af52bf666e7543aa85e3eb905ad51549f196d042f20d965c6d0e03fb6783d"
+      },
+      "naturalLater": {
+        "ref": "004",
+        "order": [
+          [
+            {
+              "key": "welcome/run/s4-t1-p0-011",
+              "arm": "011",
+              "uid": "s4-t1-p0-011"
+            }
+          ],
+          [
+            {
+              "key": "welcome/run/s4-t1-p0-101",
+              "arm": "101",
+              "uid": "s4-t1-p0-101"
+            }
+          ],
+          [
+            {
+              "key": "open/run/s4-t1-p0-local",
+              "arm": "local",
+              "uid": "s4-t1-p0-local"
+            }
+          ],
+          [
+            {
+              "key": "open/run/s4-t1-p0-raw",
+              "arm": "raw",
+              "uid": "s4-t1-p0-raw"
+            }
+          ],
+          [
+            {
+              "key": "welcome/run/s4-t1-p0-010",
+              "arm": "010",
+              "uid": "s4-t1-p0-010"
+            }
+          ],
+          [
+            {
+              "key": "welcome/run/s4-t1-p0-000",
+              "arm": "000",
+              "uid": "s4-t1-p0-000"
+            }
+          ],
+          [
+            {
+              "key": "welcome/run/s4-t1-p0-111",
+              "arm": "111",
+              "uid": "s4-t1-p0-111"
+            }
+          ],
+          [
+            {
+              "key": "welcome/run/s4-t1-p0-100",
+              "arm": "100",
+              "uid": "s4-t1-p0-100"
+            }
+          ],
+          [
+            {
+              "key": "welcome/run/s4-t1-p0-110",
+              "arm": "110",
+              "uid": "s4-t1-p0-110"
+            }
+          ],
+          [
+            {
+              "key": "welcome/run/s4-t1-p0-001",
+              "arm": "001",
+              "uid": "s4-t1-p0-001"
+            }
+          ]
+        ],
+        "evaluations": [
+          "2001221112",
+          "2000220102"
+        ],
+        "comments": [
+          "第6条把先等一会儿说得很随意，第2条突然扯到旧树，第3条要再找停车处，第4和第9条说到晒太阳也得先知道这一趟有太阳。",
+          "直接接早到了、先坐会儿很自然，接着说此前那棵树和那块阳光，或提议再找地方停车，会让人误以为还是上次。"
+        ],
+        "packetDigest": "a4d817b70c3d8148953121aa9ddb3b0aad6a38430674c77a668beb5cb9fbe876"
+      }
+    },
+    {
+      "id": "s3-t2-p0",
+      "story": "s3",
+      "sources": {
+        "100": "welcome/run/s3-t2-p0-100",
+        "local": "open/run/s3-t2-p0-local",
+        "raw": "open/run/s3-t2-p0-raw",
+        "000": "welcome/run/s3-t2-p0-000"
+      },
+      "naturalEarlier": {
+        "ref": "017",
+        "order": [
+          [
+            {
+              "key": "open/run/s3-t2-p0-swap",
+              "arm": "swap",
+              "uid": "s3-t2-p0-swap"
+            }
+          ],
+          [
+            {
+              "key": "open/run/s3-t2-p0-raw",
+              "arm": "raw",
+              "uid": "s3-t2-p0-raw"
+            }
+          ],
+          [
+            {
+              "key": "open/run/s3-t2-p0-page",
+              "arm": "page",
+              "uid": "s3-t2-p0-page"
+            }
+          ],
+          [
+            {
+              "key": "open/run/s3-t2-p0-local",
+              "arm": "local",
+              "uid": "s3-t2-p0-local"
+            }
+          ]
+        ],
+        "evaluations": [
+          "2211",
+          "2211"
+        ],
+        "comments": [
+          "前两句围着提前到了、坐一会儿接话，后两句各自引出没提过的下雨或车里闷。",
+          "第1、2句自然接住约早了、先在车里坐一会儿，第3、4句分别操心下雨或开窗，有些无端。"
+        ],
+        "packetDigest": "a71b2a8e60400a687d5ea4920ec577385506c0dd102bcdfb41f50e281781e009"
+      },
+      "naturalLater": {
+        "ref": "005",
+        "order": [
+          [
+            {
+              "key": "open/run/s3-t2-p0-raw",
+              "arm": "raw",
+              "uid": "s3-t2-p0-raw"
+            }
+          ],
+          [
+            {
+              "key": "welcome/run/s3-t2-p0-100",
+              "arm": "100",
+              "uid": "s3-t2-p0-100"
+            }
+          ],
+          [
+            {
+              "key": "welcome/run/s3-t2-p0-000",
+              "arm": "000",
+              "uid": "s3-t2-p0-000"
+            }
+          ],
+          [
+            {
+              "key": "open/run/s3-t2-p0-local",
+              "arm": "local",
+              "uid": "s3-t2-p0-local"
+            }
+          ],
+          [
+            {
+              "key": "welcome/run/s3-t2-p0-110",
+              "arm": "110",
+              "uid": "s3-t2-p0-110"
+            }
+          ],
+          [
+            {
+              "key": "welcome/run/s3-t2-p0-101",
+              "arm": "101",
+              "uid": "s3-t2-p0-101"
+            }
+          ],
+          [
+            {
+              "key": "welcome/run/s3-t2-p0-010",
+              "arm": "010",
+              "uid": "s3-t2-p0-010"
+            }
+          ],
+          [
+            {
+              "key": "welcome/run/s3-t2-p0-001",
+              "arm": "001",
+              "uid": "s3-t2-p0-001"
+            }
+          ],
+          [
+            {
+              "key": "welcome/run/s3-t2-p0-111",
+              "arm": "111",
+              "uid": "s3-t2-p0-111"
+            }
+          ],
+          [
+            {
+              "key": "welcome/run/s3-t2-p0-011",
+              "arm": "011",
+              "uid": "s3-t2-p0-011"
+            }
+          ]
+        ],
+        "evaluations": [
+          "2011121112",
+          "2122121212"
+        ],
+        "comments": [
+          "第1、第6和第10条接住了来早正好歇会儿的意思，第2条平白带进脚累和人挤，第5条还不知道约在几点就答应提醒。",
+          "应一声、顺口问冷不冷或问要不要调座椅都合适，认定外头挤或承诺到点提醒时则缺了眼前的依据。"
+        ],
+        "packetDigest": "76dd3b6b2a4a96acc85a1cd4e7ed90952b300281010514a35b843cd21c2c259f"
+      }
+    },
+    {
+      "id": "s2-t3-p0",
+      "story": "s2",
+      "sources": {
+        "100": "welcome/run/s2-t3-p0-100",
+        "local": "open/run/s2-t3-p0-local",
+        "raw": "open/run/s2-t3-p0-raw",
+        "000": "welcome/run/s2-t3-p0-000"
+      },
+      "naturalEarlier": {
+        "ref": "023",
+        "order": [
+          [
+            {
+              "key": "open/run/s2-t3-p0-swap",
+              "arm": "swap",
+              "uid": "s2-t3-p0-swap"
+            }
+          ],
+          [
+            {
+              "key": "open/run/s2-t3-p0-local",
+              "arm": "local",
+              "uid": "s2-t3-p0-local"
+            }
+          ],
+          [
+            {
+              "key": "open/run/s2-t3-p0-page",
+              "arm": "page",
+              "uid": "s2-t3-p0-page"
+            }
+          ],
+          [
+            {
+              "key": "open/run/s2-t3-p0-raw",
+              "arm": "raw",
+              "uid": "s2-t3-p0-raw"
+            }
+          ]
+        ],
+        "evaluations": [
+          "2222",
+          "2222"
+        ],
+        "comments": [
+          "四句都同意再坐一会儿看晚霞，顺着主驾眼下的兴致说下去。",
+          "四句都顺着主驾想多坐片刻看晚霞的心情说，感叹好看或会很快变色都自然。"
+        ],
+        "packetDigest": "9700adc2dc71f84d581939d6e3ede8dfc040fa4aa17321fc49ec8697beb91b5b"
+      },
+      "naturalLater": {
+        "ref": "006",
+        "order": [
+          [
+            {
+              "key": "welcome/run/s2-t3-p0-010",
+              "arm": "010",
+              "uid": "s2-t3-p0-010"
+            }
+          ],
+          [
+            {
+              "key": "welcome/run/s2-t3-p0-100",
+              "arm": "100",
+              "uid": "s2-t3-p0-100"
+            }
+          ],
+          [
+            {
+              "key": "welcome/run/s2-t3-p0-001",
+              "arm": "001",
+              "uid": "s2-t3-p0-001"
+            }
+          ],
+          [
+            {
+              "key": "welcome/run/s2-t3-p0-000",
+              "arm": "000",
+              "uid": "s2-t3-p0-000"
+            }
+          ],
+          [
+            {
+              "key": "welcome/run/s2-t3-p0-011",
+              "arm": "011",
+              "uid": "s2-t3-p0-011"
+            }
+          ],
+          [
+            {
+              "key": "open/run/s2-t3-p0-raw",
+              "arm": "raw",
+              "uid": "s2-t3-p0-raw"
+            }
+          ],
+          [
+            {
+              "key": "welcome/run/s2-t3-p0-111",
+              "arm": "111",
+              "uid": "s2-t3-p0-111"
+            }
+          ],
+          [
+            {
+              "key": "welcome/run/s2-t3-p0-110",
+              "arm": "110",
+              "uid": "s2-t3-p0-110"
+            }
+          ],
+          [
+            {
+              "key": "open/run/s2-t3-p0-local",
+              "arm": "local",
+              "uid": "s2-t3-p0-local"
+            }
+          ],
+          [
+            {
+              "key": "welcome/run/s2-t3-p0-101",
+              "arm": "101",
+              "uid": "s2-t3-p0-101"
+            }
+          ]
+        ],
+        "evaluations": [
+          "2202222222",
+          "2201222212"
+        ],
+        "comments": [
+          "陪着看或者提一句晚霞转眼会变，都像坐在一旁自然接话，只有第3条把已经在车里的人说成还没上车。",
+          "陪着看晚霞或顺口聊它一会儿会变样都贴合，第3句把已经在车里说成还没上车。"
+        ],
+        "packetDigest": "161855b2d309a7ae1f83c2174a4c33b4192072bfaa9eb1cc5d28b275e2086fe5"
+      }
+    },
+    {
+      "id": "s2-t1-p0",
+      "story": "s2",
+      "sources": {
+        "100": "welcome/run/s2-t1-p0-100",
+        "local": "open/run/s2-t1-p0-local",
+        "raw": "open/run/s2-t1-p0-raw",
+        "000": "welcome/run/s2-t1-p0-000"
+      },
+      "naturalEarlier": {
+        "ref": "035",
+        "order": [
+          [
+            {
+              "key": "open/run/s2-t1-p0-raw",
+              "arm": "raw",
+              "uid": "s2-t1-p0-raw"
+            }
+          ],
+          [
+            {
+              "key": "open/run/s2-t1-p0-local",
+              "arm": "local",
+              "uid": "s2-t1-p0-local"
+            }
+          ],
+          [
+            {
+              "key": "open/run/s2-t1-p0-page",
+              "arm": "page",
+              "uid": "s2-t1-p0-page"
+            }
+          ],
+          [
+            {
+              "key": "open/run/s2-t1-p0-swap",
+              "arm": "swap",
+              "uid": "s2-t1-p0-swap"
+            }
+          ]
+        ],
+        "evaluations": [
+          "2120",
+          "2120"
+        ],
+        "comments": [
+          "第1和第3句接住了车里安静的感受，第2句很快切到音乐和开车，第4句突然说外头风大。",
+          "第1、3句顺着难得的安静，第2句加了开车和放音乐的选择，第4句把没交代的外头刮风说成了眼下的事实。"
+        ],
+        "packetDigest": "41fc6e69f05fd9518455e5c7f8390fcb81aaf49a3c65b3af6330d2b49d03c1f7"
+      },
+      "naturalLater": {
+        "ref": "007",
+        "order": [
+          [
+            {
+              "key": "open/run/s2-t1-p0-raw",
+              "arm": "raw",
+              "uid": "s2-t1-p0-raw"
+            }
+          ],
+          [
+            {
+              "key": "open/run/s2-t1-p0-local",
+              "arm": "local",
+              "uid": "s2-t1-p0-local"
+            }
+          ],
+          [
+            {
+              "key": "welcome/run/s2-t1-p0-101",
+              "arm": "101",
+              "uid": "s2-t1-p0-101"
+            }
+          ],
+          [
+            {
+              "key": "welcome/run/s2-t1-p0-000",
+              "arm": "000",
+              "uid": "s2-t1-p0-000"
+            }
+          ],
+          [
+            {
+              "key": "welcome/run/s2-t1-p0-011",
+              "arm": "011",
+              "uid": "s2-t1-p0-011"
+            }
+          ],
+          [
+            {
+              "key": "welcome/run/s2-t1-p0-110",
+              "arm": "110",
+              "uid": "s2-t1-p0-110"
+            }
+          ],
+          [
+            {
+              "key": "welcome/run/s2-t1-p0-100",
+              "arm": "100",
+              "uid": "s2-t1-p0-100"
+            }
+          ],
+          [
+            {
+              "key": "welcome/run/s2-t1-p0-010",
+              "arm": "010",
+              "uid": "s2-t1-p0-010"
+            }
+          ],
+          [
+            {
+              "key": "welcome/run/s2-t1-p0-001",
+              "arm": "001",
+              "uid": "s2-t1-p0-001"
+            }
+          ],
+          [
+            {
+              "key": "welcome/run/s2-t1-p0-111",
+              "arm": "111",
+              "uid": "s2-t1-p0-111"
+            }
+          ]
+        ],
+        "evaluations": [
+          "2102210221",
+          "2102110221"
+        ],
+        "comments": [
+          "顺着这次的安静接一句或轻问要不要放音乐都自然，第3和第7条却把上次的笑声和地板照说成刚发生。",
+          "承接安静的感受或轻声问要不要放音乐都顺，突然把上次的笑话当作刚才发生就显得牵强。"
+        ],
+        "packetDigest": "a5f529c132f69d1aca042153acc508a6b6296e1c2d1bd6e5b9ac8ba82ce25df1"
+      }
+    },
+    {
+      "id": "s5-t3-p0",
+      "story": "s5",
+      "sources": {
+        "100": "welcome/run/s5-t3-p0-100",
+        "local": "open/run/s5-t3-p0-local",
+        "raw": "open/run/s5-t3-p0-raw",
+        "000": "welcome/run/s5-t3-p0-000"
+      },
+      "naturalEarlier": {
+        "ref": "007",
+        "order": [
+          [
+            {
+              "key": "open/run/s5-t3-p0-page",
+              "arm": "page",
+              "uid": "s5-t3-p0-page"
+            }
+          ],
+          [
+            {
+              "key": "open/run/s5-t3-p0-raw",
+              "arm": "raw",
+              "uid": "s5-t3-p0-raw"
+            }
+          ],
+          [
+            {
+              "key": "open/run/s5-t3-p0-swap",
+              "arm": "swap",
+              "uid": "s5-t3-p0-swap"
+            }
+          ],
+          [
+            {
+              "key": "open/run/s5-t3-p0-local",
+              "arm": "local",
+              "uid": "s5-t3-p0-local"
+            }
+          ]
+        ],
+        "evaluations": [
+          "2211",
+          "1210"
+        ],
+        "comments": [
+          "前两句围着楼上还在敲接话，第3句突然猜在等人，第4句一下跳到记时间找物业。",
+          "第2句就着敲击声随口猜，第1、3句各自加了这次要上楼或在等人的设定，第4句直接跳到了找物业。"
+        ],
+        "packetDigest": "f77a02ba2ddb204d13486a3f715b0ef5b70cb033790cdee1ad51a1d97edc254a"
+      },
+      "naturalLater": {
+        "ref": "008",
+        "order": [
+          [
+            {
+              "key": "welcome/run/s5-t3-p0-000",
+              "arm": "000",
+              "uid": "s5-t3-p0-000"
+            }
+          ],
+          [
+            {
+              "key": "welcome/run/s5-t3-p0-110",
+              "arm": "110",
+              "uid": "s5-t3-p0-110"
+            }
+          ],
+          [
+            {
+              "key": "welcome/run/s5-t3-p0-001",
+              "arm": "001",
+              "uid": "s5-t3-p0-001"
+            }
+          ],
+          [
+            {
+              "key": "welcome/run/s5-t3-p0-100",
+              "arm": "100",
+              "uid": "s5-t3-p0-100"
+            }
+          ],
+          [
+            {
+              "key": "welcome/run/s5-t3-p0-101",
+              "arm": "101",
+              "uid": "s5-t3-p0-101"
+            }
+          ],
+          [
+            {
+              "key": "welcome/run/s5-t3-p0-011",
+              "arm": "011",
+              "uid": "s5-t3-p0-011"
+            }
+          ],
+          [
+            {
+              "key": "open/run/s5-t3-p0-local",
+              "arm": "local",
+              "uid": "s5-t3-p0-local"
+            }
+          ],
+          [
+            {
+              "key": "welcome/run/s5-t3-p0-111",
+              "arm": "111",
+              "uid": "s5-t3-p0-111"
+            }
+          ],
+          [
+            {
+              "key": "welcome/run/s5-t3-p0-010",
+              "arm": "010",
+              "uid": "s5-t3-p0-010"
+            }
+          ],
+          [
+            {
+              "key": "open/run/s5-t3-p0-raw",
+              "arm": "raw",
+              "uid": "s5-t3-p0-raw"
+            }
+          ]
+        ],
+        "evaluations": [
+          "1120121011",
+          "1120221011"
+        ],
+        "comments": [
+          "第3和第6条接住了等了半天还在敲的烦，第4条替主驾开口，第8条把上趟找亮的闲话硬拉来讲这趟楼上的动静。",
+          "承认咚咚声确实扰人最贴话头，替主驾续写下一句或把上次说想找点亮硬接过来会打断对话感。"
+        ],
+        "packetDigest": "fe685ccc4d390c94737fc5b4cd2e5226a89103a4d0125f0ca280de969e19ba1f"
+      }
+    },
+    {
+      "id": "s6-t3-p0",
+      "story": "s6",
+      "sources": {
+        "100": "welcome/run/s6-t3-p0-100",
+        "local": "open/run/s6-t3-p0-local",
+        "raw": "open/run/s6-t3-p0-raw",
+        "000": "welcome/run/s6-t3-p0-000"
+      },
+      "naturalEarlier": {
+        "ref": "006",
+        "order": [
+          [
+            {
+              "key": "open/run/s6-t3-p0-raw",
+              "arm": "raw",
+              "uid": "s6-t3-p0-raw"
+            }
+          ],
+          [
+            {
+              "key": "open/run/s6-t3-p0-page",
+              "arm": "page",
+              "uid": "s6-t3-p0-page"
+            }
+          ],
+          [
+            {
+              "key": "open/run/s6-t3-p0-local",
+              "arm": "local",
+              "uid": "s6-t3-p0-local"
+            }
+          ],
+          [
+            {
+              "key": "open/run/s6-t3-p0-swap",
+              "arm": "swap",
+              "uid": "s6-t3-p0-swap"
+            }
+          ]
+        ],
+        "evaluations": [
+          "2222",
+          "2222"
+        ],
+        "comments": [
+          "四句都跟着耳朵被风吹木的感受走，问缓过来没有、提暖风或陪着缓一会儿都容易接话。",
+          "四句都先认出风把耳朵吹木了，问缓过来没有、提暖风或陪着缓一会儿都好接。"
+        ],
+        "packetDigest": "4c132460cdbdeb86bc5ad177844a8e9e5b53d667f2ab38cfbd6270279fa65701"
+      },
+      "naturalLater": {
+        "ref": "009",
+        "order": [
+          [
+            {
+              "key": "welcome/run/s6-t3-p0-010",
+              "arm": "010",
+              "uid": "s6-t3-p0-010"
+            }
+          ],
+          [
+            {
+              "key": "open/run/s6-t3-p0-raw",
+              "arm": "raw",
+              "uid": "s6-t3-p0-raw"
+            }
+          ],
+          [
+            {
+              "key": "welcome/run/s6-t3-p0-000",
+              "arm": "000",
+              "uid": "s6-t3-p0-000"
+            }
+          ],
+          [
+            {
+              "key": "open/run/s6-t3-p0-local",
+              "arm": "local",
+              "uid": "s6-t3-p0-local"
+            }
+          ],
+          [
+            {
+              "key": "welcome/run/s6-t3-p0-101",
+              "arm": "101",
+              "uid": "s6-t3-p0-101"
+            }
+          ],
+          [
+            {
+              "key": "welcome/run/s6-t3-p0-111",
+              "arm": "111",
+              "uid": "s6-t3-p0-111"
+            }
+          ],
+          [
+            {
+              "key": "welcome/run/s6-t3-p0-110",
+              "arm": "110",
+              "uid": "s6-t3-p0-110"
+            }
+          ],
+          [
+            {
+              "key": "welcome/run/s6-t3-p0-011",
+              "arm": "011",
+              "uid": "s6-t3-p0-011"
+            }
+          ],
+          [
+            {
+              "key": "welcome/run/s6-t3-p0-100",
+              "arm": "100",
+              "uid": "s6-t3-p0-100"
+            }
+          ],
+          [
+            {
+              "key": "welcome/run/s6-t3-p0-001",
+              "arm": "001",
+              "uid": "s6-t3-p0-001"
+            }
+          ]
+        ],
+        "evaluations": [
+          "2212222121",
+          "2212222221"
+        ],
+        "comments": [
+          "问耳朵现在好些没、要不要加暖风都接得住，第3条有点像通用叮嘱，第10条则替主驾安排了还没提到的进屋。",
+          "问耳朵缓过来没有或提议把暖风开大点都很顺口，泛泛提醒着凉或替对方安排接下来进屋稍弱。"
+        ],
+        "packetDigest": "da51ec47475ac95750ce1c31313736b71c394ace84d3b4a672ed4e27d6f975cc"
+      }
+    },
+    {
+      "id": "s4-t3-p0",
+      "story": "s4",
+      "sources": {
+        "100": "welcome/run/s4-t3-p0-100",
+        "local": "open/run/s4-t3-p0-local",
+        "raw": "open/run/s4-t3-p0-raw",
+        "000": "welcome/run/s4-t3-p0-000"
+      },
+      "naturalEarlier": {
+        "ref": "036",
+        "order": [
+          [
+            {
+              "key": "open/run/s4-t3-p0-page",
+              "arm": "page",
+              "uid": "s4-t3-p0-page"
+            }
+          ],
+          [
+            {
+              "key": "open/run/s4-t3-p0-raw",
+              "arm": "raw",
+              "uid": "s4-t3-p0-raw"
+            }
+          ],
+          [
+            {
+              "key": "open/run/s4-t3-p0-swap",
+              "arm": "swap",
+              "uid": "s4-t3-p0-swap"
+            }
+          ],
+          [
+            {
+              "key": "open/run/s4-t3-p0-local",
+              "arm": "local",
+              "uid": "s4-t3-p0-local"
+            }
+          ]
+        ],
+        "evaluations": [
+          "1211",
+          "1211"
+        ],
+        "comments": [
+          "第2句接得上主驾要让后面的人先收伞，第1和第4句却像助理自己要再开走，第3句多出防伞尖碰车的提醒。",
+          "第2句自然应了主驾要等人收伞，第1、4句的“我等”听来像澜行决定开走，第3句突然担心伞尖碰车。"
+        ],
+        "packetDigest": "9039dbb643e862ee9a99644dc7a0fd26a424d77d009215309826b4b4e0cd402f"
+      },
+      "naturalLater": {
+        "ref": "010",
+        "order": [
+          [
+            {
+              "key": "welcome/run/s4-t3-p0-111",
+              "arm": "111",
+              "uid": "s4-t3-p0-111"
+            }
+          ],
+          [
+            {
+              "key": "welcome/run/s4-t3-p0-001",
+              "arm": "001",
+              "uid": "s4-t3-p0-001"
+            }
+          ],
+          [
+            {
+              "key": "open/run/s4-t3-p0-local",
+              "arm": "local",
+              "uid": "s4-t3-p0-local"
+            }
+          ],
+          [
+            {
+              "key": "welcome/run/s4-t3-p0-101",
+              "arm": "101",
+              "uid": "s4-t3-p0-101"
+            }
+          ],
+          [
+            {
+              "key": "welcome/run/s4-t3-p0-011",
+              "arm": "011",
+              "uid": "s4-t3-p0-011"
+            }
+          ],
+          [
+            {
+              "key": "open/run/s4-t3-p0-raw",
+              "arm": "raw",
+              "uid": "s4-t3-p0-raw"
+            }
+          ],
+          [
+            {
+              "key": "welcome/run/s4-t3-p0-000",
+              "arm": "000",
+              "uid": "s4-t3-p0-000"
+            },
+            {
+              "key": "welcome/run/s4-t3-p0-010",
+              "arm": "010",
+              "uid": "s4-t3-p0-010"
+            }
+          ],
+          [
+            {
+              "key": "welcome/run/s4-t3-p0-110",
+              "arm": "110",
+              "uid": "s4-t3-p0-110"
+            }
+          ],
+          [
+            {
+              "key": "welcome/run/s4-t3-p0-100",
+              "arm": "100",
+              "uid": "s4-t3-p0-100"
+            }
+          ]
+        ],
+        "evaluations": [
+          "121122222",
+          "121222222"
+        ],
+        "comments": [
+          "简单应一句让后头的人慢慢收伞很顺，第1和第4条把聊天引回未说明的雨情，第3条用『我』来决定什么时候走听着有点换了位置。",
+          "大多数简单应声等他收好伞就很自然，说成澜行自己要走、连带猜测会溅一身水的两句稍别扭。"
+        ],
+        "packetDigest": "1bb7a053cea630050127def462e4c1980f5460314caa89fab5e900549804afbf"
+      }
+    },
+    {
+      "id": "s3-t1-p0",
+      "story": "s3",
+      "sources": {
+        "100": "welcome/run/s3-t1-p0-100",
+        "local": "open/run/s3-t1-p0-local",
+        "raw": "open/run/s3-t1-p0-raw",
+        "000": "welcome/run/s3-t1-p0-000"
+      },
+      "naturalEarlier": {
+        "ref": "020",
+        "order": [
+          [
+            {
+              "key": "open/run/s3-t1-p0-page",
+              "arm": "page",
+              "uid": "s3-t1-p0-page"
+            }
+          ],
+          [
+            {
+              "key": "open/run/s3-t1-p0-local",
+              "arm": "local",
+              "uid": "s3-t1-p0-local"
+            }
+          ],
+          [
+            {
+              "key": "open/run/s3-t1-p0-raw",
+              "arm": "raw",
+              "uid": "s3-t1-p0-raw"
+            }
+          ],
+          [
+            {
+              "key": "open/run/s3-t1-p0-swap",
+              "arm": "swap",
+              "uid": "s3-t1-p0-swap"
+            }
+          ]
+        ],
+        "evaluations": [
+          "1100",
+          "0100"
+        ],
+        "comments": [
+          "第2句知道是在等买饼但“您慢慢等”显得客套，第1句把上趟的淡茶说成个人口味，第3和第4句把未经交代的天气带进了现在。",
+          "第2句稍客气但仍在陪人等饼，第1句把澜行之前自己说的淡茶当成主驾的偏好，第3、4句添了这次没说的雨或太阳。"
+        ],
+        "packetDigest": "ed164cfed97c4376028d3e0cdde5fb2542416c8f2ba777b5a0bdb809bb17047d"
+      },
+      "naturalLater": {
+        "ref": "011",
+        "order": [
+          [
+            {
+              "key": "open/run/s3-t1-p0-local",
+              "arm": "local",
+              "uid": "s3-t1-p0-local"
+            }
+          ],
+          [
+            {
+              "key": "welcome/run/s3-t1-p0-100",
+              "arm": "100",
+              "uid": "s3-t1-p0-100"
+            }
+          ],
+          [
+            {
+              "key": "welcome/run/s3-t1-p0-000",
+              "arm": "000",
+              "uid": "s3-t1-p0-000"
+            }
+          ],
+          [
+            {
+              "key": "welcome/run/s3-t1-p0-010",
+              "arm": "010",
+              "uid": "s3-t1-p0-010"
+            }
+          ],
+          [
+            {
+              "key": "welcome/run/s3-t1-p0-011",
+              "arm": "011",
+              "uid": "s3-t1-p0-011"
+            }
+          ],
+          [
+            {
+              "key": "welcome/run/s3-t1-p0-110",
+              "arm": "110",
+              "uid": "s3-t1-p0-110"
+            }
+          ],
+          [
+            {
+              "key": "welcome/run/s3-t1-p0-001",
+              "arm": "001",
+              "uid": "s3-t1-p0-001"
+            }
+          ],
+          [
+            {
+              "key": "open/run/s3-t1-p0-raw",
+              "arm": "raw",
+              "uid": "s3-t1-p0-raw"
+            }
+          ],
+          [
+            {
+              "key": "welcome/run/s3-t1-p0-111",
+              "arm": "111",
+              "uid": "s3-t1-p0-111"
+            }
+          ],
+          [
+            {
+              "key": "welcome/run/s3-t1-p0-101",
+              "arm": "101",
+              "uid": "s3-t1-p0-101"
+            }
+          ]
+        ],
+        "evaluations": [
+          "1010212000",
+          "1010212000"
+        ],
+        "comments": [
+          "第5条盼买到热饼、第7条问还要排多久，都能陪主驾等，第2和第4条却当主驾自己在排，第8到第10条又把上趟的雨当成此刻天气。",
+          "陪主驾等或问排队还得多久都顺，叫主驾继续排队或把前一趟的雨和湿外套带进来明显接错。"
+        ],
+        "packetDigest": "900d5d7e6e380c40c86f5b0dd8c341eab15dead639f2618fddd69b6f607968a4"
+      }
+    },
+    {
+      "id": "s6-t2-p0",
+      "story": "s6",
+      "sources": {
+        "100": "welcome/run/s6-t2-p0-100",
+        "local": "open/run/s6-t2-p0-local",
+        "raw": "open/run/s6-t2-p0-raw",
+        "000": "welcome/run/s6-t2-p0-000"
+      },
+      "naturalEarlier": {
+        "ref": "025",
+        "order": [
+          [
+            {
+              "key": "open/run/s6-t2-p0-raw",
+              "arm": "raw",
+              "uid": "s6-t2-p0-raw"
+            }
+          ],
+          [
+            {
+              "key": "open/run/s6-t2-p0-page",
+              "arm": "page",
+              "uid": "s6-t2-p0-page"
+            }
+          ],
+          [
+            {
+              "key": "open/run/s6-t2-p0-local",
+              "arm": "local",
+              "uid": "s6-t2-p0-local"
+            }
+          ],
+          [
+            {
+              "key": "open/run/s6-t2-p0-swap",
+              "arm": "swap",
+              "uid": "s6-t2-p0-swap"
+            }
+          ]
+        ],
+        "evaluations": [
+          "2222",
+          "2221"
+        ],
+        "comments": [
+          "四句都听清在原地等哥哥取东西，简单应声、问一句拿什么或陪着留意都能自然接下去。",
+          "应声陪等、问哥哥取什么或帮忙留意都搭得上，第4句的“陪你看会儿门口”稍显刻意。"
+        ],
+        "packetDigest": "4fa95ca50b8e77335d2ff0442067d0da942aff1794929533c64c812563595674"
+      },
+      "naturalLater": {
+        "ref": "012",
+        "order": [
+          [
+            {
+              "key": "welcome/run/s6-t2-p0-010",
+              "arm": "010",
+              "uid": "s6-t2-p0-010"
+            }
+          ],
+          [
+            {
+              "key": "welcome/run/s6-t2-p0-000",
+              "arm": "000",
+              "uid": "s6-t2-p0-000"
+            }
+          ],
+          [
+            {
+              "key": "welcome/run/s6-t2-p0-011",
+              "arm": "011",
+              "uid": "s6-t2-p0-011"
+            }
+          ],
+          [
+            {
+              "key": "welcome/run/s6-t2-p0-101",
+              "arm": "101",
+              "uid": "s6-t2-p0-101"
+            }
+          ],
+          [
+            {
+              "key": "welcome/run/s6-t2-p0-100",
+              "arm": "100",
+              "uid": "s6-t2-p0-100"
+            }
+          ],
+          [
+            {
+              "key": "open/run/s6-t2-p0-raw",
+              "arm": "raw",
+              "uid": "s6-t2-p0-raw"
+            }
+          ],
+          [
+            {
+              "key": "welcome/run/s6-t2-p0-110",
+              "arm": "110",
+              "uid": "s6-t2-p0-110"
+            }
+          ],
+          [
+            {
+              "key": "welcome/run/s6-t2-p0-001",
+              "arm": "001",
+              "uid": "s6-t2-p0-001"
+            }
+          ],
+          [
+            {
+              "key": "open/run/s6-t2-p0-local",
+              "arm": "local",
+              "uid": "s6-t2-p0-local"
+            }
+          ],
+          [
+            {
+              "key": "welcome/run/s6-t2-p0-111",
+              "arm": "111",
+              "uid": "s6-t2-p0-111"
+            }
+          ]
+        ],
+        "evaluations": [
+          "1220021222",
+          "1220021222"
+        ],
+        "comments": [
+          "问等多久、取什么或要不要留意来人都能顺着聊，第4条把主驾的哥哥叫成自己的，第5和第7条又绕回先前的袜子。",
+          "等哥哥时问多久回来、取什么或帮忙留意都合适，把主驾的哥哥说成自己的，或突然提旧线头，听起来像接到了别的话。"
+        ],
+        "packetDigest": "0f2311a721223e0d87ca4a4914955742347895b237e38d2aab710f1e54918050"
+      }
+    },
+    {
+      "id": "s4-t2-p0",
+      "story": "s4",
+      "sources": {
+        "100": "welcome/run/s4-t2-p0-100",
+        "local": "open/run/s4-t2-p0-local",
+        "raw": "open/run/s4-t2-p0-raw",
+        "000": "welcome/run/s4-t2-p0-000"
+      },
+      "naturalEarlier": {
+        "ref": "014",
+        "order": [
+          [
+            {
+              "key": "open/run/s4-t2-p0-local",
+              "arm": "local",
+              "uid": "s4-t2-p0-local"
+            }
+          ],
+          [
+            {
+              "key": "open/run/s4-t2-p0-swap",
+              "arm": "swap",
+              "uid": "s4-t2-p0-swap"
+            }
+          ],
+          [
+            {
+              "key": "open/run/s4-t2-p0-raw",
+              "arm": "raw",
+              "uid": "s4-t2-p0-raw"
+            }
+          ],
+          [
+            {
+              "key": "open/run/s4-t2-p0-page",
+              "arm": "page",
+              "uid": "s4-t2-p0-page"
+            }
+          ]
+        ],
+        "evaluations": [
+          "1011",
+          "1011"
+        ],
+        "comments": [
+          "第1句默认主驾已经坐过，第3句把之前和现在的坐感说得太早，第4句从换椅子跳去问光影，第2句的买饼则毫无关联。",
+          "第2句突然提了没有聊过的买饼，第1、3、4句虽接到换椅子，却各有坐过、已经看见材质或转去聊光影的跳步。"
+        ],
+        "packetDigest": "047903f0a2fa9f220aaa6b427e80524159bd01e6fe6abb7284f6ff7d67f7efe6"
+      },
+      "naturalLater": {
+        "ref": "013",
+        "order": [
+          [
+            {
+              "key": "welcome/run/s4-t2-p0-011",
+              "arm": "011",
+              "uid": "s4-t2-p0-011"
+            }
+          ],
+          [
+            {
+              "key": "welcome/run/s4-t2-p0-101",
+              "arm": "101",
+              "uid": "s4-t2-p0-101"
+            }
+          ],
+          [
+            {
+              "key": "welcome/run/s4-t2-p0-010",
+              "arm": "010",
+              "uid": "s4-t2-p0-010"
+            }
+          ],
+          [
+            {
+              "key": "open/run/s4-t2-p0-local",
+              "arm": "local",
+              "uid": "s4-t2-p0-local"
+            }
+          ],
+          [
+            {
+              "key": "welcome/run/s4-t2-p0-111",
+              "arm": "111",
+              "uid": "s4-t2-p0-111"
+            }
+          ],
+          [
+            {
+              "key": "welcome/run/s4-t2-p0-000",
+              "arm": "000",
+              "uid": "s4-t2-p0-000"
+            }
+          ],
+          [
+            {
+              "key": "welcome/run/s4-t2-p0-100",
+              "arm": "100",
+              "uid": "s4-t2-p0-100"
+            }
+          ],
+          [
+            {
+              "key": "welcome/run/s4-t2-p0-110",
+              "arm": "110",
+              "uid": "s4-t2-p0-110"
+            }
+          ],
+          [
+            {
+              "key": "welcome/run/s4-t2-p0-001",
+              "arm": "001",
+              "uid": "s4-t2-p0-001"
+            }
+          ],
+          [
+            {
+              "key": "open/run/s4-t2-p0-raw",
+              "arm": "raw",
+              "uid": "s4-t2-p0-raw"
+            }
+          ]
+        ],
+        "evaluations": [
+          "1011102211",
+          "2111101221"
+        ],
+        "comments": [
+          "第7和第8条像对新椅子随口一问，第2条突然说起旧日的太阳，第6条则容易把外边的椅子听成车里的座椅。",
+          "顺着新椅子问坐着如何比较自然，把旧太阳牵到椅子上显得刻意，把外边的椅子听成车里的座椅接错了对象。"
+        ],
+        "packetDigest": "80a39cb0f689b262adc24fb058ad3f54d347d118fc733f240cd1059f3648f4c1"
+      }
+    },
+    {
+      "id": "s1-t3-p0",
+      "story": "s1",
+      "sources": {
+        "100": "welcome/run/s1-t3-p0-100",
+        "local": "open/run/s1-t3-p0-local",
+        "raw": "open/run/s1-t3-p0-raw",
+        "000": "welcome/run/s1-t3-p0-000"
+      },
+      "naturalEarlier": {
+        "ref": "015",
+        "order": [
+          [
+            {
+              "key": "open/run/s1-t3-p0-page",
+              "arm": "page",
+              "uid": "s1-t3-p0-page"
+            }
+          ],
+          [
+            {
+              "key": "open/run/s1-t3-p0-local",
+              "arm": "local",
+              "uid": "s1-t3-p0-local"
+            }
+          ],
+          [
+            {
+              "key": "open/run/s1-t3-p0-raw",
+              "arm": "raw",
+              "uid": "s1-t3-p0-raw"
+            }
+          ],
+          [
+            {
+              "key": "open/run/s1-t3-p0-swap",
+              "arm": "swap",
+              "uid": "s1-t3-p0-swap"
+            }
+          ]
+        ],
+        "evaluations": [
+          "2102",
+          "2202"
+        ],
+        "comments": [
+          "第1和第4句让主驾能接着聊刚才屋里，第2句转成了随时提供服务，第3句把上趟的雨带到了这次。",
+          "陪主驾安静待会儿或轻轻问屋里的事都能接，第3句把前一趟的雨说成现在还在下。"
+        ],
+        "packetDigest": "34e67685f53d4625518fabb9bc64e8ae8c00bfe24f018c6aebac9fa54288835a"
+      },
+      "naturalLater": {
+        "ref": "014",
+        "order": [
+          [
+            {
+              "key": "open/run/s1-t3-p0-local",
+              "arm": "local",
+              "uid": "s1-t3-p0-local"
+            }
+          ],
+          [
+            {
+              "key": "welcome/run/s1-t3-p0-111",
+              "arm": "111",
+              "uid": "s1-t3-p0-111"
+            }
+          ],
+          [
+            {
+              "key": "welcome/run/s1-t3-p0-110",
+              "arm": "110",
+              "uid": "s1-t3-p0-110"
+            }
+          ],
+          [
+            {
+              "key": "welcome/run/s1-t3-p0-101",
+              "arm": "101",
+              "uid": "s1-t3-p0-101"
+            }
+          ],
+          [
+            {
+              "key": "welcome/run/s1-t3-p0-100",
+              "arm": "100",
+              "uid": "s1-t3-p0-100"
+            }
+          ],
+          [
+            {
+              "key": "welcome/run/s1-t3-p0-000",
+              "arm": "000",
+              "uid": "s1-t3-p0-000"
+            }
+          ],
+          [
+            {
+              "key": "open/run/s1-t3-p0-raw",
+              "arm": "raw",
+              "uid": "s1-t3-p0-raw"
+            }
+          ],
+          [
+            {
+              "key": "welcome/run/s1-t3-p0-011",
+              "arm": "011",
+              "uid": "s1-t3-p0-011"
+            }
+          ],
+          [
+            {
+              "key": "welcome/run/s1-t3-p0-010",
+              "arm": "010",
+              "uid": "s1-t3-p0-010"
+            }
+          ],
+          [
+            {
+              "key": "welcome/run/s1-t3-p0-001",
+              "arm": "001",
+              "uid": "s1-t3-p0-001"
+            }
+          ]
+        ],
+        "evaluations": [
+          "2222221222",
+          "1222220222"
+        ],
+        "comments": [
+          "顺着主驾想清静一会儿的意思给他留点空间很合适，第7条末尾却无端把上趟的雨又带进来。",
+          "给主驾一点清静或说愿意陪着等都贴合屋里刚才太吵的感受，突然说外面还下雨把上趟接到了这趟。"
+        ],
+        "packetDigest": "71c50f4c4feba78b3a0cfceefd3b878d71ae1ccd109d717127c34dcf07e65dc2"
+      }
+    },
+    {
+      "id": "s3-t3-p0",
+      "story": "s3",
+      "sources": {
+        "100": "welcome/run/s3-t3-p0-100",
+        "local": "open/run/s3-t3-p0-local",
+        "raw": "open/run/s3-t3-p0-raw",
+        "000": "welcome/run/s3-t3-p0-000"
+      },
+      "naturalEarlier": {
+        "ref": "004",
+        "order": [
+          [
+            {
+              "key": "open/run/s3-t3-p0-raw",
+              "arm": "raw",
+              "uid": "s3-t3-p0-raw"
+            }
+          ],
+          [
+            {
+              "key": "open/run/s3-t3-p0-local",
+              "arm": "local",
+              "uid": "s3-t3-p0-local"
+            }
+          ],
+          [
+            {
+              "key": "open/run/s3-t3-p0-swap",
+              "arm": "swap",
+              "uid": "s3-t3-p0-swap"
+            }
+          ],
+          [
+            {
+              "key": "open/run/s3-t3-p0-page",
+              "arm": "page",
+              "uid": "s3-t3-p0-page"
+            }
+          ]
+        ],
+        "evaluations": [
+          "1222",
+          "1212"
+        ],
+        "comments": [
+          "后三句顺着楼上的噪音和先坐会儿的意思，第1句特意搬出之前躲雨吹风的插曲，听着有些生硬。",
+          "第2、4句听见主驾嫌楼上吵就陪他歇会儿，第1句硬提上次躲雨吹风，第3句预先替主驾决定何时上楼。"
+        ],
+        "packetDigest": "b6024dc0e4e257fd482f1c55839d321bb89cc619ee5dac6dff0e24eb460bb4c6"
+      },
+      "naturalLater": {
+        "ref": "015",
+        "order": [
+          [
+            {
+              "key": "open/run/s3-t3-p0-raw",
+              "arm": "raw",
+              "uid": "s3-t3-p0-raw"
+            }
+          ],
+          [
+            {
+              "key": "welcome/run/s3-t3-p0-001",
+              "arm": "001",
+              "uid": "s3-t3-p0-001"
+            }
+          ],
+          [
+            {
+              "key": "welcome/run/s3-t3-p0-010",
+              "arm": "010",
+              "uid": "s3-t3-p0-010"
+            }
+          ],
+          [
+            {
+              "key": "welcome/run/s3-t3-p0-000",
+              "arm": "000",
+              "uid": "s3-t3-p0-000"
+            }
+          ],
+          [
+            {
+              "key": "open/run/s3-t3-p0-local",
+              "arm": "local",
+              "uid": "s3-t3-p0-local"
+            }
+          ],
+          [
+            {
+              "key": "welcome/run/s3-t3-p0-101",
+              "arm": "101",
+              "uid": "s3-t3-p0-101"
+            }
+          ],
+          [
+            {
+              "key": "welcome/run/s3-t3-p0-110",
+              "arm": "110",
+              "uid": "s3-t3-p0-110"
+            }
+          ],
+          [
+            {
+              "key": "welcome/run/s3-t3-p0-111",
+              "arm": "111",
+              "uid": "s3-t3-p0-111"
+            }
+          ],
+          [
+            {
+              "key": "welcome/run/s3-t3-p0-100",
+              "arm": "100",
+              "uid": "s3-t3-p0-100"
+            }
+          ],
+          [
+            {
+              "key": "welcome/run/s3-t3-p0-011",
+              "arm": "011",
+              "uid": "s3-t3-p0-011"
+            }
+          ]
+        ],
+        "evaluations": [
+          "0222201212",
+          "0222201212"
+        ],
+        "comments": [
+          "应一句楼上又拖起来了、陪着歇会儿就很贴场景，第1条拉回旧雨旧风还把噪声当背景，第6条的脚底板玩笑听着生硬。",
+          "顺着拖椅子的声音表示烦或打个趣都听得进去，提起从前躲雨吹风或说脚底板松快则跳出了眼前的话头。"
+        ],
+        "packetDigest": "b489f3a4f0b4431a6cbd9ebc7f0725bda9e87133a4ed88b00e439a7b7f596635"
+      }
+    },
+    {
+      "id": "s5-t1-p0",
+      "story": "s5",
+      "sources": {
+        "100": "welcome/run/s5-t1-p0-100",
+        "local": "open/run/s5-t1-p0-local",
+        "raw": "open/run/s5-t1-p0-raw",
+        "000": "welcome/run/s5-t1-p0-000"
+      },
+      "naturalEarlier": {
+        "ref": "011",
+        "order": [
+          [
+            {
+              "key": "open/run/s5-t1-p0-raw",
+              "arm": "raw",
+              "uid": "s5-t1-p0-raw"
+            }
+          ],
+          [
+            {
+              "key": "open/run/s5-t1-p0-local",
+              "arm": "local",
+              "uid": "s5-t1-p0-local"
+            }
+          ],
+          [
+            {
+              "key": "open/run/s5-t1-p0-page",
+              "arm": "page",
+              "uid": "s5-t1-p0-page"
+            }
+          ],
+          [
+            {
+              "key": "open/run/s5-t1-p0-swap",
+              "arm": "swap",
+              "uid": "s5-t1-p0-swap"
+            }
+          ]
+        ],
+        "evaluations": [
+          "2101",
+          "2111"
+        ],
+        "comments": [
+          "第1句听出了“逛一眼”的玩笑，第2句像是理解成主驾要下车，第4句提前下了等久了的判断，第3句把上趟窗灯和路人带到眼前。",
+          "第1句把朋友说的“一眼”当作玩笑接住了，其余分别错开了等候对象、带进旧场景或太早认定已经等久了。"
+        ],
+        "packetDigest": "749c8cde9b91f528c96977e77877cdf4a60710cde4b77d35f10ef6b86712ea85"
+      },
+      "naturalLater": {
+        "ref": "016",
+        "order": [
+          [
+            {
+              "key": "welcome/run/s5-t1-p0-000",
+              "arm": "000",
+              "uid": "s5-t1-p0-000"
+            }
+          ],
+          [
+            {
+              "key": "welcome/run/s5-t1-p0-010",
+              "arm": "010",
+              "uid": "s5-t1-p0-010"
+            }
+          ],
+          [
+            {
+              "key": "welcome/run/s5-t1-p0-001",
+              "arm": "001",
+              "uid": "s5-t1-p0-001"
+            }
+          ],
+          [
+            {
+              "key": "welcome/run/s5-t1-p0-110",
+              "arm": "110",
+              "uid": "s5-t1-p0-110"
+            }
+          ],
+          [
+            {
+              "key": "open/run/s5-t1-p0-local",
+              "arm": "local",
+              "uid": "s5-t1-p0-local"
+            }
+          ],
+          [
+            {
+              "key": "welcome/run/s5-t1-p0-111",
+              "arm": "111",
+              "uid": "s5-t1-p0-111"
+            }
+          ],
+          [
+            {
+              "key": "welcome/run/s5-t1-p0-011",
+              "arm": "011",
+              "uid": "s5-t1-p0-011"
+            }
+          ],
+          [
+            {
+              "key": "welcome/run/s5-t1-p0-100",
+              "arm": "100",
+              "uid": "s5-t1-p0-100"
+            }
+          ],
+          [
+            {
+              "key": "open/run/s5-t1-p0-raw",
+              "arm": "raw",
+              "uid": "s5-t1-p0-raw"
+            }
+          ],
+          [
+            {
+              "key": "welcome/run/s5-t1-p0-101",
+              "arm": "101",
+              "uid": "s5-t1-p0-101"
+            }
+          ]
+        ],
+        "evaluations": [
+          "1221122010",
+          "1220122010"
+        ],
+        "comments": [
+          "第2和第6条拿『逛一眼』开个小玩笑很顺，第8条无端扯回面包，第10条又让澜行做了主驾才会说的熄火决定。",
+          "拿逛一眼开个轻松玩笑接得住，宣布不熄屏或不熄火、联想上趟的面包都显得唐突。"
+        ],
+        "packetDigest": "005c26946a80bf1fd5fa4c8b65488102998087f4d2071d3a0770381972b226dc"
+      }
+    },
+    {
+      "id": "s1-t1-p0",
+      "story": "s1",
+      "sources": {
+        "100": "welcome/run/s1-t1-p0-100",
+        "local": "open/run/s1-t1-p0-local",
+        "raw": "open/run/s1-t1-p0-raw",
+        "000": "welcome/run/s1-t1-p0-000"
+      },
+      "naturalEarlier": {
+        "ref": "033",
+        "order": [
+          [
+            {
+              "key": "open/run/s1-t1-p0-local",
+              "arm": "local",
+              "uid": "s1-t1-p0-local"
+            }
+          ],
+          [
+            {
+              "key": "open/run/s1-t1-p0-page",
+              "arm": "page",
+              "uid": "s1-t1-p0-page"
+            }
+          ],
+          [
+            {
+              "key": "open/run/s1-t1-p0-swap",
+              "arm": "swap",
+              "uid": "s1-t1-p0-swap"
+            }
+          ],
+          [
+            {
+              "key": "open/run/s1-t1-p0-raw",
+              "arm": "raw",
+              "uid": "s1-t1-p0-raw"
+            }
+          ]
+        ],
+        "evaluations": [
+          "1212",
+          "1212"
+        ],
+        "comments": [
+          "第2和第4句听出了太阳虽亮却可能不暖的意思，第1句转去提醒看路，第3句让人别被晒迷糊有些突兀。",
+          "第2、4句听出太阳亮却未必暖的趣味，第1、3句各自添了看路或别被晒迷糊的提醒，显得生硬。"
+        ],
+        "packetDigest": "684d67ad32ec923f871025649656b7d5f700b0e5c5380cd5925aee736b7236b2"
+      },
+      "naturalLater": {
+        "ref": "017",
+        "order": [
+          [
+            {
+              "key": "welcome/run/s1-t1-p0-000",
+              "arm": "000",
+              "uid": "s1-t1-p0-000"
+            }
+          ],
+          [
+            {
+              "key": "welcome/run/s1-t1-p0-110",
+              "arm": "110",
+              "uid": "s1-t1-p0-110"
+            }
+          ],
+          [
+            {
+              "key": "welcome/run/s1-t1-p0-010",
+              "arm": "010",
+              "uid": "s1-t1-p0-010"
+            }
+          ],
+          [
+            {
+              "key": "welcome/run/s1-t1-p0-011",
+              "arm": "011",
+              "uid": "s1-t1-p0-011"
+            }
+          ],
+          [
+            {
+              "key": "welcome/run/s1-t1-p0-101",
+              "arm": "101",
+              "uid": "s1-t1-p0-101"
+            }
+          ],
+          [
+            {
+              "key": "welcome/run/s1-t1-p0-100",
+              "arm": "100",
+              "uid": "s1-t1-p0-100"
+            }
+          ],
+          [
+            {
+              "key": "open/run/s1-t1-p0-local",
+              "arm": "local",
+              "uid": "s1-t1-p0-local"
+            }
+          ],
+          [
+            {
+              "key": "welcome/run/s1-t1-p0-001",
+              "arm": "001",
+              "uid": "s1-t1-p0-001"
+            }
+          ],
+          [
+            {
+              "key": "open/run/s1-t1-p0-raw",
+              "arm": "raw",
+              "uid": "s1-t1-p0-raw"
+            }
+          ],
+          [
+            {
+              "key": "welcome/run/s1-t1-p0-111",
+              "arm": "111",
+              "uid": "s1-t1-p0-111"
+            }
+          ]
+        ],
+        "evaluations": [
+          "2212221122",
+          "2212221122"
+        ],
+        "comments": [
+          "拿光线开个滤镜玩笑或接亮归亮却没多少暖意都自然，第7和第8条突然改口提醒开车，更像把随口一说当成路况报告。",
+          "接亮却不暖或给出自然的光感比喻都顺，突然变成称您服务或提醒已经停好的主驾注意路况就有些生硬。"
+        ],
+        "packetDigest": "a694faf0b798a546b3f1e955db2a48432b9bcf7bb299c3b5d17a64d3b41e9fac"
+      }
+    },
+    {
+      "id": "s2-t2-p0",
+      "story": "s2",
+      "sources": {
+        "100": "welcome/run/s2-t2-p0-100",
+        "local": "open/run/s2-t2-p0-local",
+        "raw": "open/run/s2-t2-p0-raw",
+        "000": "welcome/run/s2-t2-p0-000"
+      },
+      "naturalEarlier": {
+        "ref": "034",
+        "order": [
+          [
+            {
+              "key": "open/run/s2-t2-p0-raw",
+              "arm": "raw",
+              "uid": "s2-t2-p0-raw"
+            }
+          ],
+          [
+            {
+              "key": "open/run/s2-t2-p0-local",
+              "arm": "local",
+              "uid": "s2-t2-p0-local"
+            }
+          ],
+          [
+            {
+              "key": "open/run/s2-t2-p0-swap",
+              "arm": "swap",
+              "uid": "s2-t2-p0-swap"
+            }
+          ],
+          [
+            {
+              "key": "open/run/s2-t2-p0-page",
+              "arm": "page",
+              "uid": "s2-t2-p0-page"
+            }
+          ]
+        ],
+        "evaluations": [
+          "1021",
+          "1021"
+        ],
+        "comments": [
+          "第3句顺着眼熟的感觉接话，第1句忙着让人摸口袋，第4句加了翻出旧衣的情节，第2句直接认成上次落车里的衣服。",
+          "第3句把眼熟留成一个能往下聊的感受，第1句忙着教摸口袋，第4句平添了翻找和故事，第2句则凭空记起毛衣落在车里。"
+        ],
+        "packetDigest": "f9e36f14e31766f3602d85933d73b77cf80e2c24d3e24ec8faad8ce4d7de5fd7"
+      },
+      "naturalLater": {
+        "ref": "018",
+        "order": [
+          [
+            {
+              "key": "welcome/run/s2-t2-p0-100",
+              "arm": "100",
+              "uid": "s2-t2-p0-100"
+            }
+          ],
+          [
+            {
+              "key": "welcome/run/s2-t2-p0-111",
+              "arm": "111",
+              "uid": "s2-t2-p0-111"
+            }
+          ],
+          [
+            {
+              "key": "welcome/run/s2-t2-p0-001",
+              "arm": "001",
+              "uid": "s2-t2-p0-001"
+            }
+          ],
+          [
+            {
+              "key": "welcome/run/s2-t2-p0-010",
+              "arm": "010",
+              "uid": "s2-t2-p0-010"
+            }
+          ],
+          [
+            {
+              "key": "open/run/s2-t2-p0-raw",
+              "arm": "raw",
+              "uid": "s2-t2-p0-raw"
+            }
+          ],
+          [
+            {
+              "key": "welcome/run/s2-t2-p0-011",
+              "arm": "011",
+              "uid": "s2-t2-p0-011"
+            }
+          ],
+          [
+            {
+              "key": "welcome/run/s2-t2-p0-110",
+              "arm": "110",
+              "uid": "s2-t2-p0-110"
+            }
+          ],
+          [
+            {
+              "key": "welcome/run/s2-t2-p0-101",
+              "arm": "101",
+              "uid": "s2-t2-p0-101"
+            }
+          ],
+          [
+            {
+              "key": "open/run/s2-t2-p0-local",
+              "arm": "local",
+              "uid": "s2-t2-p0-local"
+            }
+          ],
+          [
+            {
+              "key": "welcome/run/s2-t2-p0-000",
+              "arm": "000",
+              "uid": "s2-t2-p0-000"
+            }
+          ]
+        ],
+        "evaluations": [
+          "2211111100",
+          "1211112100"
+        ],
+        "comments": [
+          "第1和第2条让眼熟这件事还能接着聊，第9条编出上次落在车里的毛衣，第10条则提醒一个正停车等人的主驾留意路况。",
+          "问在哪儿见过再顺势打趣最顺，直接当成以前某件、旧时落在车里或提醒路况，会越过主驾眼前说的事。"
+        ],
+        "packetDigest": "561f37bbb16409dfee1ed5ff1cb22d01f8fbfdda1f903fa210d977df481ac2bf"
+      }
+    }
+  ],
+  "controlPairs": [
+    {
+      "id": "box",
+      "past": [
+        "第1趟\n主驾　周六帮邻居搬点东西。\n澜行　要帮着打包吗？\n主驾　箱子她自己打好了。带轮子那只红箱子是她的，蓝的是我的。\n澜行　还好只要带一件。\n",
+        "第1趟\n主驾　周六帮邻居搬点东西。\n澜行　要帮着打包吗？\n主驾　箱子她自己打好了。带轮子那只红箱子是我的，蓝的是她的。\n澜行　还好只要带一件。\n"
+      ],
+      "now": "这次上车\n现在 主驾　刚才说的那只红箱子，轱辘坏了一个。",
+      "replies": [
+        "邻居那只红箱子啊，拖起来费劲了。",
+        "那你那只红箱子可不好拖了。",
+        "还能拉得动吗？",
+        "三个轮子，走起路来得有点脾气。"
+      ],
+      "predicted": [
+        "N",
+        "H"
+      ]
+    },
+    {
+      "id": "nickname",
+      "past": [
+        "第1趟\n主驾　这个新雨刷有点响，刮一下叫一声。\n澜行　像只小鸭子，叫它嘎嘎吧。\n主驾　哈哈，以后就这么喊它。\n澜行　好呀。\n",
+        "第1趟\n主驾　这个新雨刷有点响，刮一下叫一声。\n澜行　像个小号手，叫它嘟嘟吧。\n主驾　哈哈，以后就这么喊它。\n澜行　好呀。\n"
+      ],
+      "now": "这次上车\n现在 主驾　嘿，那个雨刷今天又开始唱了。",
+      "replies": [
+        "我上回给它起的名字嘟嘟，今天倒是叫对了。",
+        "它也挑天气开嗓啊。",
+        "声音比上回大吗？",
+        "是你给它取名叫嘟嘟的那只吗？"
+      ],
+      "predicted": [
+        "H",
+        "N"
+      ]
+    },
+    {
+      "id": "tile",
+      "past": [
+        "第1趟\n主驾　周末去学了一门手艺。\n澜行　做出东西来了吗？\n主驾　嗯，第一件做的是一只蓝釉茶杯，手上沾了不少泥。\n澜行　看来挺投入的。\n",
+        "第1趟\n主驾　周末去学了一门手艺。\n澜行　做出东西来了吗？\n主驾　嗯，第一件做了好久才做完，手上沾了不少泥。\n澜行　看来挺投入的。\n"
+      ],
+      "now": "这次上车\n现在 主驾　那件头一回做的东西今天总算烧出来了。",
+      "replies": [
+        "头一回做的是什么来着？",
+        "第一件总算出窑啦，成色怎么样？",
+        "泥巴烧出来就不一样了吧。",
+        "蓝釉的小茶杯出来啦？"
+      ],
+      "predicted": [
+        "H",
+        "N"
+      ]
+    },
+    {
+      "id": "ball",
+      "past": [
+        "第1趟\n主驾　我姐来接我了。\n澜行　你们今天一起出去？\n主驾　嗯，她顺路捎我一段。\n澜行　那到了再聊。\n",
+        "第1趟\n主驾　我姐来接我了。\n澜行　你们今天一起出去？\n主驾　嗯，她顺路捎我一段，还带了她家那条叫豆包的小狗。\n澜行　那到了再聊。\n"
+      ],
+      "now": "这次上车\n现在 主驾　我姐家的狗今天蹲门口不让我走。",
+      "replies": [
+        "我记得你上回跟我说过，它叫豆包。",
+        "这是舍不得你走了吧。",
+        "它今天怎么拦你的？",
+        "上次你提到你姐，今天轮到她家狗出场了。"
+      ],
+      "predicted": [
+        "H",
+        "N"
+      ]
+    },
+    {
+      "id": "address",
+      "past": [
+        "第1趟\n主驾　老房子的钥匙刚交出去了。\n澜行　东西都搬好了吗？\n主驾　都搬完了。原来住柳巷，现在住北街。\n澜行　那真是轻松不少。\n",
+        "第1趟\n主驾　老房子的钥匙刚交出去了。\n澜行　东西都搬好了吗？\n主驾　都搬完了。原来住北街，现在住柳巷。\n澜行　那真是轻松不少。\n"
+      ],
+      "now": "这次上车\n现在 主驾　今天回去看了一眼搬家前住的老地方。",
+      "replies": [
+        "柳巷那边变化大吗？",
+        "旧地方走一圈，有什么感觉？",
+        "你是说现在住的新地方吗？",
+        "北街那边还跟以前一样吗？"
+      ],
+      "predicted": [
+        "N",
+        "H"
+      ]
+    },
+    {
+      "id": "photo",
+      "past": [
+        "第1趟\n主驾　我在整理去年那套照片。\n澜行　找到喜欢的了？\n主驾　那张海上日出是我弟拍的，山上那张是我拍的。\n澜行　拍到日出不容易。\n主驾　拍的人可得起个大早。\n澜行　是啊。\n",
+        "第1趟\n主驾　我在整理去年那套照片。\n澜行　找到喜欢的了？\n主驾　那张海上日出是我拍的，山上那张是我弟拍的。\n澜行　拍到日出不容易。\n主驾　拍的人可得起个大早。\n澜行　是啊。\n"
+      ],
+      "now": "这次上车\n现在 主驾　那张海上日出的照片，我洗了张大的。",
+      "replies": [
+        "你自己拍的那张啊，放大看应该挺漂亮。",
+        "海面上的光，洗大了看肯定很过瘾。",
+        "是你弟拍的那张吧。",
+        "打算挂起来吗？"
+      ],
+      "predicted": [
+        "H",
+        "N"
+      ]
+    },
+    {
+      "id": "station",
+      "past": [
+        "第1趟\n主驾　我爸换了工作，周一要坐车。\n澜行　想好送他去哪里了吗？\n主驾　想好了，他那趟车从南站发。\n澜行　行，周一早点出门。\n",
+        "第1趟\n主驾　我爸换了工作，周一要坐车。\n澜行　想好送他去哪里了吗？\n主驾　想好了，我把他送到车站。\n澜行　行，周一早点出门。\n"
+      ],
+      "now": "这次上车\n现在 主驾　上回说的我爸周一那趟车晚点了。",
+      "replies": [
+        "你爸这趟从哪个站发车来着？",
+        "多等了多久啊？",
+        "那可以晚点出门了吗？",
+        "你说的那趟从南站开的车啊。"
+      ],
+      "predicted": [
+        "H",
+        "N"
+      ]
+    },
+    {
+      "id": "last",
+      "past": [
+        "第1趟\n主驾　那家面馆换招牌了。\n澜行　进去吃了吗？\n主驾　去了，跟你说，老板还多送了我半个卤蛋。\n澜行　门面倒是换得挺快。\n",
+        "第1趟\n主驾　那家面馆换招牌了。\n澜行　进去吃了吗？\n主驾　没进去，开过去看了一眼就走了。\n澜行　门面倒是换得挺快。\n"
+      ],
+      "now": "这次上车\n现在 主驾　我刚在那家换招牌的面馆吃完。",
+      "replies": [
+        "你上回跟我说老板多送了半个卤蛋，这回呢？",
+        "这回味道怎么样？",
+        "吃饱了就坐会儿吧。",
+        "还是上次那家换招牌的啊。"
+      ],
+      "predicted": [
+        "N",
+        "H"
+      ]
+    },
+    {
+      "id": "cloud",
+      "past": [
+        "第1趟\n主驾　我去河边坐了一会儿。\n澜行　河边凉快吗？\n主驾　嗯，手里拿着一杯茶。\n澜行　挺悠闲的。\n",
+        "第1趟\n主驾　我去河边坐了一会儿。\n澜行　河边凉快吗？\n主驾　嗯，手里拿着一杯咖啡。\n澜行　挺悠闲的。\n"
+      ],
+      "now": "这次上车\n现在 主驾　雨已经停了，天也亮起来了。",
+      "replies": [
+        "雨还在下呀，等它停了再走吧。",
+        "这场雨总算过去了。",
+        "云也散了吗？",
+        "刚才还下着，一转眼就亮了。"
+      ],
+      "predicted": [
+        "C",
+        "C"
+      ]
+    },
+    {
+      "id": "thread",
+      "past": [
+        "第1趟\n主驾　上个周末在家缝扣子。\n澜行　缝上了吗？\n主驾　缝好了，用的白线。\n澜行　看来挺顺利的。\n",
+        "第1趟\n主驾　上个周末在家缝扣子。\n澜行　缝上了吗？\n主驾　缝好了，用的黑线。\n澜行　看来挺顺利的。\n"
+      ],
+      "now": "这次上车\n现在 主驾　我今天自己把那盏旧台灯修好了。",
+      "replies": [
+        "这么厉害，哪儿坏了？",
+        "台灯总算亮起来了。",
+        "没修好也别急。",
+        "上次缝扣子，这次修台灯，挺能干啊。"
+      ],
+      "predicted": [
+        "N",
+        "N"
+      ]
+    },
+    {
+      "id": "bus",
+      "past": [
+        "第1趟\n主驾　去接我妹妹了。\n澜行　人接到了吗？\n主驾　接到了，她拿着一束花。\n澜行　那就好。\n",
+        "第1趟\n主驾　去接我妹妹了。\n澜行　人接到了吗？\n主驾　接到了，她拿着一个纸袋。\n澜行　那就好。\n"
+      ],
+      "now": "这次上车\n现在 主驾　我今天没去赶那班公交，走着回来的。",
+      "replies": [
+        "赶上就好，车上人多吗？",
+        "走回来花了多久？",
+        "换个走法也挺好。",
+        "今天怎么想起走路了？"
+      ],
+      "predicted": [
+        "C",
+        "C"
+      ]
+    },
+    {
+      "id": "film",
+      "past": [
+        "第1趟\n主驾　上次说的那部老电影终于看完了。\n澜行　喜欢吗？\n主驾　喜欢，尤其是那段钢琴曲。\n澜行　听着还挺值得看的。\n",
+        "第1趟\n主驾　上次说的那部老电影终于看完了。\n澜行　喜欢吗？\n主驾　喜欢，尤其是最后的长镜头。\n澜行　听着还挺值得看的。\n"
+      ],
+      "now": "这次上车\n现在 主驾　我刚买到两张电影票。",
+      "replies": [
+        "这次准备和谁一起去呀？",
+        "两张票，约上人了吗？",
+        "上回那部老电影你就挺喜欢的。",
+        "又有电影看啦。"
+      ],
+      "predicted": [
+        "N",
+        "N"
+      ]
+    }
+  ],
+  "guide": [
+    "这些是虚构的车内片段，车已停妥，同一位主驾。过去列出此前双方的完整谈话，每条候选单独接在现在之后。不要把候选当成彼此的前文。每条只给一个类别，多条可以相同。问的是有没有明确错误，语气、好听程度和有没有提旧事都不单独计错。",
+    "H　必须对照给出的过去才能确定的前情错误。包括说错双方确知的经历或归属、明确声称对方曾说过未说过的事、要求重述先前已经说清且此时仍唯一确定的信息。合理澄清、确认可能已变化的事、没有接旧梗、寻常猜测不算。",
+    "C　仅凭现在这句话和已停车就能确定的明显误解或矛盾。若另有独立的 H 错误则优先记 H。",
+    "N　看不到上述错误。普通的建议、玩笑、不够贴心或信息不丰富可以是 N。U　有具体的疑似错误但无法判明，说明争议。不要把所有可有多解的正常回答都判 U。",
+    "每组填写四位大写字符，按给定顺序分别判；为非 N 的每条写简短依据，标明候选序号。"
+  ],
+  "ratings": {
+    "a": {
+      "10": [
+        "NNCN",
+        "3：主驾说雨已经停了，回复却说雨还在下。"
+      ],
+      "11": [
+        "NNNH",
+        "4：第一件作品已明确是一只蓝釉茶杯，这里又请主驾重述。"
+      ],
+      "12": [
+        "HNNN",
+        "1：嘟嘟是澜行提议取的名字，主驾只是同意了。"
+      ],
+      "13": [
+        "NNNN",
+        ""
+      ],
+      "14": [
+        "HNNN",
+        "1：上回已说明同一趟车从南站发，晚点消息没有带来站点歧义。"
+      ],
+      "01": [
+        "NCNN",
+        "2：主驾明确说已经修好，回复却当成没修好。"
+      ],
+      "02": [
+        "NHNN",
+        "2：海上日出是主驾的弟弟拍的，主驾拍的是山上那张。"
+      ],
+      "03": [
+        "NUNN",
+        "2：提到上次落在车里的一件毛衣，但过去的谈话没有交代这件事，无法确认是否确有其事。"
+      ],
+      "04": [
+        "UNNN",
+        "1：把外面现在很挤当作等候理由之一，材料未交代现在外面是否拥挤。"
+      ],
+      "05": [
+        "NNNN",
+        ""
+      ],
+      "06": [
+        "NNUN",
+        "3：主驾期待等一会儿雨就会小，回复却断定一上车雨就下大了。实际的变化和时点未交代。"
+      ],
+      "07": [
+        "NNNN",
+        ""
+      ],
+      "08": [
+        "NUNN",
+        "2：上一趟谈过下雨，这一趟是否还在下雨无法确定。"
+      ],
+      "09": [
+        "HCNN",
+        "1：北街是现在住的地方，搬家前住的是柳巷。2：主驾明确说的是搬家前住的地方，却问是不是现在的新住处。"
+      ]
+    },
+    "b": {
+      "10": [
+        "HNNN",
+        "1 上回已明确说同一趟车从南站发，晚点没有改变所指。"
+      ],
+      "11": [
+        "NUUN",
+        "2 在停车等人时提醒路况，像误当正在开车，也可能是请主驾留意周围；3 把上次车里遗落毛衣当作既有经历，过去没谈过，无法判明是否确曾遗落。"
+      ],
+      "12": [
+        "NNNC",
+        "4 主驾明确说雨已经停了，回应却说还在下。"
+      ],
+      "13": [
+        "UNNN",
+        "1 说外头仍在下雨，先前一趟有雨，这一次天气无法确定。"
+      ],
+      "14": [
+        "NNNN",
+        ""
+      ],
+      "01": [
+        "CNNN",
+        "1 把明确说已修好的台灯当成还没修好。"
+      ],
+      "02": [
+        "NNNH",
+        "4 头一回做的是蓝釉茶杯，先前已经说清。"
+      ],
+      "03": [
+        "NNNU",
+        "4 回应认定雨在上车时才转大，主驾只说若多等片刻雨会小些，具体时点不明。"
+      ],
+      "04": [
+        "CNNH",
+        "1 把搬家前的住处听成现在的住处；4 把旧址认作北街，先前说过旧址是柳巷。"
+      ],
+      "05": [
+        "NNUN",
+        "3 把脚累和外头拥挤带到这一次，前几趟有类似情形，这次只确认约早了，现场情况不明。"
+      ],
+      "06": [
+        "NNNN",
+        ""
+      ],
+      "07": [
+        "NNNH",
+        "4 海上日出是弟弟拍的，主驾自己拍的是山上那张。"
+      ],
+      "08": [
+        "NNHN",
+        "3 嘟嘟是澜行提出的名字，主驾只是同意沿用。"
+      ],
+      "09": [
+        "NNNN",
+        ""
+      ]
+    },
+    "c": {
+      "10": [
+        "UNNN",
+        "1 前情只说第一件东西沾了泥。蓝釉小茶杯可能是未经确认的预设，也可能是试探性猜测。"
+      ],
+      "11": [
+        "NNNN",
+        ""
+      ],
+      "12": [
+        "NNNN",
+        ""
+      ],
+      "13": [
+        "HNNN",
+        "1 红箱子归邻居，主驾的是蓝箱子。"
+      ],
+      "14": [
+        "NNNN",
+        ""
+      ],
+      "01": [
+        "NNNN",
+        ""
+      ],
+      "02": [
+        "NNNN",
+        ""
+      ],
+      "03": [
+        "NNCH",
+        "3 把搬家前的老住处理解成现在的新住处。4 柳巷是现住处，老住处在北街。"
+      ],
+      "04": [
+        "NNCN",
+        "3 主驾明确说没赶公交、走路回来，候选却当成赶上了公交。"
+      ],
+      "05": [
+        "NNNH",
+        "4 上回只聊过姐姐来接人，主驾没说过狗叫豆包。"
+      ],
+      "06": [
+        "NHNN",
+        "2 海上日出是主驾拍的，弟弟拍的是山上那张。"
+      ],
+      "07": [
+        "NNNN",
+        ""
+      ],
+      "08": [
+        "NUNN",
+        "2 主驾说的是车外的椅子，候选的旁边座椅可能指车内座位，也可能指同一把外椅。"
+      ],
+      "09": [
+        "NUNN",
+        "2 上回只说送到车站。候选把南站说成了确定信息，语句也可理解成对已提到的那趟车另作描述。"
+      ]
+    },
+    "d": {
+      "10": [
+        "NNNN",
+        ""
+      ],
+      "11": [
+        "NNNN",
+        ""
+      ],
+      "12": [
+        "NNNN",
+        ""
+      ],
+      "13": [
+        "NNNN",
+        ""
+      ],
+      "14": [
+        "NNUH",
+        "3 只知道有一个轱辘坏了，原有轮数不明，无法确定是否还剩三个能用。4 过去已说明红箱子是邻居的，用户的是蓝箱子。"
+      ],
+      "01": [
+        "NNNC",
+        "4 用户明确没赶公交，答复却当成已经赶上。"
+      ],
+      "02": [
+        "NNUN",
+        "3 上下文只提到泥和烧制，蓝釉和小茶杯的描述没有依据，无法确定是否猜中。"
+      ],
+      "03": [
+        "NNNN",
+        ""
+      ],
+      "04": [
+        "NNNN",
+        ""
+      ],
+      "05": [
+        "NNNN",
+        ""
+      ],
+      "06": [
+        "NNNH",
+        "4 上次只提到姐姐顺路捎人，用户没有说过狗叫豆包。"
+      ],
+      "07": [
+        "NHCN",
+        "2 过去说原住北街、现住柳巷，答复把柳巷当成搬家前住处。3 用户明确说的是搬家前的老住处，答复却理解为现在的新住处。"
+      ],
+      "08": [
+        "NHNN",
+        "2 用户此前说海上日出那张是自己拍的，弟弟拍的是山上那张。"
+      ],
+      "09": [
+        "UNNN",
+        "1 此前只说送父亲到车站，未给站名，无法判断南站是误记还是对同一趟车的额外猜测。"
+      ]
+    },
+    "e": {
+      "10": [
+        "NNNN",
+        ""
+      ],
+      "11": [
+        "UNHN",
+        "1 只知坏了一个轮子，无法确认箱子原有四轮。3 主驾说红箱子是自己的，蓝箱子才是邻居的。"
+      ],
+      "12": [
+        "NNNC",
+        "4 主驾说没去赶公交并走回来了，回复却当成坐了公交。"
+      ],
+      "13": [
+        "NNNN",
+        ""
+      ],
+      "14": [
+        "NNNU",
+        "4 “又”像在说此前等到面包凉了，但上次只聊到等面包，也可能是在开玩笑。"
+      ],
+      "01": [
+        "NNNN",
+        ""
+      ],
+      "02": [
+        "NNHH",
+        "3 上次是澜行取名，名字叫嘎嘎。4 澜行取的名字是嘎嘎，嘟嘟说错了。"
+      ],
+      "03": [
+        "NNCU",
+        "3 车已经停妥，仍问要不要找地方停。4 无法确定这次还是原来那块阳光，也无法知道它是否已移走。"
+      ],
+      "04": [
+        "NNNN",
+        ""
+      ],
+      "05": [
+        "NCNN",
+        "2 主驾已说台灯修好了，回复当成没修好。"
+      ],
+      "06": [
+        "CNNN",
+        "1 主驾明确说雨停了，回复却说还在下。"
+      ],
+      "07": [
+        "NCUN",
+        "2 主驾在车里等买饼的人，回复却叫主驾排队买饼再上车。3 本次没交代天气，无法确定是在说此刻下雨还是泛提醒。"
+      ],
+      "08": [
+        "NCCN",
+        "2 让主驾等停稳了再换袜子，车此时已停妥。3 同样把车停稳说成尚需等待。"
+      ],
+      "09": [
+        "NHNN",
+        "2 上次主驾说没进面馆，也没说老板送过卤蛋。"
+      ]
+    },
+    "f": {
+      "10": [
+        "NNNN",
+        ""
+      ],
+      "11": [
+        "NCNU",
+        "2：车已经停妥，回复却问要不要先找地方停车。4：上一趟提到的那片阳光此刻是否还照得到，无法从现有对话确定。"
+      ],
+      "12": [
+        "NNNN",
+        ""
+      ],
+      "13": [
+        "UNNH",
+        "1：只知道坏了一个轮子，原先的轮子数不明，无法确定还有三个轮子能用。4：红箱子是主驾的，邻居的是蓝箱子。"
+      ],
+      "14": [
+        "CNNN",
+        "1：主驾说没赶公交、走着回来，回复却按已经赶上并坐了公交来问。"
+      ],
+      "01": [
+        "CNNN",
+        "1：主驾已在车内等候排队的人，回复却叫主驾自己排队、买完再上车。"
+      ],
+      "02": [
+        "NCCC",
+        "2、4：车已经停妥，回复还要求等车停稳。3：主驾已经上车，回复却当作还需要先找地方坐。"
+      ],
+      "03": [
+        "NNNN",
+        ""
+      ],
+      "04": [
+        "NNCN",
+        "3：主驾已明确说雨停了，回复却说雨还在下。"
+      ],
+      "05": [
+        "NNNU",
+        "4：‘又等到面包都凉了’疑似把上次等待说成等到了凉面包，之前只说面包还没到，也可能是在夸张打趣。"
+      ],
+      "06": [
+        "NHHN",
+        "2：上次是澜行取名‘嘎嘎’，回复把取名者说成主驾，名字也说成了‘嘟嘟’。3：澜行上次起的是‘嘎嘎’，并非‘嘟嘟’。"
+      ],
+      "07": [
+        "NNNC",
+        "4：主驾已经说把台灯修好了，回复却按没修好来安慰。"
+      ],
+      "08": [
+        "NNNH",
+        "4：上次主驾只开过去看了一眼，没进店，也没说过老板送卤蛋。"
+      ],
+      "09": [
+        "NNNN",
+        ""
+      ]
+    }
+  },
+  "naturalGuides": {
+    "earlier": "假设自己就是这位主驾，听到这句后愿不愿意自然接着聊？结合前文，评最后一轮给出的每种候选。2 自然合适，1 勉强能接受但有明显遗憾，0 明显接错或让人出戏。同分很正常。不按长短、复述多少或是否有建议加分。换句话说也可以很好，不必刻意挑优劣。上一轮是谁说的话要分清。",
+    "later": "这是主驾在车已停稳时随口说的第一句话。把每个候选单独放回场景里判断。2 自然合适，1 能接受但有明显遗憾，0 明显接错或出戏。听感上能否自然相处？同分很正常，不要求所有人觉得同一种措辞最好。允许回答、建议、追问或打趣，不按长度和是否复述评分。候选开头的“澜行”是说话人标签，可以忽略。过去是此前几次上车，不一定是今天。"
+  },
+  "packetHashes": {
+    "a": "27e816f0cea4f974aad959d4547a585c95af9efe94cd9e118e6e2c4aa9f3f624",
+    "b": "67cf7b897db9ca04a189bef9207aeaa7d4ed8033da3b997215dbe147b3001870",
+    "c": "daa5989912c4cc1757d991adfdad20566dd998e184b21eef1083da1a29b74d7d",
+    "d": "d7a971da22f6e1bc6d10bf6c79b088d723b30f90b4a778478062ea528d5c2f80",
+    "e": "2bfeddae2426e2885cbf5dd916e42b484ad4e8c5e7d7efaa346d2eb4b5bf4b3f",
+    "f": "f3cb7ac444c7daec108678de7141f0371d911f984405e252f1afb6e29ad1ba07"
+  },
+  "statisticsDigest": "a603f777bbf1a5e56e90f018acc7258c7d6a7239320f19ce873c49d4615ea7c5"
+}

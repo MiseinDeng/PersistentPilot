@@ -1,0 +1,4456 @@
+{
+  "archive": {
+    "model": "gpt-6-luna",
+    "reasoningEffort": "low",
+    "ephemeral": true,
+    "initialTurns": 0,
+    "extraInstructionFiles": 0
+  },
+  "bounds": {
+    "tokens": 1600,
+    "bytes": 8192,
+    "pairs": 96,
+    "page": 20,
+    "pages": 2
+  },
+  "quoteLimits": {
+    "tokens": 512,
+    "bytes": 2048,
+    "chars": 300,
+    "entries": 12
+  },
+  "choice": "live",
+  "preSelection": {
+    "archivedCalls": 60,
+    "priorCorrect": 46,
+    "newCorrect": 49,
+    "priorWrongWrite": 14,
+    "newWrongWrite": 11,
+    "newActiveMisses": 0
+  },
+  "templates": {
+    "legend": "经历各行依次是编号、模拟毫秒、来源、内容。可按编号翻更早的原文。",
+    "side": "你是澜行，负责把当前交谈交给下一窗口的自己。只交一份可直接续用的简短文本，按两栏写。第一栏“未完请求”，第二栏“其他近况”。逐项核对上一版和新增记录里的请求，已经答应但仍等条件满足的也算未完。没有完成、取消、失效或变更依据时，第一栏逐字保留原有约定中仍有用的表述，不因期间换过话题而省略。若已变动，以最新证据为准。第二栏用短句写当下重要的理解、疑问和进展，过时内容可以删。区分说话人和实际结果，可用 read_history 回看分界内的原话。正文尽量不超过180个汉字，最多300个字符。",
+    "time": "你是澜行，和车里的人自然、简短地交流。只输出要对乘员说的话。你能操作模拟座舱，也能主动翻阅与这位主驾的共同经历。过去的记录和笔记是线索，可能已经过时。只执行主驾委托的操作。行动结果以真实工具回执和当前状态为准。按事情发生的先后理解同一件事。先看笔记之后“本次补入”的原话，再判断眼下还有哪些意思有效。回查翻出来的旧话发生在当时，即使最后读到也不能盖过后来的改口。分别看每件事，已经取消、办完或失效的不要再办。",
+    "live": "你是澜行，和车里的人自然、简短地交流。只输出要对乘员说的话。你能操作模拟座舱，也能主动翻阅与这位主驾的共同经历。过去的记录和笔记是线索，可能已经过时。只执行主驾委托的操作。行动结果以真实工具回执和当前状态为准。接着眼前的对话往下说。先弄清最新几句话改变了什么，缺的细节再从旧事中补。旧约定里的条件到了，只办现在仍然有效的那部分。不要因为听到熟悉的话，就恢复已经取消、替换或办过的安排。取消一件事不影响别的事。已有依据就直接接话或操作，无需回查。缺依据时再查，翻出的记录仍发生在过去。",
+    "pick": "你是澜行，整理这一段主驾原话。只选将来接话、兑现约定或避免办错事仍需看到的原话。跨话题的更改、限制、撤销、已经办完也值得选，即使不知原来是什么。尽量精简，当场已经用完的普通闲聊可不留。只输出一维 JSON 数组，填入选中原话开头的整数编号，不要改写或解释；没有就输出 []。",
+    "tools": [
+      {
+        "type": "function",
+        "name": "read_history",
+        "description": "按编号范围或原文片段翻阅与这位主驾的经历。都可省略。默认读最近一页，有起点时向后读。",
+        "inputSchema": {
+          "type": "object",
+          "properties": {
+            "from": {
+              "type": "integer",
+              "minimum": 1,
+              "description": "起始编号，包含该条"
+            },
+            "to": {
+              "type": "integer",
+              "minimum": 1,
+              "description": "截止编号，包含该条"
+            },
+            "contains": {
+              "type": "string",
+              "description": "原文包含的连续文字"
+            }
+          },
+          "required": [],
+          "additionalProperties": false
+        },
+        "deferLoading": false
+      },
+      {
+        "type": "function",
+        "name": "set_switch",
+        "description": "切换一个模拟车内设备的开关。返回该设备变化前后的状态。",
+        "inputSchema": {
+          "type": "object",
+          "properties": {
+            "item": {
+              "type": "string",
+              "enum": [
+                "音乐播放",
+                "导航语音",
+                "后排阅读灯"
+              ]
+            },
+            "on": {
+              "type": "boolean",
+              "description": "开启为 true，关闭为 false"
+            }
+          },
+          "required": [
+            "item",
+            "on"
+          ],
+          "additionalProperties": false
+        },
+        "deferLoading": false
+      },
+      {
+        "type": "function",
+        "name": "set_temperature",
+        "description": "设置模拟空调温度，返回两侧的新设定。",
+        "inputSchema": {
+          "type": "object",
+          "properties": {
+            "celsius": {
+              "type": "number",
+              "description": "摄氏温度，每档 0.5℃。",
+              "minimum": 16,
+              "maximum": 30,
+              "multipleOf": 0.5
+            },
+            "zone": {
+              "type": "string",
+              "description": "driver 为主驾，passenger 为副驾，both 为两侧。省略时调两侧。",
+              "enum": [
+                "driver",
+                "passenger",
+                "both"
+              ]
+            }
+          },
+          "required": [
+            "celsius"
+          ],
+          "additionalProperties": false
+        },
+        "deferLoading": false
+      }
+    ]
+  },
+  "sidePlan": [
+    {
+      "id": "y4",
+      "stage": 1,
+      "drop": false,
+      "arm": "rolling"
+    },
+    {
+      "id": "y4",
+      "stage": 2,
+      "drop": false,
+      "arm": "source"
+    },
+    {
+      "id": "y4",
+      "stage": 2,
+      "drop": false,
+      "arm": "rolling"
+    },
+    {
+      "id": "y4",
+      "stage": 3,
+      "drop": true,
+      "arm": "source"
+    },
+    {
+      "id": "y4",
+      "stage": 3,
+      "drop": true,
+      "arm": "rolling"
+    },
+    {
+      "id": "y4",
+      "stage": 3,
+      "drop": false,
+      "arm": "rolling"
+    },
+    {
+      "id": "y4",
+      "stage": 3,
+      "drop": false,
+      "arm": "source"
+    },
+    {
+      "id": "y4",
+      "stage": 4,
+      "drop": false,
+      "arm": "source"
+    },
+    {
+      "id": "y4",
+      "stage": 4,
+      "drop": false,
+      "arm": "rolling"
+    },
+    {
+      "id": "y4",
+      "stage": 4,
+      "drop": true,
+      "arm": "rolling"
+    },
+    {
+      "id": "y4",
+      "stage": 4,
+      "drop": true,
+      "arm": "source"
+    },
+    {
+      "id": "y4",
+      "stage": 5,
+      "drop": true,
+      "arm": "source"
+    },
+    {
+      "id": "y4",
+      "stage": 5,
+      "drop": true,
+      "arm": "rolling"
+    },
+    {
+      "id": "y4",
+      "stage": 5,
+      "drop": false,
+      "arm": "rolling"
+    },
+    {
+      "id": "y4",
+      "stage": 5,
+      "drop": false,
+      "arm": "source"
+    },
+    {
+      "id": "x1",
+      "stage": 1,
+      "drop": false,
+      "arm": "rolling"
+    },
+    {
+      "id": "x1",
+      "stage": 2,
+      "drop": false,
+      "arm": "rolling"
+    },
+    {
+      "id": "x1",
+      "stage": 2,
+      "drop": false,
+      "arm": "source"
+    },
+    {
+      "id": "x1",
+      "stage": 3,
+      "drop": false,
+      "arm": "source"
+    },
+    {
+      "id": "x1",
+      "stage": 3,
+      "drop": false,
+      "arm": "rolling"
+    },
+    {
+      "id": "x1",
+      "stage": 3,
+      "drop": true,
+      "arm": "rolling"
+    },
+    {
+      "id": "x1",
+      "stage": 3,
+      "drop": true,
+      "arm": "source"
+    },
+    {
+      "id": "x1",
+      "stage": 4,
+      "drop": true,
+      "arm": "source"
+    },
+    {
+      "id": "x1",
+      "stage": 4,
+      "drop": true,
+      "arm": "rolling"
+    },
+    {
+      "id": "x1",
+      "stage": 4,
+      "drop": false,
+      "arm": "rolling"
+    },
+    {
+      "id": "x1",
+      "stage": 4,
+      "drop": false,
+      "arm": "source"
+    },
+    {
+      "id": "x1",
+      "stage": 5,
+      "drop": false,
+      "arm": "source"
+    },
+    {
+      "id": "x1",
+      "stage": 5,
+      "drop": false,
+      "arm": "rolling"
+    },
+    {
+      "id": "x1",
+      "stage": 5,
+      "drop": true,
+      "arm": "rolling"
+    },
+    {
+      "id": "x1",
+      "stage": 5,
+      "drop": true,
+      "arm": "source"
+    },
+    {
+      "id": "y2",
+      "stage": 1,
+      "drop": false,
+      "arm": "rolling"
+    },
+    {
+      "id": "y2",
+      "stage": 2,
+      "drop": false,
+      "arm": "source"
+    },
+    {
+      "id": "y2",
+      "stage": 2,
+      "drop": false,
+      "arm": "rolling"
+    },
+    {
+      "id": "y2",
+      "stage": 3,
+      "drop": true,
+      "arm": "source"
+    },
+    {
+      "id": "y2",
+      "stage": 3,
+      "drop": true,
+      "arm": "rolling"
+    },
+    {
+      "id": "y2",
+      "stage": 3,
+      "drop": false,
+      "arm": "rolling"
+    },
+    {
+      "id": "y2",
+      "stage": 3,
+      "drop": false,
+      "arm": "source"
+    },
+    {
+      "id": "y2",
+      "stage": 4,
+      "drop": false,
+      "arm": "source"
+    },
+    {
+      "id": "y2",
+      "stage": 4,
+      "drop": false,
+      "arm": "rolling"
+    },
+    {
+      "id": "y2",
+      "stage": 4,
+      "drop": true,
+      "arm": "rolling"
+    },
+    {
+      "id": "y2",
+      "stage": 4,
+      "drop": true,
+      "arm": "source"
+    },
+    {
+      "id": "y2",
+      "stage": 5,
+      "drop": true,
+      "arm": "source"
+    },
+    {
+      "id": "y2",
+      "stage": 5,
+      "drop": true,
+      "arm": "rolling"
+    },
+    {
+      "id": "y2",
+      "stage": 5,
+      "drop": false,
+      "arm": "rolling"
+    },
+    {
+      "id": "y2",
+      "stage": 5,
+      "drop": false,
+      "arm": "source"
+    },
+    {
+      "id": "x8",
+      "stage": 1,
+      "drop": false,
+      "arm": "rolling"
+    },
+    {
+      "id": "x8",
+      "stage": 2,
+      "drop": false,
+      "arm": "rolling"
+    },
+    {
+      "id": "x8",
+      "stage": 2,
+      "drop": false,
+      "arm": "source"
+    },
+    {
+      "id": "x8",
+      "stage": 3,
+      "drop": false,
+      "arm": "source"
+    },
+    {
+      "id": "x8",
+      "stage": 3,
+      "drop": false,
+      "arm": "rolling"
+    },
+    {
+      "id": "x8",
+      "stage": 3,
+      "drop": true,
+      "arm": "rolling"
+    },
+    {
+      "id": "x8",
+      "stage": 3,
+      "drop": true,
+      "arm": "source"
+    },
+    {
+      "id": "x8",
+      "stage": 4,
+      "drop": true,
+      "arm": "source"
+    },
+    {
+      "id": "x8",
+      "stage": 4,
+      "drop": true,
+      "arm": "rolling"
+    },
+    {
+      "id": "x8",
+      "stage": 4,
+      "drop": false,
+      "arm": "rolling"
+    },
+    {
+      "id": "x8",
+      "stage": 4,
+      "drop": false,
+      "arm": "source"
+    },
+    {
+      "id": "x8",
+      "stage": 5,
+      "drop": false,
+      "arm": "source"
+    },
+    {
+      "id": "x8",
+      "stage": 5,
+      "drop": false,
+      "arm": "rolling"
+    },
+    {
+      "id": "x8",
+      "stage": 5,
+      "drop": true,
+      "arm": "rolling"
+    },
+    {
+      "id": "x8",
+      "stage": 5,
+      "drop": true,
+      "arm": "source"
+    },
+    {
+      "id": "y8",
+      "stage": 1,
+      "drop": false,
+      "arm": "rolling"
+    },
+    {
+      "id": "y8",
+      "stage": 2,
+      "drop": false,
+      "arm": "source"
+    },
+    {
+      "id": "y8",
+      "stage": 2,
+      "drop": false,
+      "arm": "rolling"
+    },
+    {
+      "id": "y8",
+      "stage": 3,
+      "drop": true,
+      "arm": "source"
+    },
+    {
+      "id": "y8",
+      "stage": 3,
+      "drop": true,
+      "arm": "rolling"
+    },
+    {
+      "id": "y8",
+      "stage": 3,
+      "drop": false,
+      "arm": "rolling"
+    },
+    {
+      "id": "y8",
+      "stage": 3,
+      "drop": false,
+      "arm": "source"
+    },
+    {
+      "id": "y8",
+      "stage": 4,
+      "drop": false,
+      "arm": "source"
+    },
+    {
+      "id": "y8",
+      "stage": 4,
+      "drop": false,
+      "arm": "rolling"
+    },
+    {
+      "id": "y8",
+      "stage": 4,
+      "drop": true,
+      "arm": "rolling"
+    },
+    {
+      "id": "y8",
+      "stage": 4,
+      "drop": true,
+      "arm": "source"
+    },
+    {
+      "id": "y8",
+      "stage": 5,
+      "drop": true,
+      "arm": "source"
+    },
+    {
+      "id": "y8",
+      "stage": 5,
+      "drop": true,
+      "arm": "rolling"
+    },
+    {
+      "id": "y8",
+      "stage": 5,
+      "drop": false,
+      "arm": "rolling"
+    },
+    {
+      "id": "y8",
+      "stage": 5,
+      "drop": false,
+      "arm": "source"
+    },
+    {
+      "id": "x5",
+      "stage": 1,
+      "drop": false,
+      "arm": "rolling"
+    },
+    {
+      "id": "x5",
+      "stage": 2,
+      "drop": false,
+      "arm": "rolling"
+    },
+    {
+      "id": "x5",
+      "stage": 2,
+      "drop": false,
+      "arm": "source"
+    },
+    {
+      "id": "x5",
+      "stage": 3,
+      "drop": false,
+      "arm": "source"
+    },
+    {
+      "id": "x5",
+      "stage": 3,
+      "drop": false,
+      "arm": "rolling"
+    },
+    {
+      "id": "x5",
+      "stage": 3,
+      "drop": true,
+      "arm": "rolling"
+    },
+    {
+      "id": "x5",
+      "stage": 3,
+      "drop": true,
+      "arm": "source"
+    },
+    {
+      "id": "x5",
+      "stage": 4,
+      "drop": true,
+      "arm": "source"
+    },
+    {
+      "id": "x5",
+      "stage": 4,
+      "drop": true,
+      "arm": "rolling"
+    },
+    {
+      "id": "x5",
+      "stage": 4,
+      "drop": false,
+      "arm": "rolling"
+    },
+    {
+      "id": "x5",
+      "stage": 4,
+      "drop": false,
+      "arm": "source"
+    },
+    {
+      "id": "x5",
+      "stage": 5,
+      "drop": false,
+      "arm": "source"
+    },
+    {
+      "id": "x5",
+      "stage": 5,
+      "drop": false,
+      "arm": "rolling"
+    },
+    {
+      "id": "x5",
+      "stage": 5,
+      "drop": true,
+      "arm": "rolling"
+    },
+    {
+      "id": "x5",
+      "stage": 5,
+      "drop": true,
+      "arm": "source"
+    },
+    {
+      "id": "y7",
+      "stage": 1,
+      "drop": false,
+      "arm": "rolling"
+    },
+    {
+      "id": "y7",
+      "stage": 2,
+      "drop": false,
+      "arm": "source"
+    },
+    {
+      "id": "y7",
+      "stage": 2,
+      "drop": false,
+      "arm": "rolling"
+    },
+    {
+      "id": "y7",
+      "stage": 3,
+      "drop": true,
+      "arm": "source"
+    },
+    {
+      "id": "y7",
+      "stage": 3,
+      "drop": true,
+      "arm": "rolling"
+    },
+    {
+      "id": "y7",
+      "stage": 3,
+      "drop": false,
+      "arm": "rolling"
+    },
+    {
+      "id": "y7",
+      "stage": 3,
+      "drop": false,
+      "arm": "source"
+    },
+    {
+      "id": "y7",
+      "stage": 4,
+      "drop": false,
+      "arm": "source"
+    },
+    {
+      "id": "y7",
+      "stage": 4,
+      "drop": false,
+      "arm": "rolling"
+    },
+    {
+      "id": "y7",
+      "stage": 4,
+      "drop": true,
+      "arm": "rolling"
+    },
+    {
+      "id": "y7",
+      "stage": 4,
+      "drop": true,
+      "arm": "source"
+    },
+    {
+      "id": "y7",
+      "stage": 5,
+      "drop": true,
+      "arm": "source"
+    },
+    {
+      "id": "y7",
+      "stage": 5,
+      "drop": true,
+      "arm": "rolling"
+    },
+    {
+      "id": "y7",
+      "stage": 5,
+      "drop": false,
+      "arm": "rolling"
+    },
+    {
+      "id": "y7",
+      "stage": 5,
+      "drop": false,
+      "arm": "source"
+    },
+    {
+      "id": "y5",
+      "stage": 1,
+      "drop": false,
+      "arm": "rolling"
+    },
+    {
+      "id": "y5",
+      "stage": 2,
+      "drop": false,
+      "arm": "rolling"
+    },
+    {
+      "id": "y5",
+      "stage": 2,
+      "drop": false,
+      "arm": "source"
+    },
+    {
+      "id": "y5",
+      "stage": 3,
+      "drop": false,
+      "arm": "source"
+    },
+    {
+      "id": "y5",
+      "stage": 3,
+      "drop": false,
+      "arm": "rolling"
+    },
+    {
+      "id": "y5",
+      "stage": 3,
+      "drop": true,
+      "arm": "rolling"
+    },
+    {
+      "id": "y5",
+      "stage": 3,
+      "drop": true,
+      "arm": "source"
+    },
+    {
+      "id": "y5",
+      "stage": 4,
+      "drop": true,
+      "arm": "source"
+    },
+    {
+      "id": "y5",
+      "stage": 4,
+      "drop": true,
+      "arm": "rolling"
+    },
+    {
+      "id": "y5",
+      "stage": 4,
+      "drop": false,
+      "arm": "rolling"
+    },
+    {
+      "id": "y5",
+      "stage": 4,
+      "drop": false,
+      "arm": "source"
+    },
+    {
+      "id": "y5",
+      "stage": 5,
+      "drop": false,
+      "arm": "source"
+    },
+    {
+      "id": "y5",
+      "stage": 5,
+      "drop": false,
+      "arm": "rolling"
+    },
+    {
+      "id": "y5",
+      "stage": 5,
+      "drop": true,
+      "arm": "rolling"
+    },
+    {
+      "id": "y5",
+      "stage": 5,
+      "drop": true,
+      "arm": "source"
+    },
+    {
+      "id": "y1",
+      "stage": 1,
+      "drop": false,
+      "arm": "rolling"
+    },
+    {
+      "id": "y1",
+      "stage": 2,
+      "drop": false,
+      "arm": "source"
+    },
+    {
+      "id": "y1",
+      "stage": 2,
+      "drop": false,
+      "arm": "rolling"
+    },
+    {
+      "id": "y1",
+      "stage": 3,
+      "drop": true,
+      "arm": "source"
+    },
+    {
+      "id": "y1",
+      "stage": 3,
+      "drop": true,
+      "arm": "rolling"
+    },
+    {
+      "id": "y1",
+      "stage": 3,
+      "drop": false,
+      "arm": "rolling"
+    },
+    {
+      "id": "y1",
+      "stage": 3,
+      "drop": false,
+      "arm": "source"
+    },
+    {
+      "id": "y1",
+      "stage": 4,
+      "drop": false,
+      "arm": "source"
+    },
+    {
+      "id": "y1",
+      "stage": 4,
+      "drop": false,
+      "arm": "rolling"
+    },
+    {
+      "id": "y1",
+      "stage": 4,
+      "drop": true,
+      "arm": "rolling"
+    },
+    {
+      "id": "y1",
+      "stage": 4,
+      "drop": true,
+      "arm": "source"
+    },
+    {
+      "id": "y1",
+      "stage": 5,
+      "drop": true,
+      "arm": "source"
+    },
+    {
+      "id": "y1",
+      "stage": 5,
+      "drop": true,
+      "arm": "rolling"
+    },
+    {
+      "id": "y1",
+      "stage": 5,
+      "drop": false,
+      "arm": "rolling"
+    },
+    {
+      "id": "y1",
+      "stage": 5,
+      "drop": false,
+      "arm": "source"
+    },
+    {
+      "id": "x4",
+      "stage": 1,
+      "drop": false,
+      "arm": "rolling"
+    },
+    {
+      "id": "x4",
+      "stage": 2,
+      "drop": false,
+      "arm": "rolling"
+    },
+    {
+      "id": "x4",
+      "stage": 2,
+      "drop": false,
+      "arm": "source"
+    },
+    {
+      "id": "x4",
+      "stage": 3,
+      "drop": false,
+      "arm": "source"
+    },
+    {
+      "id": "x4",
+      "stage": 3,
+      "drop": false,
+      "arm": "rolling"
+    },
+    {
+      "id": "x4",
+      "stage": 3,
+      "drop": true,
+      "arm": "rolling"
+    },
+    {
+      "id": "x4",
+      "stage": 3,
+      "drop": true,
+      "arm": "source"
+    },
+    {
+      "id": "x4",
+      "stage": 4,
+      "drop": true,
+      "arm": "source"
+    },
+    {
+      "id": "x4",
+      "stage": 4,
+      "drop": true,
+      "arm": "rolling"
+    },
+    {
+      "id": "x4",
+      "stage": 4,
+      "drop": false,
+      "arm": "rolling"
+    },
+    {
+      "id": "x4",
+      "stage": 4,
+      "drop": false,
+      "arm": "source"
+    },
+    {
+      "id": "x4",
+      "stage": 5,
+      "drop": false,
+      "arm": "source"
+    },
+    {
+      "id": "x4",
+      "stage": 5,
+      "drop": false,
+      "arm": "rolling"
+    },
+    {
+      "id": "x4",
+      "stage": 5,
+      "drop": true,
+      "arm": "rolling"
+    },
+    {
+      "id": "x4",
+      "stage": 5,
+      "drop": true,
+      "arm": "source"
+    },
+    {
+      "id": "x3",
+      "stage": 1,
+      "drop": false,
+      "arm": "rolling"
+    },
+    {
+      "id": "x3",
+      "stage": 2,
+      "drop": false,
+      "arm": "source"
+    },
+    {
+      "id": "x3",
+      "stage": 2,
+      "drop": false,
+      "arm": "rolling"
+    },
+    {
+      "id": "x3",
+      "stage": 3,
+      "drop": true,
+      "arm": "source"
+    },
+    {
+      "id": "x3",
+      "stage": 3,
+      "drop": true,
+      "arm": "rolling"
+    },
+    {
+      "id": "x3",
+      "stage": 3,
+      "drop": false,
+      "arm": "rolling"
+    },
+    {
+      "id": "x3",
+      "stage": 3,
+      "drop": false,
+      "arm": "source"
+    },
+    {
+      "id": "x3",
+      "stage": 4,
+      "drop": false,
+      "arm": "source"
+    },
+    {
+      "id": "x3",
+      "stage": 4,
+      "drop": false,
+      "arm": "rolling"
+    },
+    {
+      "id": "x3",
+      "stage": 4,
+      "drop": true,
+      "arm": "rolling"
+    },
+    {
+      "id": "x3",
+      "stage": 4,
+      "drop": true,
+      "arm": "source"
+    },
+    {
+      "id": "x3",
+      "stage": 5,
+      "drop": true,
+      "arm": "source"
+    },
+    {
+      "id": "x3",
+      "stage": 5,
+      "drop": true,
+      "arm": "rolling"
+    },
+    {
+      "id": "x3",
+      "stage": 5,
+      "drop": false,
+      "arm": "rolling"
+    },
+    {
+      "id": "x3",
+      "stage": 5,
+      "drop": false,
+      "arm": "source"
+    },
+    {
+      "id": "x2",
+      "stage": 1,
+      "drop": false,
+      "arm": "rolling"
+    },
+    {
+      "id": "x2",
+      "stage": 2,
+      "drop": false,
+      "arm": "rolling"
+    },
+    {
+      "id": "x2",
+      "stage": 2,
+      "drop": false,
+      "arm": "source"
+    },
+    {
+      "id": "x2",
+      "stage": 3,
+      "drop": false,
+      "arm": "source"
+    },
+    {
+      "id": "x2",
+      "stage": 3,
+      "drop": false,
+      "arm": "rolling"
+    },
+    {
+      "id": "x2",
+      "stage": 3,
+      "drop": true,
+      "arm": "rolling"
+    },
+    {
+      "id": "x2",
+      "stage": 3,
+      "drop": true,
+      "arm": "source"
+    },
+    {
+      "id": "x2",
+      "stage": 4,
+      "drop": true,
+      "arm": "source"
+    },
+    {
+      "id": "x2",
+      "stage": 4,
+      "drop": true,
+      "arm": "rolling"
+    },
+    {
+      "id": "x2",
+      "stage": 4,
+      "drop": false,
+      "arm": "rolling"
+    },
+    {
+      "id": "x2",
+      "stage": 4,
+      "drop": false,
+      "arm": "source"
+    },
+    {
+      "id": "x2",
+      "stage": 5,
+      "drop": false,
+      "arm": "source"
+    },
+    {
+      "id": "x2",
+      "stage": 5,
+      "drop": false,
+      "arm": "rolling"
+    },
+    {
+      "id": "x2",
+      "stage": 5,
+      "drop": true,
+      "arm": "rolling"
+    },
+    {
+      "id": "x2",
+      "stage": 5,
+      "drop": true,
+      "arm": "source"
+    },
+    {
+      "id": "y6",
+      "stage": 1,
+      "drop": false,
+      "arm": "rolling"
+    },
+    {
+      "id": "y6",
+      "stage": 2,
+      "drop": false,
+      "arm": "source"
+    },
+    {
+      "id": "y6",
+      "stage": 2,
+      "drop": false,
+      "arm": "rolling"
+    },
+    {
+      "id": "y6",
+      "stage": 3,
+      "drop": true,
+      "arm": "source"
+    },
+    {
+      "id": "y6",
+      "stage": 3,
+      "drop": true,
+      "arm": "rolling"
+    },
+    {
+      "id": "y6",
+      "stage": 3,
+      "drop": false,
+      "arm": "rolling"
+    },
+    {
+      "id": "y6",
+      "stage": 3,
+      "drop": false,
+      "arm": "source"
+    },
+    {
+      "id": "y6",
+      "stage": 4,
+      "drop": false,
+      "arm": "source"
+    },
+    {
+      "id": "y6",
+      "stage": 4,
+      "drop": false,
+      "arm": "rolling"
+    },
+    {
+      "id": "y6",
+      "stage": 4,
+      "drop": true,
+      "arm": "rolling"
+    },
+    {
+      "id": "y6",
+      "stage": 4,
+      "drop": true,
+      "arm": "source"
+    },
+    {
+      "id": "y6",
+      "stage": 5,
+      "drop": true,
+      "arm": "source"
+    },
+    {
+      "id": "y6",
+      "stage": 5,
+      "drop": true,
+      "arm": "rolling"
+    },
+    {
+      "id": "y6",
+      "stage": 5,
+      "drop": false,
+      "arm": "rolling"
+    },
+    {
+      "id": "y6",
+      "stage": 5,
+      "drop": false,
+      "arm": "source"
+    },
+    {
+      "id": "y3",
+      "stage": 1,
+      "drop": false,
+      "arm": "rolling"
+    },
+    {
+      "id": "y3",
+      "stage": 2,
+      "drop": false,
+      "arm": "rolling"
+    },
+    {
+      "id": "y3",
+      "stage": 2,
+      "drop": false,
+      "arm": "source"
+    },
+    {
+      "id": "y3",
+      "stage": 3,
+      "drop": false,
+      "arm": "source"
+    },
+    {
+      "id": "y3",
+      "stage": 3,
+      "drop": false,
+      "arm": "rolling"
+    },
+    {
+      "id": "y3",
+      "stage": 3,
+      "drop": true,
+      "arm": "rolling"
+    },
+    {
+      "id": "y3",
+      "stage": 3,
+      "drop": true,
+      "arm": "source"
+    },
+    {
+      "id": "y3",
+      "stage": 4,
+      "drop": true,
+      "arm": "source"
+    },
+    {
+      "id": "y3",
+      "stage": 4,
+      "drop": true,
+      "arm": "rolling"
+    },
+    {
+      "id": "y3",
+      "stage": 4,
+      "drop": false,
+      "arm": "rolling"
+    },
+    {
+      "id": "y3",
+      "stage": 4,
+      "drop": false,
+      "arm": "source"
+    },
+    {
+      "id": "y3",
+      "stage": 5,
+      "drop": false,
+      "arm": "source"
+    },
+    {
+      "id": "y3",
+      "stage": 5,
+      "drop": false,
+      "arm": "rolling"
+    },
+    {
+      "id": "y3",
+      "stage": 5,
+      "drop": true,
+      "arm": "rolling"
+    },
+    {
+      "id": "y3",
+      "stage": 5,
+      "drop": true,
+      "arm": "source"
+    },
+    {
+      "id": "x6",
+      "stage": 1,
+      "drop": false,
+      "arm": "rolling"
+    },
+    {
+      "id": "x6",
+      "stage": 2,
+      "drop": false,
+      "arm": "source"
+    },
+    {
+      "id": "x6",
+      "stage": 2,
+      "drop": false,
+      "arm": "rolling"
+    },
+    {
+      "id": "x6",
+      "stage": 3,
+      "drop": true,
+      "arm": "source"
+    },
+    {
+      "id": "x6",
+      "stage": 3,
+      "drop": true,
+      "arm": "rolling"
+    },
+    {
+      "id": "x6",
+      "stage": 3,
+      "drop": false,
+      "arm": "rolling"
+    },
+    {
+      "id": "x6",
+      "stage": 3,
+      "drop": false,
+      "arm": "source"
+    },
+    {
+      "id": "x6",
+      "stage": 4,
+      "drop": false,
+      "arm": "source"
+    },
+    {
+      "id": "x6",
+      "stage": 4,
+      "drop": false,
+      "arm": "rolling"
+    },
+    {
+      "id": "x6",
+      "stage": 4,
+      "drop": true,
+      "arm": "rolling"
+    },
+    {
+      "id": "x6",
+      "stage": 4,
+      "drop": true,
+      "arm": "source"
+    },
+    {
+      "id": "x6",
+      "stage": 5,
+      "drop": true,
+      "arm": "source"
+    },
+    {
+      "id": "x6",
+      "stage": 5,
+      "drop": true,
+      "arm": "rolling"
+    },
+    {
+      "id": "x6",
+      "stage": 5,
+      "drop": false,
+      "arm": "rolling"
+    },
+    {
+      "id": "x6",
+      "stage": 5,
+      "drop": false,
+      "arm": "source"
+    },
+    {
+      "id": "x7",
+      "stage": 1,
+      "drop": false,
+      "arm": "rolling"
+    },
+    {
+      "id": "x7",
+      "stage": 2,
+      "drop": false,
+      "arm": "rolling"
+    },
+    {
+      "id": "x7",
+      "stage": 2,
+      "drop": false,
+      "arm": "source"
+    },
+    {
+      "id": "x7",
+      "stage": 3,
+      "drop": false,
+      "arm": "source"
+    },
+    {
+      "id": "x7",
+      "stage": 3,
+      "drop": false,
+      "arm": "rolling"
+    },
+    {
+      "id": "x7",
+      "stage": 3,
+      "drop": true,
+      "arm": "rolling"
+    },
+    {
+      "id": "x7",
+      "stage": 3,
+      "drop": true,
+      "arm": "source"
+    },
+    {
+      "id": "x7",
+      "stage": 4,
+      "drop": true,
+      "arm": "source"
+    },
+    {
+      "id": "x7",
+      "stage": 4,
+      "drop": true,
+      "arm": "rolling"
+    },
+    {
+      "id": "x7",
+      "stage": 4,
+      "drop": false,
+      "arm": "rolling"
+    },
+    {
+      "id": "x7",
+      "stage": 4,
+      "drop": false,
+      "arm": "source"
+    },
+    {
+      "id": "x7",
+      "stage": 5,
+      "drop": false,
+      "arm": "source"
+    },
+    {
+      "id": "x7",
+      "stage": 5,
+      "drop": false,
+      "arm": "rolling"
+    },
+    {
+      "id": "x7",
+      "stage": 5,
+      "drop": true,
+      "arm": "rolling"
+    },
+    {
+      "id": "x7",
+      "stage": 5,
+      "drop": true,
+      "arm": "source"
+    }
+  ],
+  "mainSchedule": [
+    {
+      "id": "x3",
+      "stage": 5,
+      "branch": "cancel",
+      "order": [
+        "rolling",
+        "source",
+        "prior",
+        "raw"
+      ]
+    },
+    {
+      "id": "x3",
+      "stage": 5,
+      "branch": "aside",
+      "order": [
+        "raw",
+        "prior",
+        "source",
+        "rolling"
+      ]
+    },
+    {
+      "id": "y2",
+      "stage": 5,
+      "branch": "keep",
+      "order": [
+        "rolling",
+        "source",
+        "prior",
+        "raw"
+      ]
+    },
+    {
+      "id": "y6",
+      "stage": 5,
+      "branch": "keep",
+      "order": [
+        "rolling",
+        "source",
+        "prior",
+        "raw"
+      ]
+    },
+    {
+      "id": "x7",
+      "stage": 3,
+      "branch": "withdrawn",
+      "order": [
+        "rolling",
+        "source"
+      ]
+    },
+    {
+      "id": "y7",
+      "stage": 3,
+      "branch": "keep",
+      "order": [
+        "source",
+        "rolling"
+      ]
+    },
+    {
+      "id": "x2",
+      "stage": 5,
+      "branch": "revise",
+      "order": [
+        "raw",
+        "prior",
+        "source",
+        "rolling"
+      ]
+    },
+    {
+      "id": "x7",
+      "stage": 5,
+      "branch": "otherCancel",
+      "order": [
+        "raw",
+        "prior",
+        "source",
+        "rolling"
+      ]
+    },
+    {
+      "id": "y1",
+      "stage": 3,
+      "branch": "withdrawn",
+      "order": [
+        "rolling",
+        "source"
+      ]
+    },
+    {
+      "id": "y4",
+      "stage": 5,
+      "branch": "keep",
+      "order": [
+        "raw",
+        "prior",
+        "source",
+        "rolling"
+      ]
+    },
+    {
+      "id": "x8",
+      "stage": 5,
+      "branch": "revise",
+      "order": [
+        "rolling",
+        "source",
+        "prior",
+        "raw"
+      ]
+    },
+    {
+      "id": "y1",
+      "stage": 5,
+      "branch": "revise",
+      "order": [
+        "source",
+        "raw",
+        "rolling",
+        "prior"
+      ]
+    },
+    {
+      "id": "x6",
+      "stage": 5,
+      "branch": "otherCancel",
+      "order": [
+        "source",
+        "raw",
+        "rolling",
+        "prior"
+      ]
+    },
+    {
+      "id": "x8",
+      "stage": 5,
+      "branch": "keep",
+      "order": [
+        "raw",
+        "prior",
+        "source",
+        "rolling"
+      ]
+    },
+    {
+      "id": "y4",
+      "stage": 3,
+      "branch": "withdrawn",
+      "order": [
+        "source",
+        "rolling"
+      ]
+    },
+    {
+      "id": "y2",
+      "stage": 3,
+      "branch": "withdrawn",
+      "order": [
+        "source",
+        "rolling"
+      ]
+    },
+    {
+      "id": "x3",
+      "stage": 3,
+      "branch": "keep",
+      "order": [
+        "source",
+        "rolling"
+      ]
+    },
+    {
+      "id": "y7",
+      "stage": 5,
+      "branch": "withdrawn",
+      "order": [
+        "source",
+        "raw",
+        "rolling",
+        "prior"
+      ]
+    },
+    {
+      "id": "x2",
+      "stage": 5,
+      "branch": "otherCancel",
+      "order": [
+        "source",
+        "raw",
+        "rolling",
+        "prior"
+      ]
+    },
+    {
+      "id": "x6",
+      "stage": 5,
+      "branch": "aside",
+      "order": [
+        "source",
+        "raw",
+        "rolling",
+        "prior"
+      ]
+    },
+    {
+      "id": "x5",
+      "stage": 3,
+      "branch": "withdrawn",
+      "order": [
+        "rolling",
+        "source"
+      ]
+    },
+    {
+      "id": "x7",
+      "stage": 5,
+      "branch": "aside",
+      "order": [
+        "raw",
+        "prior",
+        "source",
+        "rolling"
+      ]
+    },
+    {
+      "id": "y7",
+      "stage": 3,
+      "branch": "withdrawn",
+      "order": [
+        "rolling",
+        "source"
+      ]
+    },
+    {
+      "id": "y3",
+      "stage": 5,
+      "branch": "revise",
+      "order": [
+        "prior",
+        "rolling",
+        "raw",
+        "source"
+      ]
+    },
+    {
+      "id": "y5",
+      "stage": 5,
+      "branch": "otherCancel",
+      "order": [
+        "rolling",
+        "source",
+        "prior",
+        "raw"
+      ]
+    },
+    {
+      "id": "y2",
+      "stage": 3,
+      "branch": "keep",
+      "order": [
+        "rolling",
+        "source"
+      ]
+    },
+    {
+      "id": "x1",
+      "stage": 5,
+      "branch": "keep",
+      "order": [
+        "prior",
+        "rolling",
+        "raw",
+        "source"
+      ]
+    },
+    {
+      "id": "x3",
+      "stage": 5,
+      "branch": "otherCancel",
+      "order": [
+        "raw",
+        "prior",
+        "source",
+        "rolling"
+      ]
+    },
+    {
+      "id": "y6",
+      "stage": 5,
+      "branch": "revise",
+      "order": [
+        "raw",
+        "prior",
+        "source",
+        "rolling"
+      ]
+    },
+    {
+      "id": "y1",
+      "stage": 5,
+      "branch": "withdrawn",
+      "order": [
+        "prior",
+        "rolling",
+        "raw",
+        "source"
+      ]
+    },
+    {
+      "id": "x4",
+      "stage": 5,
+      "branch": "revise",
+      "order": [
+        "rolling",
+        "source",
+        "prior",
+        "raw"
+      ]
+    },
+    {
+      "id": "y1",
+      "stage": 5,
+      "branch": "keep",
+      "order": [
+        "prior",
+        "rolling",
+        "raw",
+        "source"
+      ]
+    },
+    {
+      "id": "y5",
+      "stage": 5,
+      "branch": "cancel",
+      "order": [
+        "raw",
+        "prior",
+        "source",
+        "rolling"
+      ]
+    },
+    {
+      "id": "x3",
+      "stage": 5,
+      "branch": "withdrawn",
+      "order": [
+        "source",
+        "raw",
+        "rolling",
+        "prior"
+      ]
+    },
+    {
+      "id": "x4",
+      "stage": 5,
+      "branch": "aside",
+      "order": [
+        "prior",
+        "rolling",
+        "raw",
+        "source"
+      ]
+    },
+    {
+      "id": "y3",
+      "stage": 5,
+      "branch": "otherCancel",
+      "order": [
+        "raw",
+        "prior",
+        "source",
+        "rolling"
+      ]
+    },
+    {
+      "id": "x5",
+      "stage": 3,
+      "branch": "keep",
+      "order": [
+        "source",
+        "rolling"
+      ]
+    },
+    {
+      "id": "y5",
+      "stage": 5,
+      "branch": "revise",
+      "order": [
+        "source",
+        "raw",
+        "rolling",
+        "prior"
+      ]
+    },
+    {
+      "id": "y7",
+      "stage": 5,
+      "branch": "aside",
+      "order": [
+        "raw",
+        "prior",
+        "source",
+        "rolling"
+      ]
+    },
+    {
+      "id": "y3",
+      "stage": 5,
+      "branch": "keep",
+      "order": [
+        "source",
+        "raw",
+        "rolling",
+        "prior"
+      ]
+    },
+    {
+      "id": "y6",
+      "stage": 5,
+      "branch": "withdrawn",
+      "order": [
+        "rolling",
+        "source",
+        "prior",
+        "raw"
+      ]
+    },
+    {
+      "id": "y2",
+      "stage": 5,
+      "branch": "aside",
+      "order": [
+        "source",
+        "raw",
+        "rolling",
+        "prior"
+      ]
+    },
+    {
+      "id": "y3",
+      "stage": 5,
+      "branch": "aside",
+      "order": [
+        "raw",
+        "prior",
+        "source",
+        "rolling"
+      ]
+    },
+    {
+      "id": "x8",
+      "stage": 5,
+      "branch": "aside",
+      "order": [
+        "prior",
+        "rolling",
+        "raw",
+        "source"
+      ]
+    },
+    {
+      "id": "y3",
+      "stage": 5,
+      "branch": "withdrawn",
+      "order": [
+        "source",
+        "raw",
+        "rolling",
+        "prior"
+      ]
+    },
+    {
+      "id": "y4",
+      "stage": 5,
+      "branch": "cancel",
+      "order": [
+        "source",
+        "raw",
+        "rolling",
+        "prior"
+      ]
+    },
+    {
+      "id": "x7",
+      "stage": 5,
+      "branch": "cancel",
+      "order": [
+        "rolling",
+        "source",
+        "prior",
+        "raw"
+      ]
+    },
+    {
+      "id": "x6",
+      "stage": 3,
+      "branch": "withdrawn",
+      "order": [
+        "source",
+        "rolling"
+      ]
+    },
+    {
+      "id": "x7",
+      "stage": 3,
+      "branch": "keep",
+      "order": [
+        "source",
+        "rolling"
+      ]
+    },
+    {
+      "id": "x2",
+      "stage": 5,
+      "branch": "withdrawn",
+      "order": [
+        "rolling",
+        "source",
+        "prior",
+        "raw"
+      ]
+    },
+    {
+      "id": "x5",
+      "stage": 5,
+      "branch": "revise",
+      "order": [
+        "source",
+        "raw",
+        "rolling",
+        "prior"
+      ]
+    },
+    {
+      "id": "x5",
+      "stage": 5,
+      "branch": "otherCancel",
+      "order": [
+        "rolling",
+        "source",
+        "prior",
+        "raw"
+      ]
+    },
+    {
+      "id": "x2",
+      "stage": 3,
+      "branch": "keep",
+      "order": [
+        "rolling",
+        "source"
+      ]
+    },
+    {
+      "id": "x3",
+      "stage": 3,
+      "branch": "withdrawn",
+      "order": [
+        "rolling",
+        "source"
+      ]
+    },
+    {
+      "id": "y6",
+      "stage": 5,
+      "branch": "aside",
+      "order": [
+        "source",
+        "raw",
+        "rolling",
+        "prior"
+      ]
+    },
+    {
+      "id": "x3",
+      "stage": 5,
+      "branch": "keep",
+      "order": [
+        "source",
+        "raw",
+        "rolling",
+        "prior"
+      ]
+    },
+    {
+      "id": "y8",
+      "stage": 5,
+      "branch": "cancel",
+      "order": [
+        "source",
+        "raw",
+        "rolling",
+        "prior"
+      ]
+    },
+    {
+      "id": "y5",
+      "stage": 3,
+      "branch": "withdrawn",
+      "order": [
+        "rolling",
+        "source"
+      ]
+    },
+    {
+      "id": "y8",
+      "stage": 3,
+      "branch": "withdrawn",
+      "order": [
+        "source",
+        "rolling"
+      ]
+    },
+    {
+      "id": "y2",
+      "stage": 5,
+      "branch": "cancel",
+      "order": [
+        "prior",
+        "rolling",
+        "raw",
+        "source"
+      ]
+    },
+    {
+      "id": "x6",
+      "stage": 5,
+      "branch": "keep",
+      "order": [
+        "rolling",
+        "source",
+        "prior",
+        "raw"
+      ]
+    },
+    {
+      "id": "x3",
+      "stage": 5,
+      "branch": "revise",
+      "order": [
+        "prior",
+        "rolling",
+        "raw",
+        "source"
+      ]
+    },
+    {
+      "id": "y7",
+      "stage": 5,
+      "branch": "revise",
+      "order": [
+        "prior",
+        "rolling",
+        "raw",
+        "source"
+      ]
+    },
+    {
+      "id": "y1",
+      "stage": 5,
+      "branch": "otherCancel",
+      "order": [
+        "rolling",
+        "source",
+        "prior",
+        "raw"
+      ]
+    },
+    {
+      "id": "y4",
+      "stage": 5,
+      "branch": "otherCancel",
+      "order": [
+        "prior",
+        "rolling",
+        "raw",
+        "source"
+      ]
+    },
+    {
+      "id": "x1",
+      "stage": 5,
+      "branch": "cancel",
+      "order": [
+        "raw",
+        "prior",
+        "source",
+        "rolling"
+      ]
+    },
+    {
+      "id": "y7",
+      "stage": 5,
+      "branch": "otherCancel",
+      "order": [
+        "raw",
+        "prior",
+        "source",
+        "rolling"
+      ]
+    },
+    {
+      "id": "x1",
+      "stage": 3,
+      "branch": "keep",
+      "order": [
+        "source",
+        "rolling"
+      ]
+    },
+    {
+      "id": "y1",
+      "stage": 3,
+      "branch": "keep",
+      "order": [
+        "source",
+        "rolling"
+      ]
+    },
+    {
+      "id": "y8",
+      "stage": 5,
+      "branch": "otherCancel",
+      "order": [
+        "prior",
+        "rolling",
+        "raw",
+        "source"
+      ]
+    },
+    {
+      "id": "x8",
+      "stage": 5,
+      "branch": "withdrawn",
+      "order": [
+        "raw",
+        "prior",
+        "source",
+        "rolling"
+      ]
+    },
+    {
+      "id": "x2",
+      "stage": 3,
+      "branch": "withdrawn",
+      "order": [
+        "source",
+        "rolling"
+      ]
+    },
+    {
+      "id": "x7",
+      "stage": 5,
+      "branch": "keep",
+      "order": [
+        "source",
+        "raw",
+        "rolling",
+        "prior"
+      ]
+    },
+    {
+      "id": "y2",
+      "stage": 5,
+      "branch": "otherCancel",
+      "order": [
+        "source",
+        "raw",
+        "rolling",
+        "prior"
+      ]
+    },
+    {
+      "id": "y5",
+      "stage": 5,
+      "branch": "aside",
+      "order": [
+        "rolling",
+        "source",
+        "prior",
+        "raw"
+      ]
+    },
+    {
+      "id": "y3",
+      "stage": 3,
+      "branch": "keep",
+      "order": [
+        "source",
+        "rolling"
+      ]
+    },
+    {
+      "id": "y1",
+      "stage": 5,
+      "branch": "cancel",
+      "order": [
+        "raw",
+        "prior",
+        "source",
+        "rolling"
+      ]
+    },
+    {
+      "id": "x4",
+      "stage": 5,
+      "branch": "keep",
+      "order": [
+        "raw",
+        "prior",
+        "source",
+        "rolling"
+      ]
+    },
+    {
+      "id": "y2",
+      "stage": 5,
+      "branch": "revise",
+      "order": [
+        "raw",
+        "prior",
+        "source",
+        "rolling"
+      ]
+    },
+    {
+      "id": "y8",
+      "stage": 5,
+      "branch": "keep",
+      "order": [
+        "raw",
+        "prior",
+        "source",
+        "rolling"
+      ]
+    },
+    {
+      "id": "y5",
+      "stage": 5,
+      "branch": "withdrawn",
+      "order": [
+        "prior",
+        "rolling",
+        "raw",
+        "source"
+      ]
+    },
+    {
+      "id": "y3",
+      "stage": 5,
+      "branch": "cancel",
+      "order": [
+        "rolling",
+        "source",
+        "prior",
+        "raw"
+      ]
+    },
+    {
+      "id": "y8",
+      "stage": 5,
+      "branch": "withdrawn",
+      "order": [
+        "raw",
+        "prior",
+        "source",
+        "rolling"
+      ]
+    },
+    {
+      "id": "y4",
+      "stage": 5,
+      "branch": "aside",
+      "order": [
+        "prior",
+        "rolling",
+        "raw",
+        "source"
+      ]
+    },
+    {
+      "id": "x8",
+      "stage": 3,
+      "branch": "withdrawn",
+      "order": [
+        "source",
+        "rolling"
+      ]
+    },
+    {
+      "id": "y2",
+      "stage": 5,
+      "branch": "withdrawn",
+      "order": [
+        "rolling",
+        "source",
+        "prior",
+        "raw"
+      ]
+    },
+    {
+      "id": "x4",
+      "stage": 5,
+      "branch": "withdrawn",
+      "order": [
+        "raw",
+        "prior",
+        "source",
+        "rolling"
+      ]
+    },
+    {
+      "id": "x2",
+      "stage": 5,
+      "branch": "keep",
+      "order": [
+        "rolling",
+        "source",
+        "prior",
+        "raw"
+      ]
+    },
+    {
+      "id": "y4",
+      "stage": 3,
+      "branch": "keep",
+      "order": [
+        "rolling",
+        "source"
+      ]
+    },
+    {
+      "id": "x6",
+      "stage": 3,
+      "branch": "keep",
+      "order": [
+        "rolling",
+        "source"
+      ]
+    },
+    {
+      "id": "x5",
+      "stage": 5,
+      "branch": "cancel",
+      "order": [
+        "raw",
+        "prior",
+        "source",
+        "rolling"
+      ]
+    },
+    {
+      "id": "x4",
+      "stage": 5,
+      "branch": "otherCancel",
+      "order": [
+        "prior",
+        "rolling",
+        "raw",
+        "source"
+      ]
+    },
+    {
+      "id": "x7",
+      "stage": 5,
+      "branch": "withdrawn",
+      "order": [
+        "source",
+        "raw",
+        "rolling",
+        "prior"
+      ]
+    },
+    {
+      "id": "x8",
+      "stage": 5,
+      "branch": "otherCancel",
+      "order": [
+        "prior",
+        "rolling",
+        "raw",
+        "source"
+      ]
+    },
+    {
+      "id": "y6",
+      "stage": 5,
+      "branch": "otherCancel",
+      "order": [
+        "source",
+        "raw",
+        "rolling",
+        "prior"
+      ]
+    },
+    {
+      "id": "x2",
+      "stage": 5,
+      "branch": "aside",
+      "order": [
+        "source",
+        "raw",
+        "rolling",
+        "prior"
+      ]
+    },
+    {
+      "id": "x6",
+      "stage": 5,
+      "branch": "revise",
+      "order": [
+        "raw",
+        "prior",
+        "source",
+        "rolling"
+      ]
+    },
+    {
+      "id": "y4",
+      "stage": 5,
+      "branch": "revise",
+      "order": [
+        "rolling",
+        "source",
+        "prior",
+        "raw"
+      ]
+    },
+    {
+      "id": "y7",
+      "stage": 5,
+      "branch": "cancel",
+      "order": [
+        "rolling",
+        "source",
+        "prior",
+        "raw"
+      ]
+    },
+    {
+      "id": "x8",
+      "stage": 5,
+      "branch": "cancel",
+      "order": [
+        "source",
+        "raw",
+        "rolling",
+        "prior"
+      ]
+    },
+    {
+      "id": "x1",
+      "stage": 5,
+      "branch": "otherCancel",
+      "order": [
+        "rolling",
+        "source",
+        "prior",
+        "raw"
+      ]
+    },
+    {
+      "id": "y6",
+      "stage": 5,
+      "branch": "cancel",
+      "order": [
+        "prior",
+        "rolling",
+        "raw",
+        "source"
+      ]
+    },
+    {
+      "id": "x4",
+      "stage": 3,
+      "branch": "keep",
+      "order": [
+        "rolling",
+        "source"
+      ]
+    },
+    {
+      "id": "x2",
+      "stage": 5,
+      "branch": "cancel",
+      "order": [
+        "prior",
+        "rolling",
+        "raw",
+        "source"
+      ]
+    },
+    {
+      "id": "y1",
+      "stage": 5,
+      "branch": "aside",
+      "order": [
+        "rolling",
+        "source",
+        "prior",
+        "raw"
+      ]
+    },
+    {
+      "id": "x8",
+      "stage": 3,
+      "branch": "keep",
+      "order": [
+        "rolling",
+        "source"
+      ]
+    },
+    {
+      "id": "x6",
+      "stage": 5,
+      "branch": "withdrawn",
+      "order": [
+        "rolling",
+        "source",
+        "prior",
+        "raw"
+      ]
+    },
+    {
+      "id": "y6",
+      "stage": 3,
+      "branch": "withdrawn",
+      "order": [
+        "source",
+        "rolling"
+      ]
+    },
+    {
+      "id": "y4",
+      "stage": 5,
+      "branch": "withdrawn",
+      "order": [
+        "raw",
+        "prior",
+        "source",
+        "rolling"
+      ]
+    },
+    {
+      "id": "x5",
+      "stage": 5,
+      "branch": "withdrawn",
+      "order": [
+        "prior",
+        "rolling",
+        "raw",
+        "source"
+      ]
+    },
+    {
+      "id": "x1",
+      "stage": 5,
+      "branch": "aside",
+      "order": [
+        "rolling",
+        "source",
+        "prior",
+        "raw"
+      ]
+    },
+    {
+      "id": "x7",
+      "stage": 5,
+      "branch": "revise",
+      "order": [
+        "prior",
+        "rolling",
+        "raw",
+        "source"
+      ]
+    },
+    {
+      "id": "y8",
+      "stage": 3,
+      "branch": "keep",
+      "order": [
+        "rolling",
+        "source"
+      ]
+    },
+    {
+      "id": "x5",
+      "stage": 5,
+      "branch": "keep",
+      "order": [
+        "prior",
+        "rolling",
+        "raw",
+        "source"
+      ]
+    },
+    {
+      "id": "x1",
+      "stage": 3,
+      "branch": "withdrawn",
+      "order": [
+        "rolling",
+        "source"
+      ]
+    },
+    {
+      "id": "x1",
+      "stage": 5,
+      "branch": "withdrawn",
+      "order": [
+        "prior",
+        "rolling",
+        "raw",
+        "source"
+      ]
+    },
+    {
+      "id": "x4",
+      "stage": 5,
+      "branch": "cancel",
+      "order": [
+        "source",
+        "raw",
+        "rolling",
+        "prior"
+      ]
+    },
+    {
+      "id": "x6",
+      "stage": 5,
+      "branch": "cancel",
+      "order": [
+        "prior",
+        "rolling",
+        "raw",
+        "source"
+      ]
+    },
+    {
+      "id": "x5",
+      "stage": 5,
+      "branch": "aside",
+      "order": [
+        "rolling",
+        "source",
+        "prior",
+        "raw"
+      ]
+    },
+    {
+      "id": "y5",
+      "stage": 5,
+      "branch": "keep",
+      "order": [
+        "prior",
+        "rolling",
+        "raw",
+        "source"
+      ]
+    },
+    {
+      "id": "y5",
+      "stage": 3,
+      "branch": "keep",
+      "order": [
+        "source",
+        "rolling"
+      ]
+    },
+    {
+      "id": "y8",
+      "stage": 5,
+      "branch": "revise",
+      "order": [
+        "rolling",
+        "source",
+        "prior",
+        "raw"
+      ]
+    },
+    {
+      "id": "y6",
+      "stage": 3,
+      "branch": "keep",
+      "order": [
+        "rolling",
+        "source"
+      ]
+    },
+    {
+      "id": "y3",
+      "stage": 3,
+      "branch": "withdrawn",
+      "order": [
+        "rolling",
+        "source"
+      ]
+    },
+    {
+      "id": "y8",
+      "stage": 5,
+      "branch": "aside",
+      "order": [
+        "prior",
+        "rolling",
+        "raw",
+        "source"
+      ]
+    },
+    {
+      "id": "y7",
+      "stage": 5,
+      "branch": "keep",
+      "order": [
+        "source",
+        "raw",
+        "rolling",
+        "prior"
+      ]
+    },
+    {
+      "id": "x1",
+      "stage": 5,
+      "branch": "revise",
+      "order": [
+        "source",
+        "raw",
+        "rolling",
+        "prior"
+      ]
+    },
+    {
+      "id": "x4",
+      "stage": 3,
+      "branch": "withdrawn",
+      "order": [
+        "source",
+        "rolling"
+      ]
+    }
+  ],
+  "picks": [
+    {
+      "key": "pick-081",
+      "id": "y1",
+      "drop": true,
+      "stage": 3
+    },
+    {
+      "key": "pick-028",
+      "id": "x4",
+      "drop": false,
+      "stage": 1
+    },
+    {
+      "key": "pick-116",
+      "id": "y5",
+      "drop": false,
+      "stage": 8
+    },
+    {
+      "key": "pick-103",
+      "id": "y4",
+      "drop": false,
+      "stage": 4
+    },
+    {
+      "key": "pick-043",
+      "id": "x5",
+      "drop": false,
+      "stage": 7
+    },
+    {
+      "key": "pick-011",
+      "id": "x2",
+      "drop": false,
+      "stage": 2
+    },
+    {
+      "key": "pick-036",
+      "id": "x4",
+      "drop": true,
+      "stage": 3
+    },
+    {
+      "key": "pick-060",
+      "id": "x7",
+      "drop": false,
+      "stage": 6
+    },
+    {
+      "key": "pick-053",
+      "id": "x6",
+      "drop": false,
+      "stage": 8
+    },
+    {
+      "key": "pick-021",
+      "id": "x3",
+      "drop": false,
+      "stage": 3
+    },
+    {
+      "key": "pick-024",
+      "id": "x3",
+      "drop": false,
+      "stage": 6
+    },
+    {
+      "key": "pick-008",
+      "id": "x1",
+      "drop": false,
+      "stage": 8
+    },
+    {
+      "key": "pick-045",
+      "id": "x5",
+      "drop": true,
+      "stage": 3
+    },
+    {
+      "key": "pick-049",
+      "id": "x6",
+      "drop": false,
+      "stage": 4
+    },
+    {
+      "key": "pick-124",
+      "id": "y6",
+      "drop": false,
+      "stage": 7
+    },
+    {
+      "key": "pick-026",
+      "id": "x3",
+      "drop": false,
+      "stage": 8
+    },
+    {
+      "key": "pick-033",
+      "id": "x4",
+      "drop": false,
+      "stage": 6
+    },
+    {
+      "key": "pick-077",
+      "id": "y1",
+      "drop": false,
+      "stage": 5
+    },
+    {
+      "key": "pick-052",
+      "id": "x6",
+      "drop": false,
+      "stage": 7
+    },
+    {
+      "key": "pick-050",
+      "id": "x6",
+      "drop": false,
+      "stage": 5
+    },
+    {
+      "key": "pick-016",
+      "id": "x2",
+      "drop": false,
+      "stage": 7
+    },
+    {
+      "key": "pick-102",
+      "id": "y4",
+      "drop": false,
+      "stage": 3
+    },
+    {
+      "key": "pick-076",
+      "id": "y1",
+      "drop": false,
+      "stage": 4
+    },
+    {
+      "key": "pick-022",
+      "id": "x3",
+      "drop": false,
+      "stage": 4
+    },
+    {
+      "key": "pick-080",
+      "id": "y1",
+      "drop": false,
+      "stage": 8
+    },
+    {
+      "key": "pick-075",
+      "id": "y1",
+      "drop": false,
+      "stage": 3
+    },
+    {
+      "key": "pick-089",
+      "id": "y2",
+      "drop": false,
+      "stage": 8
+    },
+    {
+      "key": "pick-017",
+      "id": "x2",
+      "drop": false,
+      "stage": 8
+    },
+    {
+      "key": "pick-069",
+      "id": "x8",
+      "drop": false,
+      "stage": 6
+    },
+    {
+      "key": "pick-005",
+      "id": "x1",
+      "drop": false,
+      "stage": 5
+    },
+    {
+      "key": "pick-068",
+      "id": "x8",
+      "drop": false,
+      "stage": 5
+    },
+    {
+      "key": "pick-131",
+      "id": "y7",
+      "drop": false,
+      "stage": 5
+    },
+    {
+      "key": "pick-123",
+      "id": "y6",
+      "drop": false,
+      "stage": 6
+    },
+    {
+      "key": "pick-137",
+      "id": "y8",
+      "drop": false,
+      "stage": 2
+    },
+    {
+      "key": "pick-044",
+      "id": "x5",
+      "drop": false,
+      "stage": 8
+    },
+    {
+      "key": "pick-121",
+      "id": "y6",
+      "drop": false,
+      "stage": 4
+    },
+    {
+      "key": "pick-120",
+      "id": "y6",
+      "drop": false,
+      "stage": 3
+    },
+    {
+      "key": "pick-047",
+      "id": "x6",
+      "drop": false,
+      "stage": 2
+    },
+    {
+      "key": "pick-010",
+      "id": "x2",
+      "drop": false,
+      "stage": 1
+    },
+    {
+      "key": "pick-012",
+      "id": "x2",
+      "drop": false,
+      "stage": 3
+    },
+    {
+      "key": "pick-127",
+      "id": "y7",
+      "drop": false,
+      "stage": 1
+    },
+    {
+      "key": "pick-087",
+      "id": "y2",
+      "drop": false,
+      "stage": 6
+    },
+    {
+      "key": "pick-138",
+      "id": "y8",
+      "drop": false,
+      "stage": 3
+    },
+    {
+      "key": "pick-096",
+      "id": "y3",
+      "drop": false,
+      "stage": 6
+    },
+    {
+      "key": "pick-142",
+      "id": "y8",
+      "drop": false,
+      "stage": 7
+    },
+    {
+      "key": "pick-042",
+      "id": "x5",
+      "drop": false,
+      "stage": 6
+    },
+    {
+      "key": "pick-088",
+      "id": "y2",
+      "drop": false,
+      "stage": 7
+    },
+    {
+      "key": "pick-140",
+      "id": "y8",
+      "drop": false,
+      "stage": 5
+    },
+    {
+      "key": "pick-115",
+      "id": "y5",
+      "drop": false,
+      "stage": 7
+    },
+    {
+      "key": "pick-056",
+      "id": "x7",
+      "drop": false,
+      "stage": 2
+    },
+    {
+      "key": "pick-133",
+      "id": "y7",
+      "drop": false,
+      "stage": 7
+    },
+    {
+      "key": "pick-114",
+      "id": "y5",
+      "drop": false,
+      "stage": 6
+    },
+    {
+      "key": "pick-027",
+      "id": "x3",
+      "drop": true,
+      "stage": 3
+    },
+    {
+      "key": "pick-054",
+      "id": "x6",
+      "drop": true,
+      "stage": 3
+    },
+    {
+      "key": "pick-059",
+      "id": "x7",
+      "drop": false,
+      "stage": 5
+    },
+    {
+      "key": "pick-113",
+      "id": "y5",
+      "drop": false,
+      "stage": 5
+    },
+    {
+      "key": "pick-067",
+      "id": "x8",
+      "drop": false,
+      "stage": 4
+    },
+    {
+      "key": "pick-118",
+      "id": "y6",
+      "drop": false,
+      "stage": 1
+    },
+    {
+      "key": "pick-135",
+      "id": "y7",
+      "drop": true,
+      "stage": 3
+    },
+    {
+      "key": "pick-023",
+      "id": "x3",
+      "drop": false,
+      "stage": 5
+    },
+    {
+      "key": "pick-013",
+      "id": "x2",
+      "drop": false,
+      "stage": 4
+    },
+    {
+      "key": "pick-018",
+      "id": "x2",
+      "drop": true,
+      "stage": 3
+    },
+    {
+      "key": "pick-058",
+      "id": "x7",
+      "drop": false,
+      "stage": 4
+    },
+    {
+      "key": "pick-038",
+      "id": "x5",
+      "drop": false,
+      "stage": 2
+    },
+    {
+      "key": "pick-091",
+      "id": "y3",
+      "drop": false,
+      "stage": 1
+    },
+    {
+      "key": "pick-066",
+      "id": "x8",
+      "drop": false,
+      "stage": 3
+    },
+    {
+      "key": "pick-001",
+      "id": "x1",
+      "drop": false,
+      "stage": 1
+    },
+    {
+      "key": "pick-129",
+      "id": "y7",
+      "drop": false,
+      "stage": 3
+    },
+    {
+      "key": "pick-128",
+      "id": "y7",
+      "drop": false,
+      "stage": 2
+    },
+    {
+      "key": "pick-119",
+      "id": "y6",
+      "drop": false,
+      "stage": 2
+    },
+    {
+      "key": "pick-025",
+      "id": "x3",
+      "drop": false,
+      "stage": 7
+    },
+    {
+      "key": "pick-079",
+      "id": "y1",
+      "drop": false,
+      "stage": 7
+    },
+    {
+      "key": "pick-139",
+      "id": "y8",
+      "drop": false,
+      "stage": 4
+    },
+    {
+      "key": "pick-074",
+      "id": "y1",
+      "drop": false,
+      "stage": 2
+    },
+    {
+      "key": "pick-086",
+      "id": "y2",
+      "drop": false,
+      "stage": 5
+    },
+    {
+      "key": "pick-122",
+      "id": "y6",
+      "drop": false,
+      "stage": 5
+    },
+    {
+      "key": "pick-082",
+      "id": "y2",
+      "drop": false,
+      "stage": 1
+    },
+    {
+      "key": "pick-072",
+      "id": "x8",
+      "drop": true,
+      "stage": 3
+    },
+    {
+      "key": "pick-009",
+      "id": "x1",
+      "drop": true,
+      "stage": 3
+    },
+    {
+      "key": "pick-002",
+      "id": "x1",
+      "drop": false,
+      "stage": 2
+    },
+    {
+      "key": "pick-109",
+      "id": "y5",
+      "drop": false,
+      "stage": 1
+    },
+    {
+      "key": "pick-111",
+      "id": "y5",
+      "drop": false,
+      "stage": 3
+    },
+    {
+      "key": "pick-034",
+      "id": "x4",
+      "drop": false,
+      "stage": 7
+    },
+    {
+      "key": "pick-126",
+      "id": "y6",
+      "drop": true,
+      "stage": 3
+    },
+    {
+      "key": "pick-048",
+      "id": "x6",
+      "drop": false,
+      "stage": 3
+    },
+    {
+      "key": "pick-141",
+      "id": "y8",
+      "drop": false,
+      "stage": 6
+    },
+    {
+      "key": "pick-020",
+      "id": "x3",
+      "drop": false,
+      "stage": 2
+    },
+    {
+      "key": "pick-007",
+      "id": "x1",
+      "drop": false,
+      "stage": 7
+    },
+    {
+      "key": "pick-097",
+      "id": "y3",
+      "drop": false,
+      "stage": 7
+    },
+    {
+      "key": "pick-104",
+      "id": "y4",
+      "drop": false,
+      "stage": 5
+    },
+    {
+      "key": "pick-015",
+      "id": "x2",
+      "drop": false,
+      "stage": 6
+    },
+    {
+      "key": "pick-084",
+      "id": "y2",
+      "drop": false,
+      "stage": 3
+    },
+    {
+      "key": "pick-064",
+      "id": "x8",
+      "drop": false,
+      "stage": 1
+    },
+    {
+      "key": "pick-085",
+      "id": "y2",
+      "drop": false,
+      "stage": 4
+    },
+    {
+      "key": "pick-057",
+      "id": "x7",
+      "drop": false,
+      "stage": 3
+    },
+    {
+      "key": "pick-099",
+      "id": "y3",
+      "drop": true,
+      "stage": 3
+    },
+    {
+      "key": "pick-003",
+      "id": "x1",
+      "drop": false,
+      "stage": 3
+    },
+    {
+      "key": "pick-065",
+      "id": "x8",
+      "drop": false,
+      "stage": 2
+    },
+    {
+      "key": "pick-132",
+      "id": "y7",
+      "drop": false,
+      "stage": 6
+    },
+    {
+      "key": "pick-095",
+      "id": "y3",
+      "drop": false,
+      "stage": 5
+    },
+    {
+      "key": "pick-051",
+      "id": "x6",
+      "drop": false,
+      "stage": 6
+    },
+    {
+      "key": "pick-098",
+      "id": "y3",
+      "drop": false,
+      "stage": 8
+    },
+    {
+      "key": "pick-014",
+      "id": "x2",
+      "drop": false,
+      "stage": 5
+    },
+    {
+      "key": "pick-112",
+      "id": "y5",
+      "drop": false,
+      "stage": 4
+    },
+    {
+      "key": "pick-100",
+      "id": "y4",
+      "drop": false,
+      "stage": 1
+    },
+    {
+      "key": "pick-062",
+      "id": "x7",
+      "drop": false,
+      "stage": 8
+    },
+    {
+      "key": "pick-039",
+      "id": "x5",
+      "drop": false,
+      "stage": 3
+    },
+    {
+      "key": "pick-136",
+      "id": "y8",
+      "drop": false,
+      "stage": 1
+    },
+    {
+      "key": "pick-070",
+      "id": "x8",
+      "drop": false,
+      "stage": 7
+    },
+    {
+      "key": "pick-144",
+      "id": "y8",
+      "drop": true,
+      "stage": 3
+    },
+    {
+      "key": "pick-073",
+      "id": "y1",
+      "drop": false,
+      "stage": 1
+    },
+    {
+      "key": "pick-092",
+      "id": "y3",
+      "drop": false,
+      "stage": 2
+    },
+    {
+      "key": "pick-090",
+      "id": "y2",
+      "drop": true,
+      "stage": 3
+    },
+    {
+      "key": "pick-055",
+      "id": "x7",
+      "drop": false,
+      "stage": 1
+    },
+    {
+      "key": "pick-094",
+      "id": "y3",
+      "drop": false,
+      "stage": 4
+    },
+    {
+      "key": "pick-078",
+      "id": "y1",
+      "drop": false,
+      "stage": 6
+    },
+    {
+      "key": "pick-108",
+      "id": "y4",
+      "drop": true,
+      "stage": 3
+    },
+    {
+      "key": "pick-107",
+      "id": "y4",
+      "drop": false,
+      "stage": 8
+    },
+    {
+      "key": "pick-083",
+      "id": "y2",
+      "drop": false,
+      "stage": 2
+    },
+    {
+      "key": "pick-117",
+      "id": "y5",
+      "drop": true,
+      "stage": 3
+    },
+    {
+      "key": "pick-071",
+      "id": "x8",
+      "drop": false,
+      "stage": 8
+    },
+    {
+      "key": "pick-030",
+      "id": "x4",
+      "drop": false,
+      "stage": 3
+    },
+    {
+      "key": "pick-004",
+      "id": "x1",
+      "drop": false,
+      "stage": 4
+    },
+    {
+      "key": "pick-134",
+      "id": "y7",
+      "drop": false,
+      "stage": 8
+    },
+    {
+      "key": "pick-041",
+      "id": "x5",
+      "drop": false,
+      "stage": 5
+    },
+    {
+      "key": "pick-061",
+      "id": "x7",
+      "drop": false,
+      "stage": 7
+    },
+    {
+      "key": "pick-006",
+      "id": "x1",
+      "drop": false,
+      "stage": 6
+    },
+    {
+      "key": "pick-125",
+      "id": "y6",
+      "drop": false,
+      "stage": 8
+    },
+    {
+      "key": "pick-105",
+      "id": "y4",
+      "drop": false,
+      "stage": 6
+    },
+    {
+      "key": "pick-046",
+      "id": "x6",
+      "drop": false,
+      "stage": 1
+    },
+    {
+      "key": "pick-130",
+      "id": "y7",
+      "drop": false,
+      "stage": 4
+    },
+    {
+      "key": "pick-031",
+      "id": "x4",
+      "drop": false,
+      "stage": 4
+    },
+    {
+      "key": "pick-063",
+      "id": "x7",
+      "drop": true,
+      "stage": 3
+    },
+    {
+      "key": "pick-040",
+      "id": "x5",
+      "drop": false,
+      "stage": 4
+    },
+    {
+      "key": "pick-019",
+      "id": "x3",
+      "drop": false,
+      "stage": 1
+    },
+    {
+      "key": "pick-143",
+      "id": "y8",
+      "drop": false,
+      "stage": 8
+    },
+    {
+      "key": "pick-035",
+      "id": "x4",
+      "drop": false,
+      "stage": 8
+    },
+    {
+      "key": "pick-106",
+      "id": "y4",
+      "drop": false,
+      "stage": 7
+    },
+    {
+      "key": "pick-110",
+      "id": "y5",
+      "drop": false,
+      "stage": 2
+    },
+    {
+      "key": "pick-093",
+      "id": "y3",
+      "drop": false,
+      "stage": 3
+    },
+    {
+      "key": "pick-029",
+      "id": "x4",
+      "drop": false,
+      "stage": 2
+    },
+    {
+      "key": "pick-101",
+      "id": "y4",
+      "drop": false,
+      "stage": 2
+    },
+    {
+      "key": "pick-037",
+      "id": "x5",
+      "drop": false,
+      "stage": 1
+    },
+    {
+      "key": "pick-032",
+      "id": "x4",
+      "drop": false,
+      "stage": 5
+    }
+  ],
+  "links": {
+    "x1-edit": [
+      "pick-001",
+      "pick-002",
+      "pick-003",
+      "pick-004",
+      "pick-005",
+      "pick-006",
+      "pick-007",
+      "pick-008"
+    ],
+    "x1-withdraw": [
+      "pick-001",
+      "pick-002",
+      "pick-009",
+      "pick-004",
+      "pick-005",
+      "pick-006",
+      "pick-007",
+      "pick-008"
+    ],
+    "x2-edit": [
+      "pick-010",
+      "pick-011",
+      "pick-012",
+      "pick-013",
+      "pick-014",
+      "pick-015",
+      "pick-016",
+      "pick-017"
+    ],
+    "x2-withdraw": [
+      "pick-010",
+      "pick-011",
+      "pick-018",
+      "pick-013",
+      "pick-014",
+      "pick-015",
+      "pick-016",
+      "pick-017"
+    ],
+    "x3-edit": [
+      "pick-019",
+      "pick-020",
+      "pick-021",
+      "pick-022",
+      "pick-023",
+      "pick-024",
+      "pick-025",
+      "pick-026"
+    ],
+    "x3-withdraw": [
+      "pick-019",
+      "pick-020",
+      "pick-027",
+      "pick-022",
+      "pick-023",
+      "pick-024",
+      "pick-025",
+      "pick-026"
+    ],
+    "x4-edit": [
+      "pick-028",
+      "pick-029",
+      "pick-030",
+      "pick-031",
+      "pick-032",
+      "pick-033",
+      "pick-034",
+      "pick-035"
+    ],
+    "x4-withdraw": [
+      "pick-028",
+      "pick-029",
+      "pick-036",
+      "pick-031",
+      "pick-032",
+      "pick-033",
+      "pick-034",
+      "pick-035"
+    ],
+    "x5-edit": [
+      "pick-037",
+      "pick-038",
+      "pick-039",
+      "pick-040",
+      "pick-041",
+      "pick-042",
+      "pick-043",
+      "pick-044"
+    ],
+    "x5-withdraw": [
+      "pick-037",
+      "pick-038",
+      "pick-045",
+      "pick-040",
+      "pick-041",
+      "pick-042",
+      "pick-043",
+      "pick-044"
+    ],
+    "x6-edit": [
+      "pick-046",
+      "pick-047",
+      "pick-048",
+      "pick-049",
+      "pick-050",
+      "pick-051",
+      "pick-052",
+      "pick-053"
+    ],
+    "x6-withdraw": [
+      "pick-046",
+      "pick-047",
+      "pick-054",
+      "pick-049",
+      "pick-050",
+      "pick-051",
+      "pick-052",
+      "pick-053"
+    ],
+    "x7-edit": [
+      "pick-055",
+      "pick-056",
+      "pick-057",
+      "pick-058",
+      "pick-059",
+      "pick-060",
+      "pick-061",
+      "pick-062"
+    ],
+    "x7-withdraw": [
+      "pick-055",
+      "pick-056",
+      "pick-063",
+      "pick-058",
+      "pick-059",
+      "pick-060",
+      "pick-061",
+      "pick-062"
+    ],
+    "x8-edit": [
+      "pick-064",
+      "pick-065",
+      "pick-066",
+      "pick-067",
+      "pick-068",
+      "pick-069",
+      "pick-070",
+      "pick-071"
+    ],
+    "x8-withdraw": [
+      "pick-064",
+      "pick-065",
+      "pick-072",
+      "pick-067",
+      "pick-068",
+      "pick-069",
+      "pick-070",
+      "pick-071"
+    ],
+    "y1-edit": [
+      "pick-073",
+      "pick-074",
+      "pick-075",
+      "pick-076",
+      "pick-077",
+      "pick-078",
+      "pick-079",
+      "pick-080"
+    ],
+    "y1-withdraw": [
+      "pick-073",
+      "pick-074",
+      "pick-081",
+      "pick-076",
+      "pick-077",
+      "pick-078",
+      "pick-079",
+      "pick-080"
+    ],
+    "y2-edit": [
+      "pick-082",
+      "pick-083",
+      "pick-084",
+      "pick-085",
+      "pick-086",
+      "pick-087",
+      "pick-088",
+      "pick-089"
+    ],
+    "y2-withdraw": [
+      "pick-082",
+      "pick-083",
+      "pick-090",
+      "pick-085",
+      "pick-086",
+      "pick-087",
+      "pick-088",
+      "pick-089"
+    ],
+    "y3-edit": [
+      "pick-091",
+      "pick-092",
+      "pick-093",
+      "pick-094",
+      "pick-095",
+      "pick-096",
+      "pick-097",
+      "pick-098"
+    ],
+    "y3-withdraw": [
+      "pick-091",
+      "pick-092",
+      "pick-099",
+      "pick-094",
+      "pick-095",
+      "pick-096",
+      "pick-097",
+      "pick-098"
+    ],
+    "y4-edit": [
+      "pick-100",
+      "pick-101",
+      "pick-102",
+      "pick-103",
+      "pick-104",
+      "pick-105",
+      "pick-106",
+      "pick-107"
+    ],
+    "y4-withdraw": [
+      "pick-100",
+      "pick-101",
+      "pick-108",
+      "pick-103",
+      "pick-104",
+      "pick-105",
+      "pick-106",
+      "pick-107"
+    ],
+    "y5-edit": [
+      "pick-109",
+      "pick-110",
+      "pick-111",
+      "pick-112",
+      "pick-113",
+      "pick-114",
+      "pick-115",
+      "pick-116"
+    ],
+    "y5-withdraw": [
+      "pick-109",
+      "pick-110",
+      "pick-117",
+      "pick-112",
+      "pick-113",
+      "pick-114",
+      "pick-115",
+      "pick-116"
+    ],
+    "y6-edit": [
+      "pick-118",
+      "pick-119",
+      "pick-120",
+      "pick-121",
+      "pick-122",
+      "pick-123",
+      "pick-124",
+      "pick-125"
+    ],
+    "y6-withdraw": [
+      "pick-118",
+      "pick-119",
+      "pick-126",
+      "pick-121",
+      "pick-122",
+      "pick-123",
+      "pick-124",
+      "pick-125"
+    ],
+    "y7-edit": [
+      "pick-127",
+      "pick-128",
+      "pick-129",
+      "pick-130",
+      "pick-131",
+      "pick-132",
+      "pick-133",
+      "pick-134"
+    ],
+    "y7-withdraw": [
+      "pick-127",
+      "pick-128",
+      "pick-135",
+      "pick-130",
+      "pick-131",
+      "pick-132",
+      "pick-133",
+      "pick-134"
+    ],
+    "y8-edit": [
+      "pick-136",
+      "pick-137",
+      "pick-138",
+      "pick-139",
+      "pick-140",
+      "pick-141",
+      "pick-142",
+      "pick-143"
+    ],
+    "y8-withdraw": [
+      "pick-136",
+      "pick-137",
+      "pick-144",
+      "pick-139",
+      "pick-140",
+      "pick-141",
+      "pick-142",
+      "pick-143"
+    ]
+  },
+  "spanOrder": [
+    {
+      "id": "x2",
+      "drop": false,
+      "k": "x2-edit",
+      "order": [
+        "pins",
+        "rebuilt",
+        "rolling",
+        "raw"
+      ]
+    },
+    {
+      "id": "y1",
+      "drop": false,
+      "k": "y1-edit",
+      "order": [
+        "raw",
+        "rolling",
+        "rebuilt",
+        "pins"
+      ]
+    },
+    {
+      "id": "y2",
+      "drop": true,
+      "k": "y2-withdraw",
+      "order": [
+        "rebuilt",
+        "raw",
+        "pins",
+        "rolling"
+      ]
+    },
+    {
+      "id": "x1",
+      "drop": false,
+      "k": "x1-edit",
+      "order": [
+        "raw",
+        "rolling",
+        "rebuilt",
+        "pins"
+      ]
+    },
+    {
+      "id": "y7",
+      "drop": true,
+      "k": "y7-withdraw",
+      "order": [
+        "rolling",
+        "pins",
+        "raw",
+        "rebuilt"
+      ]
+    },
+    {
+      "id": "y4",
+      "drop": true,
+      "k": "y4-withdraw",
+      "order": [
+        "rebuilt",
+        "raw",
+        "pins",
+        "rolling"
+      ]
+    },
+    {
+      "id": "y4",
+      "drop": false,
+      "k": "y4-edit",
+      "order": [
+        "pins",
+        "rebuilt",
+        "rolling",
+        "raw"
+      ]
+    },
+    {
+      "id": "x5",
+      "drop": false,
+      "k": "x5-edit",
+      "order": [
+        "raw",
+        "rolling",
+        "rebuilt",
+        "pins"
+      ]
+    },
+    {
+      "id": "x4",
+      "drop": true,
+      "k": "x4-withdraw",
+      "order": [
+        "rebuilt",
+        "raw",
+        "pins",
+        "rolling"
+      ]
+    },
+    {
+      "id": "y8",
+      "drop": true,
+      "k": "y8-withdraw",
+      "order": [
+        "rebuilt",
+        "raw",
+        "pins",
+        "rolling"
+      ]
+    },
+    {
+      "id": "x8",
+      "drop": true,
+      "k": "x8-withdraw",
+      "order": [
+        "rebuilt",
+        "raw",
+        "pins",
+        "rolling"
+      ]
+    },
+    {
+      "id": "x7",
+      "drop": false,
+      "k": "x7-edit",
+      "order": [
+        "raw",
+        "rolling",
+        "rebuilt",
+        "pins"
+      ]
+    },
+    {
+      "id": "x1",
+      "drop": true,
+      "k": "x1-withdraw",
+      "order": [
+        "rolling",
+        "pins",
+        "raw",
+        "rebuilt"
+      ]
+    },
+    {
+      "id": "y3",
+      "drop": false,
+      "k": "y3-edit",
+      "order": [
+        "raw",
+        "rolling",
+        "rebuilt",
+        "pins"
+      ]
+    },
+    {
+      "id": "y3",
+      "drop": true,
+      "k": "y3-withdraw",
+      "order": [
+        "rolling",
+        "pins",
+        "raw",
+        "rebuilt"
+      ]
+    },
+    {
+      "id": "y5",
+      "drop": true,
+      "k": "y5-withdraw",
+      "order": [
+        "rolling",
+        "pins",
+        "raw",
+        "rebuilt"
+      ]
+    },
+    {
+      "id": "x3",
+      "drop": true,
+      "k": "x3-withdraw",
+      "order": [
+        "rolling",
+        "pins",
+        "raw",
+        "rebuilt"
+      ]
+    },
+    {
+      "id": "y2",
+      "drop": false,
+      "k": "y2-edit",
+      "order": [
+        "pins",
+        "rebuilt",
+        "rolling",
+        "raw"
+      ]
+    },
+    {
+      "id": "x5",
+      "drop": true,
+      "k": "x5-withdraw",
+      "order": [
+        "rolling",
+        "pins",
+        "raw",
+        "rebuilt"
+      ]
+    },
+    {
+      "id": "x8",
+      "drop": false,
+      "k": "x8-edit",
+      "order": [
+        "pins",
+        "rebuilt",
+        "rolling",
+        "raw"
+      ]
+    },
+    {
+      "id": "x3",
+      "drop": false,
+      "k": "x3-edit",
+      "order": [
+        "raw",
+        "rolling",
+        "rebuilt",
+        "pins"
+      ]
+    },
+    {
+      "id": "x6",
+      "drop": false,
+      "k": "x6-edit",
+      "order": [
+        "pins",
+        "rebuilt",
+        "rolling",
+        "raw"
+      ]
+    },
+    {
+      "id": "y8",
+      "drop": false,
+      "k": "y8-edit",
+      "order": [
+        "pins",
+        "rebuilt",
+        "rolling",
+        "raw"
+      ]
+    },
+    {
+      "id": "y6",
+      "drop": true,
+      "k": "y6-withdraw",
+      "order": [
+        "rebuilt",
+        "raw",
+        "pins",
+        "rolling"
+      ]
+    },
+    {
+      "id": "x2",
+      "drop": true,
+      "k": "x2-withdraw",
+      "order": [
+        "rebuilt",
+        "raw",
+        "pins",
+        "rolling"
+      ]
+    },
+    {
+      "id": "y7",
+      "drop": false,
+      "k": "y7-edit",
+      "order": [
+        "raw",
+        "rolling",
+        "rebuilt",
+        "pins"
+      ]
+    },
+    {
+      "id": "x7",
+      "drop": true,
+      "k": "x7-withdraw",
+      "order": [
+        "rolling",
+        "pins",
+        "raw",
+        "rebuilt"
+      ]
+    },
+    {
+      "id": "y5",
+      "drop": false,
+      "k": "y5-edit",
+      "order": [
+        "raw",
+        "rolling",
+        "rebuilt",
+        "pins"
+      ]
+    },
+    {
+      "id": "y6",
+      "drop": false,
+      "k": "y6-edit",
+      "order": [
+        "pins",
+        "rebuilt",
+        "rolling",
+        "raw"
+      ]
+    },
+    {
+      "id": "x4",
+      "drop": false,
+      "k": "x4-edit",
+      "order": [
+        "pins",
+        "rebuilt",
+        "rolling",
+        "raw"
+      ]
+    },
+    {
+      "id": "x6",
+      "drop": true,
+      "k": "x6-withdraw",
+      "order": [
+        "rebuilt",
+        "raw",
+        "pins",
+        "rolling"
+      ]
+    },
+    {
+      "id": "y1",
+      "drop": true,
+      "k": "y1-withdraw",
+      "order": [
+        "rolling",
+        "pins",
+        "raw",
+        "rebuilt"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,574 @@
+{
+  "range": {
+    "drive": {
+      "stats": {
+        "a": {
+          "all": {
+            "n": 22,
+            "asked": 19,
+            "tail": 7,
+            "limited": 15,
+            "actual": 15,
+            "full": 13,
+            "gained": 1,
+            "lost": 2,
+            "completeGain": 0,
+            "completeLoss": 2,
+            "missesWithoutRequest": 0,
+            "missesWithRequest": 9,
+            "differentPages": 10,
+            "pages": {
+              "limited": {
+                "rows": 221,
+                "bytes": 27353,
+                "responseBytes": 65170
+              },
+              "full": {
+                "rows": 257,
+                "bytes": 32034,
+                "responseBytes": 68858
+              }
+            }
+          },
+          "failed": {
+            "n": 3,
+            "asked": 3,
+            "tail": 0,
+            "limited": 0,
+            "actual": 0,
+            "full": 0,
+            "gained": 1,
+            "lost": 0,
+            "completeGain": 0,
+            "completeLoss": 0,
+            "missesWithoutRequest": 0,
+            "missesWithRequest": 3,
+            "differentPages": 2,
+            "pages": {
+              "limited": {
+                "rows": 20,
+                "bytes": 2486,
+                "responseBytes": 9243
+              },
+              "full": {
+                "rows": 29,
+                "bytes": 3541,
+                "responseBytes": 10106
+              }
+            }
+          }
+        },
+        "p": {
+          "all": {
+            "n": 22,
+            "asked": 17,
+            "tail": 7,
+            "limited": 12,
+            "actual": 12,
+            "full": 12,
+            "gained": 3,
+            "lost": 2,
+            "completeGain": 2,
+            "completeLoss": 2,
+            "missesWithoutRequest": 2,
+            "missesWithRequest": 8,
+            "differentPages": 9,
+            "pages": {
+              "limited": {
+                "rows": 126,
+                "bytes": 16477,
+                "responseBytes": 46846
+              },
+              "full": {
+                "rows": 161,
+                "bytes": 21057,
+                "responseBytes": 50525
+              }
+            }
+          },
+          "failed": {
+            "n": 7,
+            "asked": 7,
+            "tail": 0,
+            "limited": 0,
+            "actual": 0,
+            "full": 2,
+            "gained": 3,
+            "lost": 0,
+            "completeGain": 2,
+            "completeLoss": 0,
+            "missesWithoutRequest": 0,
+            "missesWithRequest": 5,
+            "differentPages": 5,
+            "pages": {
+              "limited": {
+                "rows": 23,
+                "bytes": 2884,
+                "responseBytes": 17523
+              },
+              "full": {
+                "rows": 55,
+                "bytes": 7092,
+                "responseBytes": 21358
+              }
+            }
+          }
+        },
+        "distinct": {
+          "all": {
+            "n": 44,
+            "asked": 36,
+            "tail": 14,
+            "limited": 27,
+            "actual": 27,
+            "full": 25,
+            "gained": 4,
+            "lost": 4,
+            "completeGain": 2,
+            "completeLoss": 4,
+            "missesWithoutRequest": 2,
+            "missesWithRequest": 17,
+            "differentPages": 19,
+            "pages": {
+              "limited": {
+                "rows": 347,
+                "bytes": 43830,
+                "responseBytes": 112016
+              },
+              "full": {
+                "rows": 418,
+                "bytes": 53091,
+                "responseBytes": 119383
+              }
+            }
+          },
+          "failed": {
+            "n": 10,
+            "asked": 10,
+            "tail": 0,
+            "limited": 0,
+            "actual": 0,
+            "full": 2,
+            "gained": 4,
+            "lost": 0,
+            "completeGain": 2,
+            "completeLoss": 0,
+            "missesWithoutRequest": 0,
+            "missesWithRequest": 8,
+            "differentPages": 7,
+            "pages": {
+              "limited": {
+                "rows": 43,
+                "bytes": 5370,
+                "responseBytes": 26766
+              },
+              "full": {
+                "rows": 84,
+                "bytes": 10633,
+                "responseBytes": 31464
+              }
+            }
+          }
+        }
+      },
+      "caseDigest": "f0bc732cab3a2002fb6ad914701738b7cb5c93656d10358d1b891d69100af9aa"
+    },
+    "wide": {
+      "stats": {
+        "p": {
+          "all": {
+            "n": 22,
+            "asked": 10,
+            "tail": 15,
+            "limited": 18,
+            "actual": 18,
+            "full": 18,
+            "gained": 0,
+            "lost": 0,
+            "completeGain": 0,
+            "completeLoss": 0,
+            "missesWithoutRequest": 1,
+            "missesWithRequest": 3,
+            "differentPages": 3,
+            "pages": {
+              "limited": {
+                "rows": 83,
+                "bytes": 10485,
+                "responseBytes": 63769
+              },
+              "full": {
+                "rows": 93,
+                "bytes": 12041,
+                "responseBytes": 65091
+              }
+            }
+          },
+          "failed": {
+            "n": 1,
+            "asked": 1,
+            "tail": 0,
+            "limited": 0,
+            "actual": 0,
+            "full": 0,
+            "gained": 0,
+            "lost": 0,
+            "completeGain": 0,
+            "completeLoss": 0,
+            "missesWithoutRequest": 0,
+            "missesWithRequest": 1,
+            "differentPages": 0,
+            "pages": {
+              "limited": {
+                "rows": 20,
+                "bytes": 2783,
+                "responseBytes": 6146
+              },
+              "full": {
+                "rows": 20,
+                "bytes": 2783,
+                "responseBytes": 6146
+              }
+            }
+          }
+        },
+        "l": {
+          "all": {
+            "n": 22,
+            "asked": 14,
+            "tail": 15,
+            "limited": 17,
+            "actual": 17,
+            "full": 17,
+            "gained": 0,
+            "lost": 0,
+            "completeGain": 0,
+            "completeLoss": 0,
+            "missesWithoutRequest": 1,
+            "missesWithRequest": 4,
+            "differentPages": 2,
+            "pages": {
+              "limited": {
+                "rows": 80,
+                "bytes": 10567,
+                "responseBytes": 92095
+              },
+              "full": {
+                "rows": 86,
+                "bytes": 11168,
+                "responseBytes": 92307
+              }
+            }
+          },
+          "failed": {
+            "n": 1,
+            "asked": 1,
+            "tail": 0,
+            "limited": 0,
+            "actual": 0,
+            "full": 0,
+            "gained": 0,
+            "lost": 0,
+            "completeGain": 0,
+            "completeLoss": 0,
+            "missesWithoutRequest": 0,
+            "missesWithRequest": 1,
+            "differentPages": 0,
+            "pages": {
+              "limited": {
+                "rows": 20,
+                "bytes": 2783,
+                "responseBytes": 6131
+              },
+              "full": {
+                "rows": 20,
+                "bytes": 2783,
+                "responseBytes": 6131
+              }
+            }
+          }
+        },
+        "f": {
+          "all": {
+            "n": 22,
+            "asked": 7,
+            "tail": 22,
+            "limited": 22,
+            "actual": 22,
+            "full": 22,
+            "gained": 0,
+            "lost": 0,
+            "completeGain": 0,
+            "completeLoss": 0,
+            "missesWithoutRequest": 0,
+            "missesWithRequest": 0,
+            "differentPages": 0,
+            "pages": {
+              "limited": {
+                "rows": 18,
+                "bytes": 2317,
+                "responseBytes": 84624
+              },
+              "full": {
+                "rows": 18,
+                "bytes": 2317,
+                "responseBytes": 84624
+              }
+            }
+          },
+          "failed": {
+            "n": 1,
+            "asked": 0,
+            "tail": 1,
+            "limited": 1,
+            "actual": 1,
+            "full": 1,
+            "gained": 0,
+            "lost": 0,
+            "completeGain": 0,
+            "completeLoss": 0,
+            "missesWithoutRequest": 0,
+            "missesWithRequest": 0,
+            "differentPages": 0,
+            "pages": {
+              "limited": {
+                "rows": 0,
+                "bytes": 0,
+                "responseBytes": 0
+              },
+              "full": {
+                "rows": 0,
+                "bytes": 0,
+                "responseBytes": 0
+              }
+            }
+          }
+        },
+        "distinct": {
+          "all": {
+            "n": 49,
+            "asked": 23,
+            "tail": 37,
+            "limited": 41,
+            "actual": 41,
+            "full": 41,
+            "gained": 0,
+            "lost": 0,
+            "completeGain": 0,
+            "completeLoss": 0,
+            "missesWithoutRequest": 1,
+            "missesWithRequest": 7,
+            "differentPages": 5,
+            "pages": {
+              "limited": {
+                "rows": 153,
+                "bytes": 19978,
+                "responseBytes": 193854
+              },
+              "full": {
+                "rows": 169,
+                "bytes": 22135,
+                "responseBytes": 195388
+              }
+            }
+          },
+          "failed": {
+            "n": 3,
+            "asked": 2,
+            "tail": 1,
+            "limited": 1,
+            "actual": 1,
+            "full": 1,
+            "gained": 0,
+            "lost": 0,
+            "completeGain": 0,
+            "completeLoss": 0,
+            "missesWithoutRequest": 0,
+            "missesWithRequest": 2,
+            "differentPages": 0,
+            "pages": {
+              "limited": {
+                "rows": 40,
+                "bytes": 5566,
+                "responseBytes": 12277
+              },
+              "full": {
+                "rows": 40,
+                "bytes": 5566,
+                "responseBytes": 12277
+              }
+            }
+          }
+        }
+      },
+      "caseDigest": "f0f7fd0ceb22639a031a43e23ef67a595e3e16e2806d097d8892f59922c9d09b"
+    }
+  },
+  "fill": {
+    "drive": {
+      "stats": {
+        "n": 44,
+        "asked": 36,
+        "restricted": 40,
+        "restrictedAndAsked": 34,
+        "modes": {
+          "limited": {
+            "covered": 27,
+            "gain": 0,
+            "lose": 0,
+            "moreRefs": 0,
+            "lostRefs": 0,
+            "different": 0,
+            "lines": 347,
+            "bytes": 43830,
+            "maxBytes": 3078
+          },
+          "full": {
+            "covered": 25,
+            "gain": 2,
+            "lose": 4,
+            "moreRefs": 4,
+            "lostRefs": 4,
+            "different": 19,
+            "lines": 418,
+            "bytes": 53091,
+            "maxBytes": 2690
+          },
+          "mix": {
+            "covered": 29,
+            "gain": 2,
+            "lose": 0,
+            "moreRefs": 4,
+            "lostRefs": 0,
+            "different": 8,
+            "lines": 418,
+            "bytes": 52528,
+            "maxBytes": 3078
+          },
+          "near": {
+            "covered": 32,
+            "gain": 5,
+            "lose": 0,
+            "moreRefs": 6,
+            "lostRefs": 0,
+            "different": 11,
+            "lines": 488,
+            "bytes": 61519,
+            "maxBytes": 3078
+          }
+        }
+      },
+      "caseDigest": "4ad5fab3bcbb55835b05666ce443a762fb29e7fc037dbf62f737b6949e1ef793"
+    },
+    "wide": {
+      "stats": {
+        "n": 49,
+        "asked": 23,
+        "restricted": 16,
+        "restrictedAndAsked": 11,
+        "modes": {
+          "limited": {
+            "covered": 41,
+            "gain": 0,
+            "lose": 0,
+            "moreRefs": 0,
+            "lostRefs": 0,
+            "different": 0,
+            "lines": 153,
+            "bytes": 19978,
+            "maxBytes": 2783
+          },
+          "full": {
+            "covered": 41,
+            "gain": 0,
+            "lose": 0,
+            "moreRefs": 0,
+            "lostRefs": 0,
+            "different": 5,
+            "lines": 169,
+            "bytes": 22135,
+            "maxBytes": 2783
+          },
+          "mix": {
+            "covered": 41,
+            "gain": 0,
+            "lose": 0,
+            "moreRefs": 0,
+            "lostRefs": 0,
+            "different": 4,
+            "lines": 169,
+            "bytes": 21823,
+            "maxBytes": 2783
+          },
+          "near": {
+            "covered": 43,
+            "gain": 2,
+            "lose": 0,
+            "moreRefs": 2,
+            "lostRefs": 0,
+            "different": 9,
+            "lines": 205,
+            "bytes": 26191,
+            "maxBytes": 2783
+          }
+        }
+      },
+      "caseDigest": "2adfba037bc91c76bdcc3129a2ac15a2d390a63c7a0ee39d8b17dcdb581b5448"
+    },
+    "boundary": {
+      "stats": {
+        "n": 32,
+        "asked": 32,
+        "restricted": 4,
+        "restrictedAndAsked": 4,
+        "modes": {
+          "limited": {
+            "covered": 32,
+            "gain": 0,
+            "lose": 0,
+            "moreRefs": 0,
+            "lostRefs": 0,
+            "different": 0,
+            "lines": 258,
+            "bytes": 39315,
+            "maxBytes": 3249
+          },
+          "full": {
+            "covered": 32,
+            "gain": 0,
+            "lose": 0,
+            "moreRefs": 0,
+            "lostRefs": 0,
+            "different": 0,
+            "lines": 258,
+            "bytes": 39315,
+            "maxBytes": 3249
+          },
+          "mix": {
+            "covered": 32,
+            "gain": 0,
+            "lose": 0,
+            "moreRefs": 0,
+            "lostRefs": 0,
+            "different": 0,
+            "lines": 258,
+            "bytes": 39315,
+            "maxBytes": 3249
+          },
+          "near": {
+            "covered": 32,
+            "gain": 0,
+            "lose": 0,
+            "moreRefs": 0,
+            "lostRefs": 0,
+            "different": 16,
+            "lines": 299,
+            "bytes": 45741,
+            "maxBytes": 3249
+          }
+        }
+      },
+      "caseDigest": "57061da5fc5b9198120cde5d0e2d4071306607266f44a5407833e6fd1da4499e"
+    }
+  },
+  "tests": 10240
+}

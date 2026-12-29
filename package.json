@@ -1,0 +1,14 @@
+{
+  "name": "persistentpilot",
+  "version": "0.1.0",
+  "description": "Experiments on context, memory and session continuity in a simulated car.",
+  "private": true,
+  "license": "MIT",
+  "engines": { "node": ">=24" },
+  "scripts": {
+    "demo": "node research/handoff/replay.cjs",
+    "build": "node tools/build.cjs",
+    "test": "node --test tests/*.test.cjs",
+    "check": "node tools/check.cjs"
+  }
+}

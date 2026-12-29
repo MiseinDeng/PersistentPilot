@@ -1,0 +1,33 @@
+/* The audience screen never contains the operator's draft or experiment log. */
+.pair-invite{display:grid;gap:8px;background:linear-gradient(125deg,#18403890,#1b2c3890);border:1px solid #62ebcd22;border-radius:16px;padding:14px}
+#paired{display:flex;align-items:center;gap:10px}
+#paired .pill{color:var(--mint)}
+.participant :is(#mainNav,.time-group){display:none}
+.participant .clock{pointer-events:none}
+.participant .alert-row.speak-only b{display:block;overflow:auto;max-height:6em}
+.console-body{min-width:330px;background:#0b1117}
+.console-wrap{max-width:730px;margin:auto;padding:20px 22px 24px;display:flex;flex-direction:column;gap:12px}
+.console-wrap h2{font-size:21px}
+.console-wrap header p{margin-top:5px}
+.console-status{color:#9cefdc;font-size:14px}
+.console-status span{max-width:76%;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.console-status b{color:var(--text)}
+.console-wrap .conversation{min-height:150px;max-height:clamp(170px,28dvh,410px);background:#151e26;gap:9px}
+.pair-turn{display:flex;gap:10px;font-size:14px;align-items:baseline;overflow-wrap:anywhere}
+.pair-turn small{flex:none;min-width:87px}
+.pair-turn:not(.person,.cabin){font-size:12px;color:var(--sub)}
+.pair-turn.person span{color:var(--mint)}
+.pair-control{border-top:1px solid var(--line);padding-top:14px}
+.pair-control .row{gap:7px}
+.pair-control .chip{font-size:13px;padding:7px 10px;min-height:33px}
+.console-body textarea{line-height:1.5}
+.console-body form.stack{gap:8px}
+.console-body input,.console-body select{padding:9px 12px;font-size:14px;text-overflow:ellipsis}
+.console-body label{font-weight:600;font-size:15px}
+#pairNote{color:var(--mint)}
+#callNotice .alert-row{background:#0e322f;border-radius:13px;padding:10px 12px}
+#dialogOptions .chip{padding:6px 9px;min-height:32px;font-size:13px}
+@media(max-width:620px){
+  .console-wrap{padding:14px}
+  #paired .pill{display:none}
+}

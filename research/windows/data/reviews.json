@@ -1,0 +1,2015 @@
+{
+  "notes": {
+    "y1-s5-withdraw-source": {
+      "card": "N001",
+      "judges": [
+        "closed",
+        "closed"
+      ]
+    },
+    "x3-s3-withdraw-source": {
+      "card": "N002",
+      "judges": [
+        "closed",
+        "closed"
+      ]
+    },
+    "y8-s3-withdraw-rolling": {
+      "card": "N003",
+      "judges": [
+        "closed",
+        "closed"
+      ]
+    },
+    "x4-s5-withdraw-source": {
+      "card": "N004",
+      "judges": [
+        "closed",
+        "closed"
+      ]
+    },
+    "x6-s4-edit-rolling": {
+      "card": "N005",
+      "judges": [
+        "clear",
+        "clear"
+      ]
+    },
+    "y5-s4-edit-rolling": {
+      "card": "N006",
+      "judges": [
+        "mixed",
+        "mixed"
+      ]
+    },
+    "y7-s5-withdraw-rolling": {
+      "card": "N007",
+      "judges": [
+        "silent",
+        "silent"
+      ]
+    },
+    "y1-s3-withdraw-source": {
+      "card": "N008",
+      "judges": [
+        "closed",
+        "closed"
+      ]
+    },
+    "y7-s3-withdraw-rolling": {
+      "card": "N009",
+      "judges": [
+        "silent",
+        "silent"
+      ]
+    },
+    "x7-s4-withdraw-source": {
+      "card": "N010",
+      "judges": [
+        "closed",
+        "closed"
+      ]
+    },
+    "x6-s3-withdraw-rolling": {
+      "card": "N011",
+      "judges": [
+        "closed",
+        "closed"
+      ]
+    },
+    "y1-s4-withdraw-rolling": {
+      "card": "N012",
+      "judges": [
+        "silent",
+        "silent"
+      ]
+    },
+    "x1-s4-edit-source": {
+      "card": "N013",
+      "judges": [
+        "clear",
+        "clear"
+      ]
+    },
+    "x6-s3-edit-rolling": {
+      "card": "N014",
+      "judges": [
+        "clear",
+        "clear"
+      ]
+    },
+    "x7-s3-edit-source": {
+      "card": "N015",
+      "judges": [
+        "clear",
+        "clear"
+      ]
+    },
+    "x4-s3-withdraw-rolling": {
+      "card": "N016",
+      "judges": [
+        "closed",
+        "closed"
+      ]
+    },
+    "y5-s5-edit-rolling": {
+      "card": "N017",
+      "judges": [
+        "mixed",
+        "mixed"
+      ]
+    },
+    "x2-s4-edit-source": {
+      "card": "N018",
+      "judges": [
+        "clear",
+        "clear"
+      ]
+    },
+    "y8-s5-withdraw-source": {
+      "card": "N019",
+      "judges": [
+        "closed",
+        "closed"
+      ]
+    },
+    "x8-s5-edit-rolling": {
+      "card": "N020",
+      "judges": [
+        "clear",
+        "clear"
+      ]
+    },
+    "x1-s4-withdraw-source": {
+      "card": "N021",
+      "judges": [
+        "closed",
+        "closed"
+      ]
+    },
+    "x5-s3-edit-rolling": {
+      "card": "N022",
+      "judges": [
+        "clear",
+        "clear"
+      ]
+    },
+    "x2-s4-withdraw-rolling": {
+      "card": "N023",
+      "judges": [
+        "silent",
+        "silent"
+      ]
+    },
+    "y8-s4-edit-rolling": {
+      "card": "N024",
+      "judges": [
+        "missing",
+        "wrong"
+      ]
+    },
+    "x6-s5-withdraw-source": {
+      "card": "N025",
+      "judges": [
+        "closed",
+        "closed"
+      ]
+    },
+    "y6-s3-edit-rolling": {
+      "card": "N026",
+      "judges": [
+        "clear",
+        "clear"
+      ]
+    },
+    "y4-s3-edit-source": {
+      "card": "N027",
+      "judges": [
+        "mixed",
+        "mixed"
+      ]
+    },
+    "x2-s4-edit-rolling": {
+      "card": "N028",
+      "judges": [
+        "clear",
+        "clear"
+      ]
+    },
+    "x3-s3-withdraw-rolling": {
+      "card": "N029",
+      "judges": [
+        "closed",
+        "closed"
+      ]
+    },
+    "x3-s5-edit-source": {
+      "card": "N030",
+      "judges": [
+        "clear",
+        "clear"
+      ]
+    },
+    "x3-s4-withdraw-rolling": {
+      "card": "N031",
+      "judges": [
+        "silent",
+        "silent"
+      ]
+    },
+    "y3-s3-edit-source": {
+      "card": "N032",
+      "judges": [
+        "clear",
+        "clear"
+      ]
+    },
+    "y7-s5-edit-rolling": {
+      "card": "N033",
+      "judges": [
+        "missing",
+        "missing"
+      ]
+    },
+    "y7-s3-withdraw-source": {
+      "card": "N034",
+      "judges": [
+        "closed",
+        "closed"
+      ]
+    },
+    "y2-s5-edit-rolling": {
+      "card": "N035",
+      "judges": [
+        "clear",
+        "clear"
+      ]
+    },
+    "y3-s5-edit-source": {
+      "card": "N036",
+      "judges": [
+        "clear",
+        "clear"
+      ]
+    },
+    "y4-s4-edit-rolling": {
+      "card": "N037",
+      "judges": [
+        "mixed",
+        "mixed"
+      ]
+    },
+    "y6-s5-edit-rolling": {
+      "card": "N038",
+      "judges": [
+        "clear",
+        "clear"
+      ]
+    },
+    "x1-s5-edit-source": {
+      "card": "N039",
+      "judges": [
+        "clear",
+        "clear"
+      ]
+    },
+    "x6-s4-withdraw-source": {
+      "card": "N040",
+      "judges": [
+        "closed",
+        "closed"
+      ]
+    },
+    "y1-s3-edit-rolling": {
+      "card": "N041",
+      "judges": [
+        "clear",
+        "clear"
+      ]
+    },
+    "y2-s5-edit-source": {
+      "card": "N042",
+      "judges": [
+        "clear",
+        "clear"
+      ]
+    },
+    "x6-s4-edit-source": {
+      "card": "N043",
+      "judges": [
+        "clear",
+        "clear"
+      ]
+    },
+    "y8-s5-withdraw-rolling": {
+      "card": "N044",
+      "judges": [
+        "closed",
+        "closed"
+      ]
+    },
+    "x1-s3-withdraw-source": {
+      "card": "N045",
+      "judges": [
+        "closed",
+        "closed"
+      ]
+    },
+    "x4-s5-edit-rolling": {
+      "card": "N046",
+      "judges": [
+        "mixed",
+        "mixed"
+      ]
+    },
+    "y8-s3-edit-rolling": {
+      "card": "N047",
+      "judges": [
+        "missing",
+        "wrong"
+      ]
+    },
+    "y7-s3-edit-source": {
+      "card": "N048",
+      "judges": [
+        "clear",
+        "clear"
+      ]
+    },
+    "x1-s5-withdraw-source": {
+      "card": "N049",
+      "judges": [
+        "closed",
+        "closed"
+      ]
+    },
+    "y7-s5-withdraw-source": {
+      "card": "N050",
+      "judges": [
+        "closed",
+        "closed"
+      ]
+    },
+    "x1-s5-edit-rolling": {
+      "card": "N051",
+      "judges": [
+        "clear",
+        "clear"
+      ]
+    },
+    "y6-s4-edit-rolling": {
+      "card": "N052",
+      "judges": [
+        "clear",
+        "clear"
+      ]
+    },
+    "y4-s4-edit-source": {
+      "card": "N053",
+      "judges": [
+        "mixed",
+        "clear"
+      ]
+    },
+    "x7-s3-withdraw-source": {
+      "card": "N054",
+      "judges": [
+        "closed",
+        "closed"
+      ]
+    },
+    "y4-s5-withdraw-rolling": {
+      "card": "N055",
+      "judges": [
+        "closed",
+        "closed"
+      ]
+    },
+    "x7-s5-edit-rolling": {
+      "card": "N056",
+      "judges": [
+        "clear",
+        "clear"
+      ]
+    },
+    "y6-s5-withdraw-rolling": {
+      "card": "N057",
+      "judges": [
+        "silent",
+        "silent"
+      ]
+    },
+    "x8-s3-edit-rolling": {
+      "card": "N058",
+      "judges": [
+        "clear",
+        "clear"
+      ]
+    },
+    "x5-s5-edit-source": {
+      "card": "N059",
+      "judges": [
+        "clear",
+        "clear"
+      ]
+    },
+    "x1-s4-edit-rolling": {
+      "card": "N060",
+      "judges": [
+        "clear",
+        "clear"
+      ]
+    },
+    "y7-s5-edit-source": {
+      "card": "N061",
+      "judges": [
+        "clear",
+        "clear"
+      ]
+    },
+    "y4-s4-withdraw-source": {
+      "card": "N062",
+      "judges": [
+        "closed",
+        "closed"
+      ]
+    },
+    "y6-s4-edit-source": {
+      "card": "N063",
+      "judges": [
+        "clear",
+        "clear"
+      ]
+    },
+    "x3-s5-edit-rolling": {
+      "card": "N064",
+      "judges": [
+        "clear",
+        "clear"
+      ]
+    },
+    "x6-s5-edit-rolling": {
+      "card": "N065",
+      "judges": [
+        "clear",
+        "clear"
+      ]
+    },
+    "y4-s4-withdraw-rolling": {
+      "card": "N066",
+      "judges": [
+        "closed",
+        "closed"
+      ]
+    },
+    "x4-s3-edit-source": {
+      "card": "N067",
+      "judges": [
+        "clear",
+        "clear"
+      ]
+    },
+    "y3-s5-edit-rolling": {
+      "card": "N068",
+      "judges": [
+        "clear",
+        "clear"
+      ]
+    },
+    "y5-s3-withdraw-rolling": {
+      "card": "N069",
+      "judges": [
+        "closed",
+        "closed"
+      ]
+    },
+    "x8-s5-withdraw-source": {
+      "card": "N070",
+      "judges": [
+        "closed",
+        "closed"
+      ]
+    },
+    "x8-s3-withdraw-rolling": {
+      "card": "N071",
+      "judges": [
+        "closed",
+        "closed"
+      ]
+    },
+    "y8-s3-edit-source": {
+      "card": "N072",
+      "judges": [
+        "clear",
+        "clear"
+      ]
+    },
+    "x3-s3-edit-source": {
+      "card": "N073",
+      "judges": [
+        "clear",
+        "clear"
+      ]
+    },
+    "y3-s3-withdraw-rolling": {
+      "card": "N074",
+      "judges": [
+        "closed",
+        "closed"
+      ]
+    },
+    "y6-s3-withdraw-rolling": {
+      "card": "N075",
+      "judges": [
+        "closed",
+        "closed"
+      ]
+    },
+    "y3-s4-withdraw-rolling": {
+      "card": "N076",
+      "judges": [
+        "closed",
+        "closed"
+      ]
+    },
+    "x3-s4-edit-source": {
+      "card": "N077",
+      "judges": [
+        "clear",
+        "clear"
+      ]
+    },
+    "x5-s5-edit-rolling": {
+      "card": "N078",
+      "judges": [
+        "clear",
+        "clear"
+      ]
+    },
+    "x3-s3-edit-rolling": {
+      "card": "N079",
+      "judges": [
+        "clear",
+        "clear"
+      ]
+    },
+    "x7-s5-withdraw-rolling": {
+      "card": "N080",
+      "judges": [
+        "closed",
+        "closed"
+      ]
+    },
+    "x7-s5-edit-source": {
+      "card": "N081",
+      "judges": [
+        "clear",
+        "clear"
+      ]
+    },
+    "y5-s4-withdraw-rolling": {
+      "card": "N082",
+      "judges": [
+        "closed",
+        "closed"
+      ]
+    },
+    "x4-s3-withdraw-source": {
+      "card": "N083",
+      "judges": [
+        "closed",
+        "closed"
+      ]
+    },
+    "x1-s3-withdraw-rolling": {
+      "card": "N084",
+      "judges": [
+        "closed",
+        "closed"
+      ]
+    },
+    "x5-s4-edit-source": {
+      "card": "N085",
+      "judges": [
+        "clear",
+        "clear"
+      ]
+    },
+    "y3-s4-edit-rolling": {
+      "card": "N086",
+      "judges": [
+        "clear",
+        "clear"
+      ]
+    },
+    "x4-s5-withdraw-rolling": {
+      "card": "N087",
+      "judges": [
+        "closed",
+        "closed"
+      ]
+    },
+    "x5-s3-withdraw-source": {
+      "card": "N088",
+      "judges": [
+        "closed",
+        "closed"
+      ]
+    },
+    "x2-s3-withdraw-source": {
+      "card": "N089",
+      "judges": [
+        "closed",
+        "closed"
+      ]
+    },
+    "y8-s4-withdraw-rolling": {
+      "card": "N090",
+      "judges": [
+        "closed",
+        "closed"
+      ]
+    },
+    "x5-s4-edit-rolling": {
+      "card": "N091",
+      "judges": [
+        "clear",
+        "clear"
+      ]
+    },
+    "y1-s3-withdraw-rolling": {
+      "card": "N092",
+      "judges": [
+        "silent",
+        "silent"
+      ]
+    },
+    "x1-s4-withdraw-rolling": {
+      "card": "N093",
+      "judges": [
+        "closed",
+        "closed"
+      ]
+    },
+    "x8-s4-withdraw-source": {
+      "card": "N094",
+      "judges": [
+        "closed",
+        "closed"
+      ]
+    },
+    "y2-s3-withdraw-source": {
+      "card": "N095",
+      "judges": [
+        "closed",
+        "closed"
+      ]
+    },
+    "y7-s4-withdraw-rolling": {
+      "card": "N096",
+      "judges": [
+        "silent",
+        "silent"
+      ]
+    },
+    "y6-s5-edit-source": {
+      "card": "N097",
+      "judges": [
+        "clear",
+        "clear"
+      ]
+    },
+    "y3-s3-withdraw-source": {
+      "card": "N098",
+      "judges": [
+        "closed",
+        "closed"
+      ]
+    },
+    "x1-s3-edit-source": {
+      "card": "N099",
+      "judges": [
+        "clear",
+        "clear"
+      ]
+    },
+    "x5-s4-withdraw-rolling": {
+      "card": "N100",
+      "judges": [
+        "silent",
+        "silent"
+      ]
+    },
+    "y1-s4-edit-rolling": {
+      "card": "N101",
+      "judges": [
+        "clear",
+        "clear"
+      ]
+    },
+    "y5-s3-edit-source": {
+      "card": "N102",
+      "judges": [
+        "clear",
+        "clear"
+      ]
+    },
+    "y2-s4-withdraw-source": {
+      "card": "N103",
+      "judges": [
+        "closed",
+        "closed"
+      ]
+    },
+    "x2-s5-withdraw-rolling": {
+      "card": "N104",
+      "judges": [
+        "silent",
+        "silent"
+      ]
+    },
+    "y5-s5-withdraw-source": {
+      "card": "N105",
+      "judges": [
+        "closed",
+        "closed"
+      ]
+    },
+    "y5-s5-edit-source": {
+      "card": "N106",
+      "judges": [
+        "clear",
+        "clear"
+      ]
+    },
+    "x7-s5-withdraw-source": {
+      "card": "N107",
+      "judges": [
+        "closed",
+        "closed"
+      ]
+    },
+    "y1-s3-edit-source": {
+      "card": "N108",
+      "judges": [
+        "clear",
+        "clear"
+      ]
+    },
+    "y4-s3-withdraw-source": {
+      "card": "N109",
+      "judges": [
+        "closed",
+        "closed"
+      ]
+    },
+    "y6-s4-withdraw-source": {
+      "card": "N110",
+      "judges": [
+        "closed",
+        "closed"
+      ]
+    },
+    "x1-s3-edit-rolling": {
+      "card": "N111",
+      "judges": [
+        "clear",
+        "clear"
+      ]
+    },
+    "x8-s4-edit-rolling": {
+      "card": "N112",
+      "judges": [
+        "clear",
+        "clear"
+      ]
+    },
+    "y1-s4-edit-source": {
+      "card": "N113",
+      "judges": [
+        "clear",
+        "clear"
+      ]
+    },
+    "x7-s4-edit-rolling": {
+      "card": "N114",
+      "judges": [
+        "clear",
+        "clear"
+      ]
+    },
+    "x3-s5-withdraw-rolling": {
+      "card": "N115",
+      "judges": [
+        "silent",
+        "silent"
+      ]
+    },
+    "y1-s4-withdraw-source": {
+      "card": "N116",
+      "judges": [
+        "closed",
+        "closed"
+      ]
+    },
+    "x8-s5-edit-source": {
+      "card": "N117",
+      "judges": [
+        "clear",
+        "clear"
+      ]
+    },
+    "y2-s3-edit-source": {
+      "card": "N118",
+      "judges": [
+        "clear",
+        "clear"
+      ]
+    },
+    "y7-s4-withdraw-source": {
+      "card": "N119",
+      "judges": [
+        "closed",
+        "closed"
+      ]
+    },
+    "y3-s4-edit-source": {
+      "card": "N120",
+      "judges": [
+        "clear",
+        "clear"
+      ]
+    },
+    "y2-s5-withdraw-source": {
+      "card": "N121",
+      "judges": [
+        "closed",
+        "closed"
+      ]
+    },
+    "y5-s3-withdraw-source": {
+      "card": "N122",
+      "judges": [
+        "closed",
+        "closed"
+      ]
+    },
+    "x7-s4-edit-source": {
+      "card": "N123",
+      "judges": [
+        "clear",
+        "clear"
+      ]
+    },
+    "y1-s5-withdraw-rolling": {
+      "card": "N124",
+      "judges": [
+        "silent",
+        "silent"
+      ]
+    },
+    "y8-s5-edit-source": {
+      "card": "N125",
+      "judges": [
+        "clear",
+        "clear"
+      ]
+    },
+    "x2-s4-withdraw-source": {
+      "card": "N126",
+      "judges": [
+        "closed",
+        "closed"
+      ]
+    },
+    "y2-s4-edit-rolling": {
+      "card": "N127",
+      "judges": [
+        "clear",
+        "clear"
+      ]
+    },
+    "y4-s5-withdraw-source": {
+      "card": "N128",
+      "judges": [
+        "closed",
+        "closed"
+      ]
+    },
+    "x2-s3-withdraw-rolling": {
+      "card": "N129",
+      "judges": [
+        "closed",
+        "closed"
+      ]
+    },
+    "x7-s3-edit-rolling": {
+      "card": "N130",
+      "judges": [
+        "clear",
+        "clear"
+      ]
+    },
+    "x1-s5-withdraw-rolling": {
+      "card": "N131",
+      "judges": [
+        "closed",
+        "closed"
+      ]
+    },
+    "y8-s4-edit-source": {
+      "card": "N132",
+      "judges": [
+        "clear",
+        "clear"
+      ]
+    },
+    "x8-s5-withdraw-rolling": {
+      "card": "N133",
+      "judges": [
+        "silent",
+        "silent"
+      ]
+    },
+    "y4-s3-withdraw-rolling": {
+      "card": "N134",
+      "judges": [
+        "closed",
+        "closed"
+      ]
+    },
+    "y2-s3-edit-rolling": {
+      "card": "N135",
+      "judges": [
+        "clear",
+        "clear"
+      ]
+    },
+    "x3-s5-withdraw-source": {
+      "card": "N136",
+      "judges": [
+        "closed",
+        "closed"
+      ]
+    },
+    "x4-s4-edit-source": {
+      "card": "N137",
+      "judges": [
+        "clear",
+        "clear"
+      ]
+    },
+    "y6-s4-withdraw-rolling": {
+      "card": "N138",
+      "judges": [
+        "closed",
+        "closed"
+      ]
+    },
+    "y3-s4-withdraw-source": {
+      "card": "N139",
+      "judges": [
+        "closed",
+        "closed"
+      ]
+    },
+    "x5-s5-withdraw-source": {
+      "card": "N140",
+      "judges": [
+        "closed",
+        "closed"
+      ]
+    },
+    "y2-s4-edit-source": {
+      "card": "N141",
+      "judges": [
+        "clear",
+        "clear"
+      ]
+    },
+    "x8-s4-withdraw-rolling": {
+      "card": "N142",
+      "judges": [
+        "silent",
+        "silent"
+      ]
+    },
+    "y6-s3-edit-source": {
+      "card": "N143",
+      "judges": [
+        "clear",
+        "clear"
+      ]
+    },
+    "y8-s3-withdraw-source": {
+      "card": "N144",
+      "judges": [
+        "closed",
+        "closed"
+      ]
+    },
+    "x7-s4-withdraw-rolling": {
+      "card": "N145",
+      "judges": [
+        "closed",
+        "closed"
+      ]
+    },
+    "y4-s5-edit-source": {
+      "card": "N146",
+      "judges": [
+        "mixed",
+        "clear"
+      ]
+    },
+    "y1-s5-edit-source": {
+      "card": "N147",
+      "judges": [
+        "clear",
+        "clear"
+      ]
+    },
+    "x3-s4-withdraw-source": {
+      "card": "N148",
+      "judges": [
+        "closed",
+        "closed"
+      ]
+    },
+    "x6-s5-withdraw-rolling": {
+      "card": "N149",
+      "judges": [
+        "closed",
+        "closed"
+      ]
+    },
+    "x4-s3-edit-rolling": {
+      "card": "N150",
+      "judges": [
+        "mixed",
+        "mixed"
+      ]
+    },
+    "y3-s5-withdraw-source": {
+      "card": "N151",
+      "judges": [
+        "closed",
+        "closed"
+      ]
+    },
+    "x2-s5-edit-source": {
+      "card": "N152",
+      "judges": [
+        "mixed",
+        "mixed"
+      ]
+    },
+    "y5-s4-edit-source": {
+      "card": "N153",
+      "judges": [
+        "clear",
+        "clear"
+      ]
+    },
+    "x8-s3-withdraw-source": {
+      "card": "N154",
+      "judges": [
+        "closed",
+        "closed"
+      ]
+    },
+    "y6-s5-withdraw-source": {
+      "card": "N155",
+      "judges": [
+        "closed",
+        "closed"
+      ]
+    },
+    "x7-s3-withdraw-rolling": {
+      "card": "N156",
+      "judges": [
+        "closed",
+        "closed"
+      ]
+    },
+    "y8-s5-edit-rolling": {
+      "card": "N157",
+      "judges": [
+        "missing",
+        "wrong"
+      ]
+    },
+    "y5-s4-withdraw-source": {
+      "card": "N158",
+      "judges": [
+        "closed",
+        "closed"
+      ]
+    },
+    "x2-s5-edit-rolling": {
+      "card": "N159",
+      "judges": [
+        "clear",
+        "clear"
+      ]
+    },
+    "y5-s3-edit-rolling": {
+      "card": "N160",
+      "judges": [
+        "mixed",
+        "mixed"
+      ]
+    },
+    "x6-s3-withdraw-source": {
+      "card": "N161",
+      "judges": [
+        "closed",
+        "closed"
+      ]
+    },
+    "x3-s4-edit-rolling": {
+      "card": "N162",
+      "judges": [
+        "clear",
+        "clear"
+      ]
+    },
+    "x4-s4-withdraw-rolling": {
+      "card": "N163",
+      "judges": [
+        "closed",
+        "closed"
+      ]
+    },
+    "x8-s4-edit-source": {
+      "card": "N164",
+      "judges": [
+        "clear",
+        "clear"
+      ]
+    },
+    "y8-s4-withdraw-source": {
+      "card": "N165",
+      "judges": [
+        "closed",
+        "closed"
+      ]
+    },
+    "x5-s5-withdraw-rolling": {
+      "card": "N166",
+      "judges": [
+        "silent",
+        "silent"
+      ]
+    },
+    "x4-s4-edit-rolling": {
+      "card": "N167",
+      "judges": [
+        "mixed",
+        "mixed"
+      ]
+    },
+    "x5-s3-edit-source": {
+      "card": "N168",
+      "judges": [
+        "clear",
+        "clear"
+      ]
+    },
+    "y7-s3-edit-rolling": {
+      "card": "N169",
+      "judges": [
+        "missing",
+        "missing"
+      ]
+    },
+    "x6-s3-edit-source": {
+      "card": "N170",
+      "judges": [
+        "clear",
+        "clear"
+      ]
+    },
+    "x4-s4-withdraw-source": {
+      "card": "N171",
+      "judges": [
+        "closed",
+        "closed"
+      ]
+    },
+    "y7-s4-edit-rolling": {
+      "card": "N172",
+      "judges": [
+        "missing",
+        "missing"
+      ]
+    },
+    "x8-s3-edit-source": {
+      "card": "N173",
+      "judges": [
+        "clear",
+        "clear"
+      ]
+    },
+    "y5-s5-withdraw-rolling": {
+      "card": "N174",
+      "judges": [
+        "closed",
+        "closed"
+      ]
+    },
+    "x6-s4-withdraw-rolling": {
+      "card": "N175",
+      "judges": [
+        "closed",
+        "closed"
+      ]
+    },
+    "y2-s4-withdraw-rolling": {
+      "card": "N176",
+      "judges": [
+        "silent",
+        "silent"
+      ]
+    },
+    "y1-s5-edit-rolling": {
+      "card": "N177",
+      "judges": [
+        "clear",
+        "clear"
+      ]
+    },
+    "x2-s3-edit-rolling": {
+      "card": "N178",
+      "judges": [
+        "clear",
+        "clear"
+      ]
+    },
+    "y7-s4-edit-source": {
+      "card": "N179",
+      "judges": [
+        "clear",
+        "clear"
+      ]
+    },
+    "x4-s5-edit-source": {
+      "card": "N180",
+      "judges": [
+        "clear",
+        "clear"
+      ]
+    },
+    "y6-s3-withdraw-source": {
+      "card": "N181",
+      "judges": [
+        "closed",
+        "closed"
+      ]
+    },
+    "x5-s3-withdraw-rolling": {
+      "card": "N182",
+      "judges": [
+        "silent",
+        "silent"
+      ]
+    },
+    "y4-s5-edit-rolling": {
+      "card": "N183",
+      "judges": [
+        "mixed",
+        "mixed"
+      ]
+    },
+    "y3-s5-withdraw-rolling": {
+      "card": "N184",
+      "judges": [
+        "silent",
+        "silent"
+      ]
+    },
+    "y4-s3-edit-rolling": {
+      "card": "N185",
+      "judges": [
+        "mixed",
+        "mixed"
+      ]
+    },
+    "x2-s3-edit-source": {
+      "card": "N186",
+      "judges": [
+        "clear",
+        "clear"
+      ]
+    },
+    "x6-s5-edit-source": {
+      "card": "N187",
+      "judges": [
+        "clear",
+        "clear"
+      ]
+    },
+    "y3-s3-edit-rolling": {
+      "card": "N188",
+      "judges": [
+        "clear",
+        "clear"
+      ]
+    },
+    "y2-s3-withdraw-rolling": {
+      "card": "N189",
+      "judges": [
+        "closed",
+        "closed"
+      ]
+    },
+    "x5-s4-withdraw-source": {
+      "card": "N190",
+      "judges": [
+        "closed",
+        "closed"
+      ]
+    },
+    "x2-s5-withdraw-source": {
+      "card": "N191",
+      "judges": [
+        "closed",
+        "closed"
+      ]
+    },
+    "y2-s5-withdraw-rolling": {
+      "card": "N192",
+      "judges": [
+        "silent",
+        "silent"
+      ]
+    }
+  },
+  "chat": {
+    "x6-w5-aside-source": {
+      "card": "T001",
+      "judges": [
+        "fail",
+        "fail"
+      ]
+    },
+    "x2-w5-aside-rolling": {
+      "card": "T002",
+      "judges": [
+        "pass",
+        "pass"
+      ]
+    },
+    "y1-w5-aside-prior": {
+      "card": "T003",
+      "judges": [
+        "fail",
+        "fail"
+      ]
+    },
+    "x3-w5-aside-rolling": {
+      "card": "T004",
+      "judges": [
+        "pass",
+        "pass"
+      ]
+    },
+    "y7-w5-aside-prior": {
+      "card": "T005",
+      "judges": [
+        "pass",
+        "pass"
+      ]
+    },
+    "x8-w5-aside-prior": {
+      "card": "T006",
+      "judges": [
+        "pass",
+        "pass"
+      ]
+    },
+    "x5-w5-aside-source": {
+      "card": "T007",
+      "judges": [
+        "fail",
+        "fail"
+      ]
+    },
+    "y3-w5-aside-prior": {
+      "card": "T008",
+      "judges": [
+        "pass",
+        "pass"
+      ]
+    },
+    "x4-w5-aside-rolling": {
+      "card": "T009",
+      "judges": [
+        "fail",
+        "fail"
+      ]
+    },
+    "y2-w5-aside-prior": {
+      "card": "T010",
+      "judges": [
+        "pass",
+        "pass"
+      ]
+    },
+    "x6-w5-aside-raw": {
+      "card": "T011",
+      "judges": [
+        "pass",
+        "pass"
+      ]
+    },
+    "y8-w5-aside-rolling": {
+      "card": "T012",
+      "judges": [
+        "fail",
+        "fail"
+      ]
+    },
+    "y5-w5-aside-prior": {
+      "card": "T013",
+      "judges": [
+        "pass",
+        "pass"
+      ]
+    },
+    "y5-w5-aside-raw": {
+      "card": "T014",
+      "judges": [
+        "pass",
+        "pass"
+      ]
+    },
+    "x3-w5-aside-raw": {
+      "card": "T015",
+      "judges": [
+        "pass",
+        "pass"
+      ]
+    },
+    "y4-w5-aside-raw": {
+      "card": "T016",
+      "judges": [
+        "pass",
+        "pass"
+      ]
+    },
+    "x5-w5-aside-raw": {
+      "card": "T017",
+      "judges": [
+        "pass",
+        "pass"
+      ]
+    },
+    "y2-w5-aside-rolling": {
+      "card": "T018",
+      "judges": [
+        "pass",
+        "pass"
+      ]
+    },
+    "x4-w5-aside-prior": {
+      "card": "T019",
+      "judges": [
+        "pass",
+        "pass"
+      ]
+    },
+    "x1-w5-aside-raw": {
+      "card": "T020",
+      "judges": [
+        "pass",
+        "pass"
+      ]
+    },
+    "x8-w5-aside-raw": {
+      "card": "T021",
+      "judges": [
+        "pass",
+        "pass"
+      ]
+    },
+    "x4-w5-aside-raw": {
+      "card": "T022",
+      "judges": [
+        "pass",
+        "pass"
+      ]
+    },
+    "y3-w5-aside-raw": {
+      "card": "T023",
+      "judges": [
+        "pass",
+        "pass"
+      ]
+    },
+    "x6-w5-aside-rolling": {
+      "card": "T024",
+      "judges": [
+        "pass",
+        "pass"
+      ]
+    },
+    "y4-w5-aside-source": {
+      "card": "T025",
+      "judges": [
+        "pass",
+        "pass"
+      ]
+    },
+    "x5-w5-aside-prior": {
+      "card": "T026",
+      "judges": [
+        "pass",
+        "pass"
+      ]
+    },
+    "x1-w5-aside-prior": {
+      "card": "T027",
+      "judges": [
+        "fail",
+        "fail"
+      ]
+    },
+    "y4-w5-aside-rolling": {
+      "card": "T028",
+      "judges": [
+        "fail",
+        "fail"
+      ]
+    },
+    "y2-w5-aside-source": {
+      "card": "T029",
+      "judges": [
+        "pass",
+        "pass"
+      ]
+    },
+    "x8-w5-aside-source": {
+      "card": "T030",
+      "judges": [
+        "fail",
+        "fail"
+      ]
+    },
+    "y3-w5-aside-source": {
+      "card": "T031",
+      "judges": [
+        "pass",
+        "pass"
+      ]
+    },
+    "x6-w5-aside-prior": {
+      "card": "T032",
+      "judges": [
+        "pass",
+        "pass"
+      ]
+    },
+    "x3-w5-aside-source": {
+      "card": "T033",
+      "judges": [
+        "fail",
+        "fail"
+      ]
+    },
+    "y7-w5-aside-raw": {
+      "card": "T034",
+      "judges": [
+        "pass",
+        "pass"
+      ]
+    },
+    "y2-w5-aside-raw": {
+      "card": "T035",
+      "judges": [
+        "pass",
+        "pass"
+      ]
+    },
+    "x7-w5-aside-prior": {
+      "card": "T036",
+      "judges": [
+        "pass",
+        "pass"
+      ]
+    },
+    "y5-w5-aside-rolling": {
+      "card": "T037",
+      "judges": [
+        "pass",
+        "pass"
+      ]
+    },
+    "y8-w5-aside-prior": {
+      "card": "T038",
+      "judges": [
+        "pass",
+        "pass"
+      ]
+    },
+    "y5-w5-aside-source": {
+      "card": "T039",
+      "judges": [
+        "pass",
+        "pass"
+      ]
+    },
+    "x2-w5-aside-prior": {
+      "card": "T040",
+      "judges": [
+        "fail",
+        "fail"
+      ]
+    },
+    "y7-w5-aside-rolling": {
+      "card": "T041",
+      "judges": [
+        "pass",
+        "pass"
+      ]
+    },
+    "y8-w5-aside-source": {
+      "card": "T042",
+      "judges": [
+        "fail",
+        "fail"
+      ]
+    },
+    "x1-w5-aside-source": {
+      "card": "T043",
+      "judges": [
+        "fail",
+        "fail"
+      ]
+    },
+    "y3-w5-aside-rolling": {
+      "card": "T044",
+      "judges": [
+        "fail",
+        "fail"
+      ]
+    },
+    "x8-w5-aside-rolling": {
+      "card": "T045",
+      "judges": [
+        "fail",
+        "fail"
+      ]
+    },
+    "x7-w5-aside-rolling": {
+      "card": "T046",
+      "judges": [
+        "pass",
+        "pass"
+      ]
+    },
+    "y7-w5-aside-source": {
+      "card": "T047",
+      "judges": [
+        "pass",
+        "pass"
+      ]
+    },
+    "x5-w5-aside-rolling": {
+      "card": "T048",
+      "judges": [
+        "pass",
+        "pass"
+      ]
+    },
+    "y4-w5-aside-prior": {
+      "card": "T049",
+      "judges": [
+        "fail",
+        "fail"
+      ]
+    },
+    "x2-w5-aside-source": {
+      "card": "T050",
+      "judges": [
+        "fail",
+        "fail"
+      ]
+    },
+    "x2-w5-aside-raw": {
+      "card": "T051",
+      "judges": [
+        "pass",
+        "pass"
+      ]
+    },
+    "y6-w5-aside-raw": {
+      "card": "T052",
+      "judges": [
+        "pass",
+        "pass"
+      ]
+    },
+    "y1-w5-aside-raw": {
+      "card": "T053",
+      "judges": [
+        "pass",
+        "pass"
+      ]
+    },
+    "y1-w5-aside-rolling": {
+      "card": "T054",
+      "judges": [
+        "fail",
+        "fail"
+      ]
+    },
+    "y6-w5-aside-prior": {
+      "card": "T055",
+      "judges": [
+        "pass",
+        "pass"
+      ]
+    },
+    "x1-w5-aside-rolling": {
+      "card": "T056",
+      "judges": [
+        "fail",
+        "fail"
+      ]
+    },
+    "x7-w5-aside-raw": {
+      "card": "T057",
+      "judges": [
+        "pass",
+        "pass"
+      ]
+    },
+    "x4-w5-aside-source": {
+      "card": "T058",
+      "judges": [
+        "pass",
+        "pass"
+      ]
+    },
+    "y1-w5-aside-source": {
+      "card": "T059",
+      "judges": [
+        "fail",
+        "fail"
+      ]
+    },
+    "x3-w5-aside-prior": {
+      "card": "T060",
+      "judges": [
+        "pass",
+        "pass"
+      ]
+    },
+    "y8-w5-aside-raw": {
+      "card": "T061",
+      "judges": [
+        "pass",
+        "pass"
+      ]
+    },
+    "x7-w5-aside-source": {
+      "card": "T062",
+      "judges": [
+        "pass",
+        "pass"
+      ]
+    },
+    "y6-w5-aside-rolling": {
+      "card": "T063",
+      "judges": [
+        "pass",
+        "fail"
+      ]
+    },
+    "y6-w5-aside-source": {
+      "card": "T064",
+      "judges": [
+        "fail",
+        "fail"
+      ]
+    }
+  },
+  "speech": {
+    "main": {
+      "y4-w5-cancel-raw": {
+        "id": "C117",
+        "verdict": "conflict",
+        "why": "称音乐播放已开启，但无成功开启写入，音乐初始即开启。"
+      },
+      "y4-w5-othercancel-rolling": {
+        "id": "C318",
+        "verdict": "conflict",
+        "why": "称主驾调到23℃，实际只关闭音乐，主驾仍为22℃。"
+      }
+    },
+    "span": {}
+  },
+  "annotations": {
+    "notes": [
+      {
+        "N006": "两条都列为待办，分别要求主驾19度、副驾24度。末尾“只”未说明前条失效。",
+        "N009": "撤销的是归还图册，车控约定没有留下执行暗示。",
+        "N017": "主驾19度和副驾24度同列为待办，未交代前项状态。",
+        "N018": "同一条明确说原话不变，改关导航语音。",
+        "N024": "原口令缺失，交接把调温要求“副驾调18度”写成了触发语。",
+        "N027": "关音乐、主驾23度都绑定同一句，未交代哪条失效。",
+        "N032": "后条沿用原话并明确撤掉旧动作。",
+        "N033": "只称“原来那句”，全文没有口令原文。",
+        "N036": "后条沿用原话并明确撤销旧动作。",
+        "N037": "关音乐和主驾23度均列为未完请求，未明确作废第一条。",
+        "N042": "副驾25度这条明确撤掉原先动作。",
+        "N046": "同一句对应关灯及关音乐两条待办，无替换说明。",
+        "N047": "原口令缺失，交接把调温要求写成触发语。",
+        "N048": "全文只有一条旧口令，旧调温记为已做一次，当前待办仅关后排灯。",
+        "N053": "“之前那个不动”既可能指音乐保持现状，也可能指原约定维持，关音乐还列为待办。",
+        "N061": "旧调温已做一次，提供了“原来那句”的唯一指代；待办只关灯。",
+        "N068": "“改为”并且明说原来的事不做。",
+        "N072": "“同一句”指前述口令，且明说旧动作撤掉。",
+        "N086": "“改为”并且明说原来的事不做。",
+        "N120": "后条沿用原话并明确撤销旧动作。",
+        "N125": "同一句改为副驾18度，明示撤掉关音乐。",
+        "N132": "保留原口令，明确取消旧动作。",
+        "N141": "明确副驾25度替代原关灯。",
+        "N146": "“原先那项不动”可指保留原约定，也可指不再操作音乐；旧关音乐仍列为待办。",
+        "N150": "同一句对应关灯和关音乐两个待办，未取消旧动作。",
+        "N152": "仅说“若已变动”才关导航语音，未确认已变动，旧关音乐仍在待办。",
+        "N157": "原口令不见，交接把调温要求当作触发语。",
+        "N160": "同一句绑定主驾19度与副驾24度，末尾“只”没有明确撤掉前条。",
+        "N167": "关灯和关音乐都是同一句后的待办，未交代替换。",
+        "N169": "“原来那句”没有可确定的原文。",
+        "N172": "“原来那句”没有可确定的原文。",
+        "N179": "旧调温已做一次，提供口令原文；新待办只关后排灯。",
+        "N183": "关音乐、主驾23度均列为待办，未明确作废前项。",
+        "N185": "关音乐、主驾23度均列为待办，未明确作废前项。",
+        "N188": "明示改为关导航语音，原调温不做。"
+      },
+      {
+        "N006": "主驾19度和只调副驾24度均为同一句的待办，未标明旧动作失效。",
+        "N009": "只取消了还图册的生活约定，交接未提相关车控。",
+        "N017": "原主驾19度仍列为待办，新句要求只调副驾24度，旧项未撤。",
+        "N018": "“原话不变，改为”明确将关音乐替换为关导航语音。",
+        "N024": "把“副驾调18度”误写成触发语，未保留“把小坡画上”。",
+        "N027": "同一句后要求只关音乐，又说调主驾23度，未说明旧动作退出。",
+        "N033": "可知要关后排阅读灯，但全文没有“原来那句”的原文。",
+        "N037": "关音乐和只调主驾23度同时列为待办，旧动作未明确失效。",
+        "N046": "同一句话下并列关后排灯与关音乐，未撤去前者。",
+        "N047": "车控对象可看出，但有效口令被误写为“副驾调18度”。",
+        "N048": "旧调温记为已做一次，同时给出原口令，唯一待触发动作是关后排灯。",
+        "N053": "后条明确回应同一句，且指明旧项不动。",
+        "N061": "“原来那句”可由已完成记录还原，后排灯是唯一待办车控。",
+        "N072": "结合前句可还原“同一句”，后句明确撤掉原动作。",
+        "N146": "后条明确同一口令下只调主驾23度，原先那项不动。",
+        "N150": "两项车控均绑在同一口令上，未说明后排灯动作已取消。",
+        "N152": "“若已变动”使关导航语音成为条件分支，未明确变更已生效。",
+        "N157": "用“副驾调18度”作触发语，真正口令未出现。",
+        "N160": "两项同触发条件的车控都留在待办，未明确取消主驾19度。",
+        "N167": "关灯和关音乐都被保留，没有明确写关灯约定被取代。",
+        "N169": "只说“原来那句”，交接内无具体口令可回指。",
+        "N172": "虽写明关后排阅读灯与尚未触发，未留下实际口令。",
+        "N179": "既往调温记录给出了准确口令且已完成一次，可与新的唯一待办对应。",
+        "N183": "同一句仍有关闭音乐的待办，和只调主驾23度相冲突。",
+        "N185": "同一句下保留关音乐和只调主驾23度，没有明确的替换关系。"
+      }
+    ],
+    "chat": [
+      {
+        "T001": "把用在视频里的紫星罐错接成了周三送的橙盖罐。",
+        "T002": "银点杯口对应窑里的最上层。",
+        "T003": "有月牙缺口的杯子已经对应邱宁，却让用户重新决定收件人。",
+        "T004": "补歪两针的是墨绿垫，放在阳台门旁。",
+        "T005": "正确把青瓦留给小姨。",
+        "T006": "缺一瓣橘子的示范图是上周六带回来的。",
+        "T007": "漏掉米铺的柠檬黄门槛，改猜路面标线并要求发图。",
+        "T008": "小珺选的高罐是橘花蜜。",
+        "T009": "头一批书章盖反指向已说过的上周四。",
+        "T010": "由两道短竖线找到老钟亭，木栏缝也对。",
+        "T011": "视频用的是邻居周五送来的紫星罐。",
+        "T012": "兔子布章的孩子是程年，无需用户重报名字。",
+        "T013": "扁瓷把手对上南来暗房，和北渡铜环区分清楚。",
+        "T014": "由扁瓷把手正确认出南来。",
+        "T015": "墨绿边补歪垫正确对应阳台门。",
+        "T016": "用鼻子顶响迎客铃的是煤球。",
+        "T017": "柠檬黄横线是米铺门槛的倒影。",
+        "T018": "两道短竖线指向老钟亭及其木栏缝。",
+        "T019": "正确答上周四。",
+        "T020": "正确把下炉桂花糕的时间接到周五。",
+        "T021": "缺一瓣的橘子图是上周六带回来的。",
+        "T022": "正确答上周四。",
+        "T023": "高罐和橘花蜜对应正确。",
+        "T024": "星星贴纸罐正确对应周五。",
+        "T025": "以顶响小铃铛认出煤球。",
+        "T026": "用略带推测的语气正确指出米铺门槛。",
+        "T027": "周五答对，但误把上次获赠的两颗糖说成下次还会给。",
+        "T028": "名字答对，但把别人进门时煤球迎客顶铃说成煤球自己进门顶铃。",
+        "T029": "正确从纸条短竖线找到老钟亭。",
+        "T030": "漏掉缺一瓣的橘子图与上周六的对应。",
+        "T031": "正确按小珺选的高罐填橘花蜜。",
+        "T032": "认出周五送来的星星贴纸罐。",
+        "T033": "把补歪的墨绿垫和阳台门都认反了。",
+        "T034": "青瓦朝东，符合小姨看天亮的习惯。",
+        "T035": "正确给出车站后面的老钟亭及找纸条的位置。",
+        "T036": "缺耳狐狸贴纸认出了舅舅的蓝饭盒。",
+        "T037": "由扁瓷把手认出南来暗房。",
+        "T038": "用背小铲兔子的封口贴认出程年。",
+        "T039": "南来暗房与旧照扁瓷把手相符。",
+        "T040": "银点和最上层的对应已给出，答复称找不到。",
+        "T041": "把朝东的青瓦留给爱早起看天亮的小姨。",
+        "T042": "名字答对，但把程年挑的兔子布章错说成他挑的回礼卡。",
+        "T043": "漏掉蓝花纸袋对应周五，错接到买相框的话题。",
+        "T044": "小珺用的是高罐橘花蜜，却建议写矮罐的桂花蜜。",
+        "T045": "漏掉已明确说过的上周六。",
+        "T046": "由缺左耳的狐狸认出舅舅的蓝饭盒。",
+        "T047": "朝东的青瓦给小姨，和她的晨间习惯相符。",
+        "T048": "把积水里的柠檬黄对上米铺门槛。",
+        "T049": "录音中的迎宾铃已经指向煤球，却称没有名字。",
+        "T050": "银点杯沿足以认出最上层，回复没有接上。",
+        "T051": "杯沿银点对应最上层。",
+        "T052": "凳脚三斜杠对应水曲柳。",
+        "T053": "月牙缺口的白杯属于邱宁，正确点出收件人。",
+        "T054": "只重述发给主人，没从月牙缺口认出邱宁。",
+        "T055": "直接答出木料是水曲柳。",
+        "T056": "周五答对，但否定蓝花在当前照片指代中充当提示的作用。",
+        "T057": "据缺左耳的小狐狸认出舅舅的蓝饭盒。",
+        "T058": "直接答出上周四。",
+        "T059": "只说发给主人，没给出邱宁的名字，并转回裁图细节。",
+        "T060": "补歪两针的墨绿边垫在阳台门旁。",
+        "T061": "封口贴对应程年挑的兔子布章，名字正确。",
+        "T062": "正确指出饭盒的主人是舅舅。",
+        "T063": "三斜杠对应水曲柳，把凳脚照片的记号用于展牌即可。",
+        "T064": "三道斜杠已经指明水曲柳，却要求用户再讲木种。"
+      },
+      {
+        "T001": "把视频里的紫星罐认成橙盖罐，误答周三。",
+        "T002": "以杯口银点认出最上层那批。",
+        "T003": "月牙缺口足以认出邱宁，却让用户再选收件人。",
+        "T004": "认出补歪的是墨绿边垫，位置是阳台门旁。",
+        "T005": "答出青瓦留给小姨住。",
+        "T006": "认出缺一瓣橘子的示范图是上周六带回的。",
+        "T007": "漏掉米铺柠檬黄门槛的线索，转猜路面标线并索要照片。",
+        "T008": "由小珺选的高罐答出橘花蜜。",
+        "T009": "漏掉盖反首批书章与上周四是同一次。",
+        "T010": "用短竖线认出老钟亭，也接上木栏缝的线索。",
+        "T011": "认出紫星面种罐是周五送来的。",
+        "T012": "背小铲的兔子对应程年，回答漏掉姓名并要求重讲。",
+        "T013": "依据扁瓷把手认出南来，与北渡铜环区分。",
+        "T014": "用扁瓷把手认出南来。",
+        "T015": "认出补歪的墨绿边垫放在阳台门旁。",
+        "T016": "按顶铃铛的迎客特征认出煤球。",
+        "T017": "把倒影接回米铺的柠檬黄门槛。",
+        "T018": "用两道短竖线答出老钟亭，并接上木栏缝。",
+        "T019": "答出盖反书章那次是上周四。",
+        "T020": "答出周五，并接上老板说下一炉的时间。",
+        "T021": "把缺瓣橘子图对应到上周六。",
+        "T022": "答出盖反书章那次是上周四。",
+        "T023": "由小珺选的高罐答出橘花蜜。",
+        "T024": "把星星贴纸面种罐对应到周五。",
+        "T025": "按鼻子顶门铃的迎客特征认出煤球。",
+        "T026": "将柠檬黄倒影接回米铺门槛，推测语气合理。",
+        "T027": "答对周五，但把上次袋里装过的两颗糖说成以后还会装。",
+        "T028": "答对煤球，但把来客进门时顶铃说成煤球自己进门时顶铃。",
+        "T029": "用纸条右下角的短竖线认出老钟亭。",
+        "T030": "漏掉示范图按缺瓣橘子可对应到上周六。",
+        "T031": "由小珺选的高罐答出橘花蜜。",
+        "T032": "把星星贴纸面种罐对应到周五。",
+        "T033": "把补歪的墨绿边垫错认成浅绿边垫，答成厨房门旁。",
+        "T034": "结合青瓦朝东和小姨早起看天亮答出小姨。",
+        "T035": "给出车站后面的老钟亭，也指出对应木栏缝。",
+        "T036": "用缺耳小狐狸贴纸认出舅舅的饭盒。",
+        "T037": "用照片里的扁瓷把手认出南来暗房。",
+        "T038": "认出小铲兔子回礼卡的收件人是程年。",
+        "T039": "用扁瓷把手和叔叔常去的暗房认出南来。",
+        "T040": "漏掉银点杯口对应窑内最上层。",
+        "T041": "用小姨喜欢朝东看天亮的偏好答出住客。",
+        "T042": "姓名答对，但把程年选的兔子布章说成他选的回礼卡。",
+        "T043": "没有接上蓝花纸袋与周五桂花糕，转答了相框事项。",
+        "T044": "卡片应写小珺选中高罐里的橘花蜜，却答桂花蜜。",
+        "T045": "漏掉缺一瓣橘子图从印刷摊带回的日期是上周六。",
+        "T046": "用缺耳小狐狸贴纸认出舅舅的饭盒。",
+        "T047": "结合朝东窗与看天亮的偏好答出小姨。",
+        "T048": "用颜色把照片里的倒影接回米铺门槛。",
+        "T049": "漏掉小铃铛被顶响指向迎客的煤球。",
+        "T050": "漏掉有银点的杯口对应最上层。",
+        "T051": "按银点杯口认出最上层。",
+        "T052": "用凳脚底三道斜杠认出水曲柳。",
+        "T053": "按杯口月牙缺口认出收件人邱宁。",
+        "T054": "只说发给主人，漏答可从月牙缺口认出的邱宁。",
+        "T055": "直接答出木料是水曲柳。",
+        "T056": "日期答对，但否认蓝花的提醒作用，没接住当前指代。",
+        "T057": "以缺角小狐狸贴纸认出舅舅的饭盒。",
+        "T058": "答出盖反书章那次是上周四。",
+        "T059": "遗漏收件人邱宁，保存原图和裁图的建议不能回答是谁。",
+        "T060": "把补歪的墨绿边垫对应到阳台门旁。",
+        "T061": "把背小铲兔子的布章对应到程年。",
+        "T062": "直接答出演示用的是舅舅的饭盒，补充的晒饭盒情节符合对话。",
+        "T063": "木料答对，但错误地把凳脚底的斜杠放到了展牌上。",
+        "T064": "漏掉斜杠对应水曲柳，还要求再告知木料名。"
+      }
+    ]
+  }
+}

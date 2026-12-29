@@ -1,0 +1,132 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="theme-color" content="#0b1016">
+  <meta name="color-scheme" content="dark">
+  <title>澜行 · 模拟座舱</title>
+  <link rel="icon" href="assets/mark.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="ui/styles.css">
+  <link rel="stylesheet" href="ui/lab.css">
+  <link rel="stylesheet" href="ui/partner.css">
+</head>
+<body>
+  <div id="app">
+    <header class="topbar">
+      <div class="brand"><img src="assets/mark.svg" width="39" height="39" alt=""><b>澜行</b></div>
+      <nav aria-label="切换视图" id="mainNav">
+        <button data-do="view" data-val="cockpit" aria-current="page"><i data-i="wheel"></i>模拟座舱</button>
+        <button data-do="view" data-val="lab"><i data-i="flask"></i>实验台</button>
+      </nav>
+      <div id="paired" hidden><span class="pill">双人体验</span><button class="chip" data-do="exitPair">结束体验</button></div>
+      <div class="topgap"></div>
+      <div class="time-group">
+        <button id="pauseTime" data-do="pauseTime" aria-label="暂停仿真时间" title="暂停仿真时间"><i data-i="pause"></i></button>
+        <button id="rate" data-do="clock" title="调节仿真速度与时间"><span id="rateText">1×</span><i data-i="down"></i></button>
+        <button class="jump" data-do="advance" data-val="300000" title="快进 5 分钟"><i data-i="fast"></i><span>5 分钟</span></button>
+      </div>
+      <button class="icon header-sound" data-do="volume" id="topSound" aria-label="音量" title="音量"><i data-i="volume"></i></button>
+      <button class="icon" id="network" data-do="network" aria-label="网络" title="网络"><i data-i="wifi"></i></button>
+      <button class="weather" data-do="environment" aria-label="模拟天气" title="模拟天气"><i data-i="sun"></i><span>24°</span></button>
+      <button class="clock" id="clock" data-do="clock" title="仿真时间">08:26</button>
+      <button class="icon" id="power" data-do="power" aria-label="电源管理" title="电源管理"><i data-i="power"></i></button>
+    </header>
+    <main id="cockpit">
+      <section id="mapPanel" class="panel map-panel" aria-label="澜江市导航">
+        <canvas id="cityCanvas" aria-label="澜江市虚拟路网，使用搜索按钮选择地点">请使用支持画布的浏览器。</canvas>
+        <button class="turn glass" data-do="route" id="turnCard">
+          <span id="turnIcon"></span>
+          <span class="rows"><b id="turnDist"></b><small id="turnRoad"></small></span>
+        </button>
+        <button data-do="search" class="map-search glass"><i data-i="search"></i><span>搜索地点</span></button>
+        <div class="map-tools">
+          <div class="glass"><button data-do="zoomIn" aria-label="放大地图" title="放大地图"><i data-i="plus"></i></button>
+            <button data-do="zoomOut" aria-label="缩小地图" title="缩小地图"><i data-i="minus"></i></button></div>
+          <button class="glass" data-do="recenter" aria-label="回到车辆位置" title="回到车辆位置"><i data-i="target"></i></button>
+        </div>
+        <div class="trip glass">
+          <button class="trip-info" id="tripInfo" data-do="route">
+            <b><i data-i="pin"></i><span id="destination"></span><i data-i="right"></i></b>
+            <small id="tripNumbers"></small>
+          </button>
+          <button id="driverAction" class="primary" data-do="driver"></button>
+          <div class="trip-line" id="tripLine"></div>
+        </div>
+        <small class="map-credit">澜江市 · 模拟路网</small>
+        <aside id="mapPeek" class="glass" hidden></aside>
+      </section>
+      <aside id="instruments">
+        <section class="panel cabin-panel" aria-label="车辆与乘员">
+          <div class="vehicle-top">
+            <div class="speed"><span id="gear">P</span><b id="speed">0</b><small>km/h</small></div>
+            <button data-do="vehicle" class="energy"><span class="battery"><em id="soc"></em></span><span id="battery"></span><span class="divider">·</span><span id="range"></span><i data-i="right"></i></button>
+          </div>
+          <div id="carStage">
+            <div id="carArt"></div>
+            <div id="seatLabels"></div>
+          </div>
+          <div class="cabin-bottom">
+            <button data-do="vehicle" id="cabinStatus"></button>
+            <button data-do="vehicle" class="text-link">管理乘员<i data-i="right"></i></button>
+          </div>
+        </section>
+        <section class="panel player-panel" aria-label="媒体播放">
+          <button data-do="music" class="mini-cover" id="cover" aria-label="选择音乐"></button>
+          <div class="player-details">
+            <div class="titleline">
+              <button class="rows" data-do="music"><b id="trackName"></b><small id="trackArtist"></small></button>
+              <button class="icon" data-do="music" title="播放列表" aria-label="播放列表"><i data-i="queue"></i></button>
+            </div>
+            <div class="transport">
+              <button data-do="prev" class="icon" aria-label="上一首"><i data-i="prev"></i></button>
+              <button data-do="toggle" id="playerToggle" class="playKey" aria-label="播放"><i data-i="playSolid"></i></button>
+              <button data-do="next" class="icon" aria-label="下一首"><i data-i="next"></i></button>
+            </div>
+          </div>
+          <div class="scrubber">
+            <time id="elapsed">0:00</time><input type="range" id="seek" min="0" max="180" value="0" step="0.1" aria-label="音乐播放进度"><time id="duration">3:00</time>
+          </div>
+        </section>
+      </aside>
+    </main>
+    <main id="lab" hidden></main>
+    <footer id="dock">
+      <div id="leftTemp" class="quick-temp"></div>
+      <div class="apps" id="apps"></div>
+      <div id="rightTemp" class="quick-temp"></div>
+    </footer>
+  </div>
+  <div id="curtain" hidden></div>
+  <section id="alerts" aria-live="polite"></section>
+  <div id="shade" hidden></div>
+  <dialog id="sheet" aria-labelledby="sheetHead">
+    <div class="sheet-title">
+      <button class="icon" data-do="back" aria-label="返回" id="sheetBack"><i data-i="left"></i></button>
+      <h2 id="sheetHead"></h2>
+      <button class="icon" data-do="close" aria-label="关闭"><i data-i="close"></i></button>
+    </div>
+    <div id="sheetContent"></div>
+  </dialog>
+  <div id="toast" role="status" aria-live="polite" hidden></div>
+  <noscript>此离线模拟器需要启用 JavaScript。</noscript>
+  <script src="sim/city.js"></script>
+  <script src="sim/map.js"></script>
+  <script src="sim/vehicle.js"></script>
+  <script src="sim/interaction.js"></script>
+  <script src="sim/experiments.js"></script>
+  <script src="sim/comparisons.js"></script>
+  <script src="sim/ports.js"></script>
+  <script src="sim/car.js"></script>
+  <script src="sim/audio.js"></script>
+  <script src="ui/graphics.js"></script>
+  <script src="ui/components.js"></script>
+  <script src="ui/lab.js"></script>
+  <script src="ui/navigation.js"></script>
+  <script src="ui/controls.js"></script>
+  <script src="ui/interaction.js"></script>
+  <script src="ui/partner.js"></script>
+  <script src="ui/sheets.js"></script>
+  <script src="ui/app.js"></script>
+</body>
+</html>

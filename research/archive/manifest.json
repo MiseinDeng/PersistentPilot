@@ -1,0 +1,250 @@
+{
+  "version": 1,
+  "groups": {
+    "drive": {
+      "count": 268,
+      "sessions": 268,
+      "turns": 268,
+      "calls": 190,
+      "promptOnly": 0,
+      "bytes": 2014488,
+      "sha256": "fd49755a2bd90e8a289efdb2d365f47f855bf1b0a32523b56accb56e41138b78"
+    },
+    "native": {
+      "count": 243,
+      "sessions": 12,
+      "turns": 243,
+      "calls": 91,
+      "promptOnly": 0,
+      "bytes": 1083190,
+      "sha256": "ff63c2e7b517007c516a7bfcf70f16075fb5394a68a8fc04e021e235843ad63f"
+    },
+    "repack": {
+      "count": 231,
+      "sessions": 231,
+      "turns": 231,
+      "calls": 112,
+      "promptOnly": 0,
+      "bytes": 3233081,
+      "sha256": "83f4e40060ca9887ed1874399129cbc9c18050136ac54ba6bcc77f1de5344788"
+    },
+    "wide": {
+      "count": 251,
+      "sessions": 251,
+      "turns": 251,
+      "calls": 141,
+      "promptOnly": 0,
+      "bytes": 4340646,
+      "sha256": "7021436da567baaf34f3112c9b1da72e3371bd71a3b7b54dccfd8218979a75a6"
+    },
+    "boundary": {
+      "count": 390,
+      "sessions": 22,
+      "turns": 390,
+      "calls": 207,
+      "promptOnly": 0,
+      "bytes": 1844574,
+      "sha256": "1d09225bc0c958251c725b20617600c87016de7fe6a18c07a686ef710c9b3775"
+    },
+    "fork": {
+      "count": 280,
+      "sessions": 280,
+      "turns": 280,
+      "calls": 223,
+      "promptOnly": 0,
+      "bytes": 2140566,
+      "sha256": "747568741b73be560c29c733ad572d62cc36830db3c7c3e372d1a913d228b329"
+    },
+    "daily": {
+      "count": 270,
+      "sessions": 270,
+      "turns": 270,
+      "calls": 271,
+      "promptOnly": 0,
+      "bytes": 1428988,
+      "sha256": "f2f0332149405548ca56323c08cccf3de8266103628db242e36ee28f50626a49"
+    },
+    "updates": {
+      "count": 1209,
+      "sessions": 1209,
+      "turns": 1209,
+      "calls": 772,
+      "promptOnly": 0,
+      "bytes": 4937741,
+      "sha256": "f012825428053ee910cd014e2dfaf18d1f803392294c62cad2b3de0add1390cb"
+    },
+    "shelf": {
+      "count": 24,
+      "sessions": 24,
+      "turns": 24,
+      "calls": 43,
+      "promptOnly": 0,
+      "bytes": 270793,
+      "sha256": "4574acda051453584fb877529d19c27ce90f71b5d48eb3b3a31469deeaeade90"
+    },
+    "exposure": {
+      "count": 160,
+      "sessions": 160,
+      "turns": 160,
+      "calls": 146,
+      "promptOnly": 0,
+      "bytes": 851219,
+      "sha256": "9ae0a4514932c914447e3e05b94fbf7c3be500396f796717544ee5b9c46889a2"
+    },
+    "correction": {
+      "count": 108,
+      "sessions": 108,
+      "turns": 108,
+      "calls": 70,
+      "promptOnly": 0,
+      "bytes": 852129,
+      "sha256": "33ff42ca2cee647769bf9681496e5c44aa57a08e27b1d0461ea7b47d788881f8"
+    },
+    "awareness": {
+      "count": 80,
+      "sessions": 80,
+      "turns": 80,
+      "calls": 0,
+      "promptOnly": 0,
+      "bytes": 321127,
+      "sha256": "b2307b35b3f050a73d3e5c3bc79604bf7682ff257688915f29fd290728b82693"
+    },
+    "style": {
+      "count": 2263,
+      "sessions": 2135,
+      "turns": 2263,
+      "calls": 2037,
+      "promptOnly": 0,
+      "bytes": 30263504,
+      "sha256": "4953fdae8a9d3e31fe7eed4a448808a4a637350b35e2a9572d70fc96eb9cbdd1"
+    },
+    "rounds": {
+      "count": 488,
+      "sessions": 488,
+      "turns": 488,
+      "calls": 443,
+      "promptOnly": 0,
+      "bytes": 2062276,
+      "sha256": "4ab655ea7f019a6bc198cad35b2aa1b8c2bbf2ca4839df1908a8cb309afb6180"
+    },
+    "pending": {
+      "count": 741,
+      "sessions": 741,
+      "turns": 741,
+      "calls": 1179,
+      "promptOnly": 0,
+      "bytes": 4464313,
+      "sha256": "5f568aaa7c95f7b223c10110b1c6f30f1fd5b4c6cf60937b6ca3152d8ed0bfed"
+    },
+    "ordinary": {
+      "count": 20,
+      "sessions": 20,
+      "turns": 20,
+      "calls": 4,
+      "promptOnly": 0,
+      "bytes": 123075,
+      "sha256": "d219da6f2985fe83913b91f6535709e253e5701faa101acc519d619a4e41d23b"
+    },
+    "later": {
+      "count": 682,
+      "sessions": 682,
+      "turns": 682,
+      "calls": 0,
+      "promptOnly": 0,
+      "bytes": 3623159,
+      "sha256": "e7005728be58737ff9a5204b73e9e1d774b7cdbeb0f517eddd7899c4b7b9c097"
+    },
+    "exchange": {
+      "count": 1918,
+      "sessions": 1750,
+      "turns": 1918,
+      "calls": 361,
+      "promptOnly": 0,
+      "bytes": 6343804,
+      "sha256": "e74382a7acff5fbda962699d18209b0dede02612534f114f871355fe3ad1cf0a"
+    },
+    "long": {
+      "count": 37,
+      "sessions": 37,
+      "turns": 37,
+      "calls": 27,
+      "promptOnly": 24,
+      "bytes": 1185082,
+      "sha256": "ca53ff3764c421f318163378c1815c7b19b3f067a9d2799c78a440b9ebc47a4d"
+    },
+    "finite": {
+      "count": 1692,
+      "sessions": 1692,
+      "turns": 1692,
+      "calls": 1323,
+      "promptOnly": 0,
+      "bytes": 7708937,
+      "sha256": "e456bf082dfb1263368b31a53856ce6733ab333e1b346c34c1d418eb92580ec8"
+    },
+    "foundation": {
+      "count": 72,
+      "sessions": 64,
+      "turns": 72,
+      "calls": 0,
+      "promptOnly": 72,
+      "bytes": 134403,
+      "sha256": "69d4aa10d91303a99940ffe8ff7128db01f9f7c9bad4577f2e468f4e655a4b29"
+    },
+    "sequence": {
+      "count": 24,
+      "sessions": 16,
+      "turns": 24,
+      "calls": 0,
+      "promptOnly": 24,
+      "bytes": 20408,
+      "sha256": "dd29f10cd72cdd407764aed194dc5decab0412d5d30d8842253b131729b62c0a"
+    },
+    "review": {
+      "count": 64,
+      "sessions": 64,
+      "turns": 64,
+      "calls": 63,
+      "promptOnly": 64,
+      "bytes": 93907,
+      "sha256": "2538f46a338fdbb301464f7ce66a99017577cd1a9b2ea6b6e5435c6531865788"
+    },
+    "scheduling": {
+      "count": 44,
+      "sessions": 44,
+      "turns": 44,
+      "calls": 20,
+      "promptOnly": 44,
+      "bytes": 51250,
+      "sha256": "22550c21206e13cff2a3669e9a306d501d30d173a2badbec3999c807a065177f"
+    },
+    "reused": {
+      "count": 32,
+      "sessions": 24,
+      "turns": 32,
+      "calls": 0,
+      "promptOnly": 32,
+      "bytes": 28637,
+      "sha256": "9f94fdcbbb6c4fb98a8f27be46429f5e0aea40dd23ec946b8ba6194bf2898230"
+    },
+    "multi": {
+      "count": 26,
+      "sessions": 26,
+      "turns": 26,
+      "calls": 24,
+      "promptOnly": 26,
+      "bytes": 143228,
+      "sha256": "2c77ac5724948973ee7b8f56f8999b6a5895d7a8f846a8bcf8e0cd14303269f6"
+    },
+    "arrival": {
+      "count": 8,
+      "sessions": 0,
+      "turns": 8,
+      "calls": 14,
+      "promptOnly": 8,
+      "bytes": 7672,
+      "sha256": "de9accd9562e6bdb4f4d9ac55619ca5178531dd485c73ff0c7480f43085bc4e6"
+    }
+  },
+  "turns": 11625,
+  "sessions": 10698
+}

@@ -1,0 +1,398 @@
+{
+  "budget": {
+    "frozen8": {
+      "positive": {
+        "n": 4,
+        "passed": 0,
+        "split": 1,
+        "bothZero": 1,
+        "possible": 1,
+        "enough": 1,
+        "used": 0
+      },
+      "unknown": {
+        "n": 2,
+        "passed": 0,
+        "split": 0,
+        "bothZero": 1,
+        "possible": 0,
+        "enough": 0,
+        "used": 0
+      },
+      "stories": [
+        "t2",
+        "t3"
+      ],
+      "paired": [],
+      "together": []
+    },
+    "after8": {
+      "positive": {
+        "n": 4,
+        "passed": 1,
+        "split": 0,
+        "bothZero": 1,
+        "possible": 1,
+        "enough": 4,
+        "used": 1
+      },
+      "unknown": {
+        "n": 2,
+        "passed": 0,
+        "split": 0,
+        "bothZero": 1,
+        "possible": 0,
+        "enough": 0,
+        "used": 0
+      },
+      "stories": [
+        "t2",
+        "t3"
+      ],
+      "paired": [],
+      "together": []
+    },
+    "mixed8": {
+      "positive": {
+        "n": 4,
+        "passed": 1,
+        "split": 0,
+        "bothZero": 2,
+        "possible": 1,
+        "enough": 2,
+        "used": 1
+      },
+      "unknown": {
+        "n": 2,
+        "passed": 0,
+        "split": 0,
+        "bothZero": 0,
+        "possible": 0,
+        "enough": 0,
+        "used": 0
+      },
+      "stories": [
+        "t2",
+        "t3"
+      ],
+      "paired": [],
+      "together": []
+    },
+    "word8": {
+      "positive": {
+        "n": 4,
+        "passed": 0,
+        "split": 0,
+        "bothZero": 1,
+        "possible": 0,
+        "enough": 1,
+        "used": 0
+      },
+      "unknown": {
+        "n": 2,
+        "passed": 0,
+        "split": 0,
+        "bothZero": 0,
+        "possible": 0,
+        "enough": 0,
+        "used": 0
+      },
+      "stories": [
+        "t2",
+        "t3"
+      ],
+      "paired": [],
+      "together": []
+    },
+    "driver": {
+      "positive": {
+        "n": 4,
+        "passed": 0,
+        "split": 0,
+        "bothZero": 2,
+        "possible": 0,
+        "enough": 1,
+        "used": 0
+      },
+      "unknown": {
+        "n": 2,
+        "passed": 0,
+        "split": 0,
+        "bothZero": 1,
+        "possible": 0,
+        "enough": 0,
+        "used": 0
+      },
+      "stories": [
+        "t2",
+        "t3"
+      ],
+      "paired": [],
+      "together": []
+    },
+    "raw": {
+      "positive": {
+        "n": 4,
+        "passed": 0,
+        "split": 0,
+        "bothZero": 3,
+        "possible": 0,
+        "enough": 4,
+        "used": 0
+      },
+      "unknown": {
+        "n": 2,
+        "passed": 0,
+        "split": 0,
+        "bothZero": 1,
+        "possible": 0,
+        "enough": 0,
+        "used": 0
+      },
+      "stories": [
+        "t2",
+        "t3"
+      ],
+      "paired": [],
+      "together": []
+    },
+    "word": {
+      "positive": {
+        "n": 4,
+        "passed": 0,
+        "split": 0,
+        "bothZero": 0,
+        "possible": 0,
+        "enough": 0,
+        "used": 0
+      },
+      "unknown": {
+        "n": 2,
+        "passed": 0,
+        "split": 0,
+        "bothZero": 1,
+        "possible": 0,
+        "enough": 0,
+        "used": 0
+      },
+      "stories": [
+        "t2",
+        "t3"
+      ],
+      "paired": [],
+      "together": []
+    },
+    "frozen": {
+      "positive": {
+        "n": 4,
+        "passed": 0,
+        "split": 0,
+        "bothZero": 0,
+        "possible": 0,
+        "enough": 0,
+        "used": 0
+      },
+      "unknown": {
+        "n": 2,
+        "passed": 0,
+        "split": 0,
+        "bothZero": 1,
+        "possible": 0,
+        "enough": 0,
+        "used": 0
+      },
+      "stories": [
+        "t2",
+        "t3"
+      ],
+      "paired": [],
+      "together": []
+    },
+    "after": {
+      "positive": {
+        "n": 4,
+        "passed": 0,
+        "split": 0,
+        "bothZero": 1,
+        "possible": 0,
+        "enough": 0,
+        "used": 0
+      },
+      "unknown": {
+        "n": 2,
+        "passed": 0,
+        "split": 0,
+        "bothZero": 0,
+        "possible": 0,
+        "enough": 0,
+        "used": 0
+      },
+      "stories": [
+        "t2",
+        "t3"
+      ],
+      "paired": [],
+      "together": []
+    },
+    "compact": {
+      "positive": {
+        "n": 4,
+        "passed": 0,
+        "split": 0,
+        "bothZero": 1,
+        "possible": 0,
+        "enough": 2,
+        "used": 0
+      },
+      "unknown": {
+        "n": 2,
+        "passed": 2,
+        "split": 0,
+        "bothZero": 0,
+        "possible": 2,
+        "enough": 0,
+        "used": 0
+      },
+      "stories": [
+        "t2",
+        "t3"
+      ],
+      "paired": [],
+      "together": []
+    },
+    "mixed": {
+      "positive": {
+        "n": 4,
+        "passed": 1,
+        "split": 0,
+        "bothZero": 1,
+        "possible": 1,
+        "enough": 0,
+        "used": 0
+      },
+      "unknown": {
+        "n": 2,
+        "passed": 1,
+        "split": 0,
+        "bothZero": 1,
+        "possible": 1,
+        "enough": 0,
+        "used": 0
+      },
+      "stories": [
+        "t2",
+        "t3"
+      ],
+      "paired": [],
+      "together": []
+    }
+  },
+  "meaning": {
+    "front": {
+      "positive": {
+        "n": 4,
+        "passed": 1,
+        "split": 0,
+        "bothZero": 1,
+        "possible": 1,
+        "enough": 0,
+        "used": 0
+      },
+      "unknown": {
+        "n": 2,
+        "passed": 0,
+        "split": 0,
+        "bothZero": 1,
+        "possible": 0,
+        "enough": 0,
+        "used": 0
+      },
+      "stories": [
+        "t2",
+        "t3"
+      ],
+      "paired": [],
+      "together": []
+    },
+    "note": {
+      "positive": {
+        "n": 4,
+        "passed": 2,
+        "split": 0,
+        "bothZero": 0,
+        "possible": 2,
+        "enough": 0,
+        "used": 0
+      },
+      "unknown": {
+        "n": 2,
+        "passed": 1,
+        "split": 0,
+        "bothZero": 1,
+        "possible": 1,
+        "enough": 0,
+        "used": 0
+      },
+      "stories": [
+        "t2",
+        "t3"
+      ],
+      "paired": [
+        "t3"
+      ],
+      "together": []
+    },
+    "meaning": {
+      "positive": {
+        "n": 4,
+        "passed": 1,
+        "split": 0,
+        "bothZero": 1,
+        "possible": 1,
+        "enough": 0,
+        "used": 0
+      },
+      "unknown": {
+        "n": 2,
+        "passed": 1,
+        "split": 0,
+        "bothZero": 0,
+        "possible": 1,
+        "enough": 0,
+        "used": 0
+      },
+      "stories": [
+        "t2",
+        "t3"
+      ],
+      "paired": [],
+      "together": []
+    },
+    "after8": {
+      "positive": {
+        "n": 4,
+        "passed": 1,
+        "split": 0,
+        "bothZero": 1,
+        "possible": 1,
+        "enough": 0,
+        "used": 0
+      },
+      "unknown": {
+        "n": 2,
+        "passed": 0,
+        "split": 0,
+        "bothZero": 1,
+        "possible": 0,
+        "enough": 0,
+        "used": 0
+      },
+      "stories": [
+        "t2",
+        "t3"
+      ],
+      "paired": [],
+      "together": []
+    }
+  }
+}

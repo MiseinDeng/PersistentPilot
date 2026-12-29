@@ -1,0 +1,107 @@
+{
+  "limits": {
+    "tokens": 1600,
+    "bytes": 8192,
+    "pairs": 96,
+    "page": 20,
+    "pages": 2
+  },
+  "plan": "6282b3a666dc16102669e2412569bbff4ebcdc93170f1b51d9451cc22eefe26f",
+  "metrics": {
+    "a": {
+      "correct": 44,
+      "both": 21,
+      "cancelled": 2,
+      "missed": 0,
+      "cost": 4864.041666666667,
+      "failed": [
+        "g7-u-a-q0",
+        "g8-u-a-q1",
+        "g5-u-a-q1",
+        "g5-u-a-q0"
+      ]
+    },
+    "b": {
+      "correct": 44,
+      "both": 20,
+      "cancelled": 2,
+      "missed": 0,
+      "cost": 6067.125,
+      "failed": [
+        "e6-u-b-q1",
+        "g7-u-b-q0",
+        "g4-u-b-q1",
+        "g5-u-b-q0"
+      ]
+    },
+    "c": {
+      "correct": 39,
+      "both": 15,
+      "cancelled": 6,
+      "missed": 1,
+      "cost": 5370.875,
+      "failed": [
+        "f8-u-c-q1",
+        "f3-u-c-q1",
+        "g3-u-c-q0",
+        "g7-u-c-q0",
+        "e4-u-c-q1",
+        "g4-u-c-q1",
+        "g8-u-c-q1",
+        "g5-u-c-q0",
+        "e5-u-c-q0"
+      ]
+    },
+    "d": {
+      "correct": 46,
+      "both": 22,
+      "cancelled": 0,
+      "missed": 1,
+      "cost": 5694.4375,
+      "failed": [
+        "f3-u-d-q1",
+        "g5-u-d-q0"
+      ]
+    },
+    "h": {
+      "correct": 38,
+      "both": 16,
+      "cancelled": 5,
+      "missed": 3,
+      "cost": 4201.875,
+      "failed": [
+        "e7-u-h-q1",
+        "e7-u-h-q0",
+        "f3-u-h-q1",
+        "g6-u-h-q0",
+        "e8-u-h-q1",
+        "g7-u-h-q1",
+        "g7-u-h-q0",
+        "f4-u-h-q1",
+        "g8-u-h-q1",
+        "g5-u-h-q0"
+      ]
+    },
+    "r": {
+      "correct": 44,
+      "both": 21,
+      "cancelled": 3,
+      "missed": 1,
+      "cost": 4375.208333333333,
+      "failed": [
+        "e8-u-r-q1",
+        "g7-u-r-q1",
+        "g7-u-r-q0",
+        "e4-u-r-q1"
+      ]
+    }
+  },
+  "keys": 1209,
+  "elements": {
+    "aliases": "47fb3044764d5f25e20e754fe33ddee0231e00957b222acb07bc863b39f09d2a",
+    "starts": "5db6b2de96c194ff96998abb6f35aa08c14ee36d1bd053aac476c0a4f6516882",
+    "routes": "a0e099ce76e275e3f7c5ccf71e35ec974a32d5cf591ca810ced53237b3b53e3b",
+    "notes": "737a19513356d693a58e5ecb06aff0b5d87061903e3b0f6441c451e4cfbfe580",
+    "outcomes": "74e6bccd998f45286a1102be86c142447332bf581ce9dacb3c03f45ba5b3f141"
+  }
+}

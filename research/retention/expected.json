@@ -1,0 +1,101 @@
+{
+  "1024": {
+    "outcomes_sha256": "74f8232235ab4cd4e05cb997f8036c8990ccb87629efda308f9ae46a45e35ae2",
+    "aggregate": {
+      "gone": {
+        "both": 0,
+        "recentOnly": 1,
+        "referencedOnly": 10,
+        "neither": 230
+      },
+      "present": {
+        "both": 221,
+        "recentOnly": 0,
+        "referencedOnly": 0,
+        "neither": 0
+      },
+      "priorUse": {
+        "both": 0,
+        "recentOnly": 0,
+        "referencedOnly": 10,
+        "neither": 21
+      },
+      "firstObservedUse": {
+        "both": 0,
+        "recentOnly": 1,
+        "referencedOnly": 0,
+        "neither": 209
+      },
+      "inputTokensMedian": {
+        "recent": 1020,
+        "referenced": 1018
+      }
+    }
+  },
+  "512": {
+    "outcomes_sha256": "d7be937d75f82d2d2ccef08e6a1a662eae7e89cfc1eae84c77dee25799f1db27",
+    "aggregate": {
+      "gone": {
+        "both": 0,
+        "recentOnly": 0,
+        "referencedOnly": 6,
+        "neither": 235
+      },
+      "present": {
+        "both": 221,
+        "recentOnly": 0,
+        "referencedOnly": 0,
+        "neither": 0
+      },
+      "priorUse": {
+        "both": 0,
+        "recentOnly": 0,
+        "referencedOnly": 6,
+        "neither": 25
+      },
+      "firstObservedUse": {
+        "both": 0,
+        "recentOnly": 0,
+        "referencedOnly": 0,
+        "neither": 210
+      },
+      "inputTokensMedian": {
+        "recent": 509,
+        "referenced": 510
+      }
+    }
+  },
+  "2048": {
+    "outcomes_sha256": "7333e058bcd0d7e2c4bf4fb08e8fc1c908dac5e239c5f00947d768a89eeaf36c",
+    "aggregate": {
+      "gone": {
+        "both": 3,
+        "recentOnly": 1,
+        "referencedOnly": 11,
+        "neither": 226
+      },
+      "present": {
+        "both": 221,
+        "recentOnly": 0,
+        "referencedOnly": 0,
+        "neither": 0
+      },
+      "priorUse": {
+        "both": 0,
+        "recentOnly": 0,
+        "referencedOnly": 11,
+        "neither": 20
+      },
+      "firstObservedUse": {
+        "both": 3,
+        "recentOnly": 1,
+        "referencedOnly": 0,
+        "neither": 206
+      },
+      "inputTokensMedian": {
+        "recent": 2044,
+        "referenced": 2042
+      }
+    }
+  }
+}

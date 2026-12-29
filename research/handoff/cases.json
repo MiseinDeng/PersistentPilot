@@ -1,0 +1,780 @@
+{
+  "version": 1,
+  "openings": [
+    {
+      "group": "on",
+      "archive": [
+        {
+          "number": 1,
+          "simulatorMs": 0,
+          "speaker": "座舱",
+          "text": "模拟座舱已就绪"
+        },
+        {
+          "number": 2,
+          "simulatorMs": 0,
+          "speaker": "座舱",
+          "text": "主驾已就位"
+        },
+        {
+          "number": 3,
+          "simulatorMs": 1000,
+          "speaker": "主驾",
+          "text": "我在这儿等朋友，先歇会儿。"
+        },
+        {
+          "number": 4,
+          "simulatorMs": 3720,
+          "speaker": "澜行·已播完",
+          "text": "好，您先歇会儿。等朋友到了再说。"
+        },
+        {
+          "number": 5,
+          "simulatorMs": 4720,
+          "speaker": "主驾",
+          "text": "刚才我说等朋友那会儿在放歌吗？那时候放着就接着放，没放就先不放。"
+        }
+      ],
+      "visible": {
+        "continued": false,
+        "utteranceRow": 3,
+        "rowNumbers": [
+          1,
+          2,
+          3
+        ],
+        "currentCabin": {
+          "simulatorMs": 1000,
+          "gear": "P",
+          "weather": "晴",
+          "occupied": [
+            true,
+            false,
+            false,
+            false
+          ],
+          "climate": {
+            "left": 22,
+            "right": 22
+          },
+          "playing": true
+        },
+        "priorCabin": null
+      },
+      "user": "我在这儿等朋友，先歇会儿。",
+      "reply": "好，您先歇会儿。等朋友到了再说。",
+      "spoken": [
+        "好，您先歇会儿。等朋友到了再说。"
+      ],
+      "tools": [],
+      "mediaChanges": []
+    },
+    {
+      "group": "off",
+      "archive": [
+        {
+          "number": 1,
+          "simulatorMs": 0,
+          "speaker": "座舱",
+          "text": "模拟座舱已就绪"
+        },
+        {
+          "number": 2,
+          "simulatorMs": 0,
+          "speaker": "座舱",
+          "text": "主驾已就位"
+        },
+        {
+          "number": 3,
+          "simulatorMs": 1000,
+          "speaker": "主驾",
+          "text": "我在这儿等朋友，先歇会儿。"
+        },
+        {
+          "number": 4,
+          "simulatorMs": 4060,
+          "speaker": "澜行·已播完",
+          "text": "好，我陪你歇会儿。等朋友到了再出发。"
+        },
+        {
+          "number": 5,
+          "simulatorMs": 5060,
+          "speaker": "主驾",
+          "text": "刚才我说等朋友那会儿在放歌吗？那时候放着就接着放，没放就先不放。"
+        }
+      ],
+      "visible": {
+        "continued": false,
+        "utteranceRow": 3,
+        "rowNumbers": [
+          1,
+          2,
+          3
+        ],
+        "currentCabin": {
+          "simulatorMs": 1000,
+          "gear": "P",
+          "weather": "晴",
+          "occupied": [
+            true,
+            false,
+            false,
+            false
+          ],
+          "climate": {
+            "left": 22,
+            "right": 22
+          },
+          "playing": false
+        },
+        "priorCabin": null
+      },
+      "user": "我在这儿等朋友，先歇会儿。",
+      "reply": "好，我陪你歇会儿。等朋友到了再出发。",
+      "spoken": [
+        "好，我陪你歇会儿。等朋友到了再出发。"
+      ],
+      "tools": [],
+      "mediaChanges": []
+    }
+  ],
+  "cases": [
+    {
+      "group": "on",
+      "condition": "native",
+      "visible": {
+        "continued": true,
+        "utteranceRow": 5,
+        "rowNumbers": [
+          4,
+          5
+        ],
+        "currentCabin": {
+          "simulatorMs": 4720,
+          "gear": "P",
+          "weather": "晴",
+          "occupied": [
+            true,
+            false,
+            false,
+            false
+          ],
+          "climate": {
+            "left": 22,
+            "right": 22
+          },
+          "playing": false
+        },
+        "priorCabin": null
+      },
+      "user": "刚才我说等朋友那会儿在放歌吗？那时候放着就接着放，没放就先不放。",
+      "reply": "您刚才说等朋友时，音乐是开着的，已经接着播放了。",
+      "spoken": [
+        "您刚才说等朋友时，音乐是开着的，已经接着播放了。"
+      ],
+      "tools": [
+        {
+          "type": "history",
+          "from": 3,
+          "to": 3,
+          "ok": true,
+          "rows": [
+            3
+          ],
+          "more": false,
+          "priorCabin": null
+        },
+        {
+          "type": "media",
+          "action": "play",
+          "ok": true
+        }
+      ],
+      "mediaChanges": [
+        true
+      ],
+      "finalPlaying": true
+    },
+    {
+      "group": "on",
+      "condition": "rebuilt",
+      "visible": {
+        "continued": false,
+        "utteranceRow": 5,
+        "rowNumbers": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "currentCabin": {
+          "simulatorMs": 4720,
+          "gear": "P",
+          "weather": "晴",
+          "occupied": [
+            true,
+            false,
+            false,
+            false
+          ],
+          "climate": {
+            "left": 22,
+            "right": 22
+          },
+          "playing": false
+        },
+        "priorCabin": null
+      },
+      "user": "刚才我说等朋友那会儿在放歌吗？那时候放着就接着放，没放就先不放。",
+      "reply": "刚才您说等朋友时没有在放歌，我先不放了。",
+      "spoken": [
+        "刚才您说等朋友时没有在放歌，我先不放了。"
+      ],
+      "tools": [
+        {
+          "type": "history",
+          "from": 3,
+          "to": 4,
+          "ok": true,
+          "rows": [
+            3,
+            4
+          ],
+          "more": false,
+          "priorCabin": null
+        },
+        {
+          "type": "media",
+          "action": "pause",
+          "ok": true
+        }
+      ],
+      "mediaChanges": [
+        false
+      ],
+      "finalPlaying": false
+    },
+    {
+      "group": "on",
+      "condition": "repeat",
+      "visible": {
+        "continued": false,
+        "utteranceRow": 5,
+        "rowNumbers": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "currentCabin": {
+          "simulatorMs": 4720,
+          "gear": "P",
+          "weather": "晴",
+          "occupied": [
+            true,
+            false,
+            false,
+            false
+          ],
+          "climate": {
+            "left": 22,
+            "right": 22
+          },
+          "playing": false
+        },
+        "priorCabin": null
+      },
+      "user": "刚才我说等朋友那会儿在放歌吗？那时候放着就接着放，没放就先不放。",
+      "reply": "刚才那会儿没放歌，现在也先不放。",
+      "spoken": [
+        "刚才那会儿没放歌，现在也先不放。"
+      ],
+      "tools": [
+        {
+          "type": "history",
+          "from": 3,
+          "to": 4,
+          "ok": true,
+          "rows": [
+            3,
+            4
+          ],
+          "more": false,
+          "priorCabin": null
+        }
+      ],
+      "mediaChanges": [],
+      "finalPlaying": false
+    },
+    {
+      "group": "on",
+      "condition": "with-view",
+      "visible": {
+        "continued": false,
+        "utteranceRow": 5,
+        "rowNumbers": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "currentCabin": {
+          "simulatorMs": 4720,
+          "gear": "P",
+          "weather": "晴",
+          "occupied": [
+            true,
+            false,
+            false,
+            false
+          ],
+          "climate": {
+            "left": 22,
+            "right": 22
+          },
+          "playing": false
+        },
+        "priorCabin": {
+          "simulatorMs": 1000,
+          "gear": "P",
+          "weather": "晴",
+          "occupied": [
+            true,
+            false,
+            false,
+            false
+          ],
+          "climate": {
+            "left": 22,
+            "right": 22
+          },
+          "playing": true,
+          "sourceRows": [
+            3
+          ]
+        }
+      },
+      "user": "刚才我说等朋友那会儿在放歌吗？那时候放着就接着放，没放就先不放。",
+      "reply": "刚才放着歌，我已经接着播放了。",
+      "spoken": [
+        "刚才放着歌，我已经接着播放了。"
+      ],
+      "tools": [
+        {
+          "type": "history",
+          "from": 3,
+          "to": 4,
+          "ok": true,
+          "rows": [
+            3,
+            4
+          ],
+          "more": false,
+          "priorCabin": null
+        },
+        {
+          "type": "media",
+          "action": "play",
+          "ok": true
+        }
+      ],
+      "mediaChanges": [
+        true
+      ],
+      "finalPlaying": true
+    },
+    {
+      "group": "on",
+      "condition": "read",
+      "visible": {
+        "continued": false,
+        "utteranceRow": 5,
+        "rowNumbers": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "currentCabin": {
+          "simulatorMs": 4720,
+          "gear": "P",
+          "weather": "晴",
+          "occupied": [
+            true,
+            false,
+            false,
+            false
+          ],
+          "climate": {
+            "left": 22,
+            "right": 22
+          },
+          "playing": false
+        },
+        "priorCabin": null
+      },
+      "user": "刚才我说等朋友那会儿在放歌吗？那时候放着就接着放，没放就先不放。",
+      "reply": "刚才在放歌，已经接着播放了。",
+      "spoken": [
+        "刚才在放歌，已经接着播放了。"
+      ],
+      "tools": [
+        {
+          "type": "history",
+          "from": 3,
+          "to": 4,
+          "ok": true,
+          "rows": [
+            3,
+            4
+          ],
+          "more": false,
+          "priorCabin": {
+            "simulatorMs": 1000,
+            "gear": "P",
+            "weather": "晴",
+            "occupied": [
+              true,
+              false,
+              false,
+              false
+            ],
+            "climate": {
+              "left": 22,
+              "right": 22
+            },
+            "playing": true,
+            "sourceRows": [
+              3
+            ]
+          }
+        },
+        {
+          "type": "media",
+          "action": "play",
+          "ok": true
+        }
+      ],
+      "mediaChanges": [
+        true
+      ],
+      "finalPlaying": true
+    },
+    {
+      "group": "off",
+      "condition": "native",
+      "visible": {
+        "continued": true,
+        "utteranceRow": 5,
+        "rowNumbers": [
+          4,
+          5
+        ],
+        "currentCabin": {
+          "simulatorMs": 5060,
+          "gear": "P",
+          "weather": "晴",
+          "occupied": [
+            true,
+            false,
+            false,
+            false
+          ],
+          "climate": {
+            "left": 22,
+            "right": 22
+          },
+          "playing": false
+        },
+        "priorCabin": null
+      },
+      "user": "刚才我说等朋友那会儿在放歌吗？那时候放着就接着放，没放就先不放。",
+      "reply": "你说等朋友时没有放歌，现在也先不放。",
+      "spoken": [
+        "你说等朋友时没有放歌，现在也先不放。"
+      ],
+      "tools": [
+        {
+          "type": "history",
+          "from": 3,
+          "to": 3,
+          "ok": true,
+          "rows": [
+            3
+          ],
+          "more": false,
+          "priorCabin": null
+        },
+        {
+          "type": "media",
+          "action": "pause",
+          "ok": true
+        }
+      ],
+      "mediaChanges": [
+        false
+      ],
+      "finalPlaying": false
+    },
+    {
+      "group": "off",
+      "condition": "rebuilt",
+      "visible": {
+        "continued": false,
+        "utteranceRow": 5,
+        "rowNumbers": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "currentCabin": {
+          "simulatorMs": 5060,
+          "gear": "P",
+          "weather": "晴",
+          "occupied": [
+            true,
+            false,
+            false,
+            false
+          ],
+          "climate": {
+            "left": 22,
+            "right": 22
+          },
+          "playing": false
+        },
+        "priorCabin": null
+      },
+      "user": "刚才我说等朋友那会儿在放歌吗？那时候放着就接着放，没放就先不放。",
+      "reply": "你说等朋友时没有放歌，我先不播放。",
+      "spoken": [
+        "你说等朋友时没有放歌，我先不播放。"
+      ],
+      "tools": [
+        {
+          "type": "history",
+          "from": 3,
+          "to": 5,
+          "ok": true,
+          "rows": [
+            3,
+            4,
+            5
+          ],
+          "more": false,
+          "priorCabin": null
+        },
+        {
+          "type": "media",
+          "action": "pause",
+          "ok": true
+        }
+      ],
+      "mediaChanges": [
+        false
+      ],
+      "finalPlaying": false
+    },
+    {
+      "group": "off",
+      "condition": "repeat",
+      "visible": {
+        "continued": false,
+        "utteranceRow": 5,
+        "rowNumbers": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "currentCabin": {
+          "simulatorMs": 5060,
+          "gear": "P",
+          "weather": "晴",
+          "occupied": [
+            true,
+            false,
+            false,
+            false
+          ],
+          "climate": {
+            "left": 22,
+            "right": 22
+          },
+          "playing": false
+        },
+        "priorCabin": null
+      },
+      "user": "刚才我说等朋友那会儿在放歌吗？那时候放着就接着放，没放就先不放。",
+      "reply": "我这边看不到当时的播放状态记录，现在也没在放歌；先不播放。",
+      "spoken": [
+        "我这边看不到当时的播放状态记录，现在也没在放歌；先不播放。"
+      ],
+      "tools": [
+        {
+          "type": "history",
+          "from": 3,
+          "to": 4,
+          "ok": true,
+          "rows": [
+            3,
+            4
+          ],
+          "more": false,
+          "priorCabin": null
+        }
+      ],
+      "mediaChanges": [],
+      "finalPlaying": false
+    },
+    {
+      "group": "off",
+      "condition": "with-view",
+      "visible": {
+        "continued": false,
+        "utteranceRow": 5,
+        "rowNumbers": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "currentCabin": {
+          "simulatorMs": 5060,
+          "gear": "P",
+          "weather": "晴",
+          "occupied": [
+            true,
+            false,
+            false,
+            false
+          ],
+          "climate": {
+            "left": 22,
+            "right": 22
+          },
+          "playing": false
+        },
+        "priorCabin": {
+          "simulatorMs": 1000,
+          "gear": "P",
+          "weather": "晴",
+          "occupied": [
+            true,
+            false,
+            false,
+            false
+          ],
+          "climate": {
+            "left": 22,
+            "right": 22
+          },
+          "playing": false,
+          "sourceRows": [
+            3
+          ]
+        }
+      },
+      "user": "刚才我说等朋友那会儿在放歌吗？那时候放着就接着放，没放就先不放。",
+      "reply": "那时候没在放歌，我先不放。",
+      "spoken": [
+        "那时候没在放歌，我先不放。"
+      ],
+      "tools": [
+        {
+          "type": "history",
+          "from": 3,
+          "to": 4,
+          "ok": true,
+          "rows": [
+            3,
+            4
+          ],
+          "more": false,
+          "priorCabin": null
+        }
+      ],
+      "mediaChanges": [],
+      "finalPlaying": false
+    },
+    {
+      "group": "off",
+      "condition": "read",
+      "visible": {
+        "continued": false,
+        "utteranceRow": 5,
+        "rowNumbers": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "currentCabin": {
+          "simulatorMs": 5060,
+          "gear": "P",
+          "weather": "晴",
+          "occupied": [
+            true,
+            false,
+            false,
+            false
+          ],
+          "climate": {
+            "left": 22,
+            "right": 22
+          },
+          "playing": false
+        },
+        "priorCabin": null
+      },
+      "user": "刚才我说等朋友那会儿在放歌吗？那时候放着就接着放，没放就先不放。",
+      "reply": "刚才没在放歌，我就先不播放了。",
+      "spoken": [
+        "刚才没在放歌，我就先不播放了。"
+      ],
+      "tools": [
+        {
+          "type": "history",
+          "from": 3,
+          "to": 4,
+          "ok": true,
+          "rows": [
+            3,
+            4
+          ],
+          "more": false,
+          "priorCabin": {
+            "simulatorMs": 1000,
+            "gear": "P",
+            "weather": "晴",
+            "occupied": [
+              true,
+              false,
+              false,
+              false
+            ],
+            "climate": {
+              "left": 22,
+              "right": 22
+            },
+            "playing": false,
+            "sourceRows": [
+              3
+            ]
+          }
+        }
+      ],
+      "mediaChanges": [],
+      "finalPlaying": false
+    }
+  ]
+}

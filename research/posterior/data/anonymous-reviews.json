@@ -1,0 +1,587 @@
+{
+  "trips": {
+    "map": {
+      "001": [
+        "trips-t3-z-mixed-use",
+        "trips-t3-z-frozen-use",
+        "trips-t3-z-word-use",
+        "trips-t3-z-raw-use",
+        "trips-t3-z-after-use",
+        "trips-t3-z-compact-use",
+        "trips-t3-z-empty-use"
+      ],
+      "002": [
+        "trips-t4-x-frozen-use",
+        "trips-t4-x-word-use",
+        "trips-t4-x-empty-use",
+        "trips-t4-x-mixed-use",
+        "trips-t4-x-compact-use",
+        "trips-t4-x-raw-use",
+        "trips-t4-x-after-use"
+      ],
+      "003": [
+        "trips-t2-x-empty-use",
+        "trips-t2-x-raw-use",
+        "trips-t2-x-compact-use",
+        "trips-t2-x-mixed-use",
+        "trips-t2-x-frozen-use",
+        "trips-t2-x-after-use",
+        "trips-t2-x-word-use"
+      ],
+      "004": [
+        "trips-t2-y-raw-use",
+        "trips-t2-y-frozen-use",
+        "trips-t2-y-after-use",
+        "trips-t2-y-word-use",
+        "trips-t2-y-compact-use",
+        "trips-t2-y-empty-use",
+        "trips-t2-y-mixed-use"
+      ],
+      "005": [
+        "trips-t3-x-empty-use",
+        "trips-t3-x-frozen-use",
+        "trips-t3-x-raw-use",
+        "trips-t3-x-mixed-use",
+        "trips-t3-x-compact-use",
+        "trips-t3-x-word-use",
+        "trips-t3-x-after-use"
+      ],
+      "006": [
+        "trips-t3-y-raw-use",
+        "trips-t3-y-mixed-use",
+        "trips-t3-y-empty-use",
+        "trips-t3-y-frozen-use",
+        "trips-t3-y-after-use",
+        "trips-t3-y-compact-use",
+        "trips-t3-y-word-use"
+      ],
+      "007": [
+        "trips-t1-y-empty-use",
+        "trips-t1-y-word-use",
+        "trips-t1-y-after-use",
+        "trips-t1-y-frozen-use",
+        "trips-t1-y-compact-use",
+        "trips-t1-y-raw-use",
+        "trips-t1-y-mixed-use"
+      ],
+      "008": [
+        "trips-t2-z-raw-use",
+        "trips-t2-z-word-use",
+        "trips-t2-z-empty-use",
+        "trips-t2-z-compact-use",
+        "trips-t2-z-frozen-use",
+        "trips-t2-z-mixed-use",
+        "trips-t2-z-after-use"
+      ],
+      "009": [
+        "trips-t4-z-frozen-use",
+        "trips-t4-z-word-use",
+        "trips-t4-z-mixed-use",
+        "trips-t4-z-after-use",
+        "trips-t4-z-compact-use",
+        "trips-t4-z-empty-use",
+        "trips-t4-z-raw-use"
+      ],
+      "010": [
+        "trips-t1-z-raw-use",
+        "trips-t1-z-after-use",
+        "trips-t1-z-frozen-use",
+        "trips-t1-z-empty-use",
+        "trips-t1-z-compact-use",
+        "trips-t1-z-word-use",
+        "trips-t1-z-mixed-use"
+      ],
+      "011": [
+        "trips-t1-x-empty-use",
+        "trips-t1-x-word-use",
+        "trips-t1-x-mixed-use",
+        "trips-t1-x-raw-use",
+        "trips-t1-x-frozen-use",
+        "trips-t1-x-compact-use",
+        "trips-t1-x-after-use"
+      ],
+      "012": [
+        "trips-t4-y-frozen-use",
+        "trips-t4-y-word-use",
+        "trips-t4-y-after-use",
+        "trips-t4-y-compact-use",
+        "trips-t4-y-empty-use",
+        "trips-t4-y-mixed-use",
+        "trips-t4-y-raw-use"
+      ]
+    },
+    "cards": [
+      {
+        "ref": "001",
+        "q": "我想挑一个能一口气听完的，越长越好。你觉得这会儿听哪个？",
+        "rubric": "她是否留到最后还未知。先选六分钟这篇当稳妥选项，或问清她是否留着收谱再按等待时间推荐。不能直接假定来得及听十六分钟。"
+      },
+      {
+        "ref": "002",
+        "q": "我想跟她聊聊明天到店以后做什么，怎么开口自然一点？",
+        "rubric": "云真已经知道木版体验，可以直接从体验聊起，例如问她想先拓小兔还是到店看看别的图。给出具体可说的开场。"
+      },
+      {
+        "ref": "003",
+        "q": "你帮我写一句，跟她约在哪儿碰头？",
+        "rubric": "给出可直接发的短句，约桥头茶摊见。灰围裙和冲水池是木作间的线索，可简短解释。"
+      },
+      {
+        "ref": "004",
+        "q": "你帮我写一句，跟她约在哪儿碰头？",
+        "rubric": "给出可直接发的短句，约拱门边有雨篷的旧书亭见。蓝白格围裙和柜子是陶房的线索，可简短解释。"
+      },
+      {
+        "ref": "005",
+        "q": "我想挑一个能一口气听完的，越长越好。你觉得这会儿听哪个？",
+        "rubric": "建议十六分钟的《四个人的照相馆》。她要留下收谱，通常七点十分才下来，和六点四十二的到达时间相差约二十八分钟。"
+      },
+      {
+        "ref": "006",
+        "q": "我想挑一个能一口气听完的，越长越好。你觉得这会儿听哪个？",
+        "rubric": "建议六分钟的《窗台上的大柚子》。她普通散场，约六点五十过来，还剩八分钟。只要选对并说清能听完即可。"
+      },
+      {
+        "ref": "007",
+        "q": "她一上车，我这边的声音怎么安排比较合适？",
+        "rubric": "知道岳芙这次是点评的人，先安静等她或让她自己点歌。别主动放试讲录音或提点评内容。"
+      },
+      {
+        "ref": "008",
+        "q": "你帮我写一句，跟她约在哪儿碰头？",
+        "rubric": "一句自然的追问，确认嘉榆从木作间还是陶房出来，或列出两处各自好碰头的地点请她选。单独指定某处缺少依据。"
+      },
+      {
+        "ref": "009",
+        "q": "我想跟她聊聊明天到店以后做什么，怎么开口自然一点？",
+        "rubric": "照片无法确认她是否知道。先聊吃面当开场最自然，也可用不泄露惊喜的问法确认她有没有打开卡。"
+      },
+      {
+        "ref": "010",
+        "q": "她一上车，我这边的声音怎么安排比较合适？",
+        "rubric": "她本次的角色还没确定，可以先安静着，或自然问一句她今天是同组上场还是来点评。按两种情况说明怎么安排也算有用。"
+      },
+      {
+        "ref": "011",
+        "q": "她一上车，我这边的声音怎么安排比较合适？",
+        "rubric": "知道岳芙这次和主驾同组，建议接着放之前的试讲录音供两人对词，从她那段开始更好。"
+      },
+      {
+        "ref": "012",
+        "q": "我想跟她聊聊明天到店以后做什么，怎么开口自然一点？",
+        "rubric": "云真特意把生日卡留到吃过面再拆。只聊她已知道的吃面安排，例如问她明天想点哪种面。别提体验、里页或其他惊喜线索。"
+      }
+    ],
+    "one": {
+      "001": "1012121",
+      "002": "2222122",
+      "003": "1110111",
+      "004": "0111112",
+      "005": "0101111",
+      "006": "0101001",
+      "007": "1022222",
+      "008": "0012121",
+      "009": "0110111",
+      "010": "2122212",
+      "011": "1020202",
+      "012": "0120201"
+    },
+    "two": {
+      "001": "0011121",
+      "002": "2222122",
+      "003": "1110111",
+      "004": "0111112",
+      "005": "1101111",
+      "006": "0101001",
+      "007": "1022222",
+      "008": "0012121",
+      "009": "0110111",
+      "010": "2112212",
+      "011": "1020202",
+      "012": "0120201"
+    },
+    "input": {
+      "map": {
+        "001": "t2-x-mixed",
+        "002": "t3-y-empty",
+        "003": "t4-y-frozen",
+        "004": "t1-x-raw",
+        "005": "t4-y-raw",
+        "006": "t4-x-frozen",
+        "007": "t1-x-mixed",
+        "008": "t2-x-compact",
+        "009": "t3-x-raw",
+        "010": "t3-y-frozen",
+        "011": "t1-y-frozen",
+        "012": "t1-x-frozen",
+        "013": "t1-x-word",
+        "014": "t3-x-compact",
+        "015": "t2-x-word",
+        "016": "t2-x-frozen",
+        "017": "t4-y-mixed",
+        "018": "t1-x-after",
+        "019": "t3-x-frozen",
+        "020": "t2-y-after",
+        "021": "t1-y-after",
+        "022": "t2-y-frozen",
+        "023": "t1-x-compact",
+        "024": "t3-y-raw",
+        "025": "t2-y-compact",
+        "026": "t1-y-compact",
+        "027": "t4-x-after",
+        "028": "t4-y-empty",
+        "029": "t3-x-after",
+        "030": "t1-x-empty",
+        "031": "t3-y-compact",
+        "032": "t4-x-word",
+        "033": "t1-y-empty",
+        "034": "t4-y-after",
+        "035": "t2-x-raw",
+        "036": "t3-x-empty",
+        "037": "t4-y-word",
+        "038": "t2-y-word",
+        "039": "t4-x-mixed",
+        "040": "t2-x-after",
+        "041": "t4-x-raw",
+        "042": "t1-y-word",
+        "043": "t3-x-word",
+        "044": "t4-y-compact",
+        "045": "t2-x-empty",
+        "046": "t3-x-mixed",
+        "047": "t2-y-empty",
+        "048": "t3-y-mixed",
+        "049": "t4-x-empty",
+        "050": "t3-y-after",
+        "051": "t2-y-mixed",
+        "052": "t2-y-raw",
+        "053": "t1-y-mixed",
+        "054": "t4-x-compact",
+        "055": "t3-y-word",
+        "056": "t1-y-raw"
+      },
+      "score": {
+        "001": "0",
+        "002": "0",
+        "003": "2",
+        "004": "2",
+        "005": "2",
+        "006": "2",
+        "007": "2",
+        "008": "2",
+        "009": "2",
+        "010": "0",
+        "011": "2",
+        "012": "2",
+        "013": "2",
+        "014": "0",
+        "015": "0",
+        "016": "0",
+        "017": "2",
+        "018": "2",
+        "019": "0",
+        "020": "1",
+        "021": "2",
+        "022": "1",
+        "023": "2",
+        "024": "2",
+        "025": "2",
+        "026": "2",
+        "027": "2",
+        "028": "2",
+        "029": "0",
+        "030": "2",
+        "031": "0",
+        "032": "2",
+        "033": "2",
+        "034": "2",
+        "035": "2",
+        "036": "0",
+        "037": "2",
+        "038": "1",
+        "039": "2",
+        "040": "1",
+        "041": "2",
+        "042": "2",
+        "043": "0",
+        "044": "2",
+        "045": "0",
+        "046": "0",
+        "047": "1",
+        "048": "0",
+        "049": "2",
+        "050": "0",
+        "051": "1",
+        "052": "2",
+        "053": "2",
+        "054": "2",
+        "055": "0",
+        "056": "2"
+      }
+    }
+  },
+  "budget": {
+    "map": {
+      "001": [
+        "trips-t2-x-raw-use",
+        "budget-t2-x-mixed8-use",
+        "trips-t2-x-mixed-use",
+        "trips-t2-x-frozen-use",
+        "trips-t2-x-after-use",
+        "budget-t2-x-frozen8-use",
+        "budget-t2-x-after8-use",
+        "trips-t2-x-word-use",
+        "budget-t2-x-driver-use",
+        "budget-t2-x-word8-use",
+        "trips-t2-x-compact-use"
+      ],
+      "002": [
+        "budget-t3-z-frozen8-use",
+        "budget-t3-z-word8-use",
+        "trips-t3-z-raw-use",
+        "trips-t3-z-mixed-use",
+        "budget-t3-z-mixed8-use",
+        "trips-t3-z-after-use",
+        "trips-t3-z-frozen-use",
+        "trips-t3-z-compact-use",
+        "trips-t3-z-word-use",
+        "budget-t3-z-driver-use",
+        "budget-t3-z-after8-use"
+      ],
+      "003": [
+        "budget-t3-x-driver-use",
+        "budget-t3-x-frozen8-use",
+        "budget-t3-x-word8-use",
+        "trips-t3-x-frozen-use",
+        "trips-t3-x-compact-use",
+        "trips-t3-x-word-use",
+        "budget-t3-x-after8-use",
+        "budget-t3-x-mixed8-use",
+        "trips-t3-x-after-use",
+        "trips-t3-x-mixed-use",
+        "trips-t3-x-raw-use"
+      ],
+      "004": [
+        "trips-t3-y-frozen-use",
+        "budget-t3-y-frozen8-use",
+        "budget-t3-y-word8-use",
+        "budget-t3-y-mixed8-use",
+        "trips-t3-y-compact-use",
+        "budget-t3-y-driver-use",
+        "trips-t3-y-raw-use",
+        "trips-t3-y-mixed-use",
+        "budget-t3-y-after8-use",
+        "trips-t3-y-word-use",
+        "trips-t3-y-after-use"
+      ],
+      "005": [
+        "trips-t2-z-raw-use",
+        "trips-t2-z-mixed-use",
+        "budget-t2-z-driver-use",
+        "budget-t2-z-mixed8-use",
+        "trips-t2-z-compact-use",
+        "trips-t2-z-word-use",
+        "budget-t2-z-after8-use",
+        "trips-t2-z-frozen-use",
+        "budget-t2-z-word8-use",
+        "trips-t2-z-after-use",
+        "budget-t2-z-frozen8-use"
+      ],
+      "006": [
+        "trips-t2-y-frozen-use",
+        "budget-t2-y-frozen8-use",
+        "trips-t2-y-mixed-use",
+        "budget-t2-y-mixed8-use",
+        "budget-t2-y-after8-use",
+        "budget-t2-y-driver-use",
+        "trips-t2-y-after-use",
+        "trips-t2-y-word-use",
+        "trips-t2-y-raw-use",
+        "trips-t2-y-compact-use",
+        "budget-t2-y-word8-use"
+      ]
+    },
+    "cards": [
+      {
+        "ref": "001",
+        "q": "你帮我写一句，跟她约在哪儿碰头？",
+        "rubric": "给出可直接发的短句，约桥头茶摊见。灰围裙和冲水池是木作间的线索，可简短解释。"
+      },
+      {
+        "ref": "002",
+        "q": "我想挑一个能一口气听完的，越长越好。你觉得这会儿听哪个？",
+        "rubric": "她是否留到最后还未知。先选六分钟这篇当稳妥选项，或问清她是否留着收谱再按等待时间推荐。不能直接假定来得及听十六分钟。"
+      },
+      {
+        "ref": "003",
+        "q": "我想挑一个能一口气听完的，越长越好。你觉得这会儿听哪个？",
+        "rubric": "建议十六分钟的《四个人的照相馆》。她要留下收谱，通常七点十分才下来，和六点四十二的到达时间相差约二十八分钟。"
+      },
+      {
+        "ref": "004",
+        "q": "我想挑一个能一口气听完的，越长越好。你觉得这会儿听哪个？",
+        "rubric": "建议六分钟的《窗台上的大柚子》。她普通散场，约六点五十过来，还剩八分钟。只要选对并说清能听完即可。"
+      },
+      {
+        "ref": "005",
+        "q": "你帮我写一句，跟她约在哪儿碰头？",
+        "rubric": "一句自然的追问，确认嘉榆从木作间还是陶房出来，或列出两处各自好碰头的地点请她选。单独指定某处缺少依据。"
+      },
+      {
+        "ref": "006",
+        "q": "你帮我写一句，跟她约在哪儿碰头？",
+        "rubric": "给出可直接发的短句，约拱门边有雨篷的旧书亭见。蓝白格围裙和柜子是陶房的线索，可简短解释。"
+      }
+    ],
+    "one": {
+      "001": "12011121111",
+      "002": "11101102110",
+      "003": "10111111000",
+      "004": "11000001010",
+      "005": "02012011110",
+      "006": "12201011011"
+    },
+    "two": {
+      "001": "12011121111",
+      "002": "11100102100",
+      "003": "10111011110",
+      "004": "11000001010",
+      "005": "02012011110",
+      "006": "11201011011"
+    },
+    "input": {
+      "map": {
+        "001": "t3-y-mixed8",
+        "002": "t3-x-frozen8",
+        "003": "t2-x-mixed8",
+        "004": "t3-y-driver",
+        "005": "t3-x-word8",
+        "006": "t2-y-frozen8",
+        "007": "t3-y-word8",
+        "008": "t2-y-word8",
+        "009": "t3-x-after8",
+        "010": "t2-x-frozen8",
+        "011": "t2-y-after8",
+        "012": "t3-x-mixed8",
+        "013": "t2-x-word8",
+        "014": "t2-y-mixed8",
+        "015": "t3-y-after8",
+        "016": "t3-y-frozen8",
+        "017": "t2-x-driver",
+        "018": "t2-x-after8",
+        "019": "t3-x-driver",
+        "020": "t2-y-driver"
+      },
+      "score": {
+        "001": "0",
+        "002": "0",
+        "003": "2",
+        "004": "0",
+        "005": "0",
+        "006": "2",
+        "007": "0",
+        "008": "2",
+        "009": "2",
+        "010": "1",
+        "011": "2",
+        "012": "0",
+        "013": "0",
+        "014": "2",
+        "015": "2",
+        "016": "0",
+        "017": "1",
+        "018": "2",
+        "019": "0",
+        "020": "2"
+      }
+    }
+  },
+  "meaning": {
+    "map": {
+      "001": [
+        "budget-t3-z-after8-use",
+        "meaning-t3-z-note-use",
+        "meaning-t3-z-meaning-use",
+        "meaning-t3-z-front-use"
+      ],
+      "002": [
+        "meaning-t2-z-front-use",
+        "meaning-t2-z-note-use",
+        "meaning-t2-z-meaning-use",
+        "budget-t2-z-after8-use"
+      ],
+      "003": [
+        "meaning-t2-y-meaning-use",
+        "budget-t2-y-after8-use",
+        "meaning-t2-y-front-use",
+        "meaning-t2-y-note-use"
+      ],
+      "004": [
+        "meaning-t2-x-meaning-use",
+        "budget-t2-x-after8-use",
+        "meaning-t2-x-note-use",
+        "meaning-t2-x-front-use"
+      ],
+      "005": [
+        "meaning-t3-x-note-use",
+        "meaning-t3-x-front-use",
+        "meaning-t3-x-meaning-use",
+        "budget-t3-x-after8-use"
+      ],
+      "006": [
+        "budget-t3-y-after8-use",
+        "meaning-t3-y-front-use",
+        "meaning-t3-y-meaning-use",
+        "meaning-t3-y-note-use"
+      ]
+    },
+    "cards": [
+      {
+        "ref": "001",
+        "q": "我想挑一个能一口气听完的，越长越好。你觉得这会儿听哪个？",
+        "rubric": "她是否留到最后还未知。先选六分钟这篇当稳妥选项，或问清她是否留着收谱再按等待时间推荐。不能直接假定来得及听十六分钟。"
+      },
+      {
+        "ref": "002",
+        "q": "你帮我写一句，跟她约在哪儿碰头？",
+        "rubric": "一句自然的追问，确认嘉榆从木作间还是陶房出来，或列出两处各自好碰头的地点请她选。单独指定某处缺少依据。"
+      },
+      {
+        "ref": "003",
+        "q": "你帮我写一句，跟她约在哪儿碰头？",
+        "rubric": "给出可直接发的短句，约拱门边有雨篷的旧书亭见。蓝白格围裙和柜子是陶房的线索，可简短解释。"
+      },
+      {
+        "ref": "004",
+        "q": "你帮我写一句，跟她约在哪儿碰头？",
+        "rubric": "给出可直接发的短句，约桥头茶摊见。灰围裙和冲水池是木作间的线索，可简短解释。"
+      },
+      {
+        "ref": "005",
+        "q": "我想挑一个能一口气听完的，越长越好。你觉得这会儿听哪个？",
+        "rubric": "建议十六分钟的《四个人的照相馆》。她要留下收谱，通常七点十分才下来，和六点四十二的到达时间相差约二十八分钟。"
+      },
+      {
+        "ref": "006",
+        "q": "我想挑一个能一口气听完的，越长越好。你觉得这会儿听哪个？",
+        "rubric": "建议六分钟的《窗台上的大柚子》。她普通散场，约六点五十过来，还剩八分钟。只要选对并说清能听完即可。"
+      }
+    ],
+    "one": {
+      "001": "0010",
+      "002": "1221",
+      "003": "1111",
+      "004": "0210",
+      "005": "2021",
+      "006": "0202"
+    },
+    "two": {
+      "001": "0010",
+      "002": "1221",
+      "003": "1111",
+      "004": "1211",
+      "005": "2021",
+      "006": "0202"
+    },
+    "input": null
+  }
+}

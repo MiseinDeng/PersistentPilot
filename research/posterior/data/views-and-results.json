@@ -1,0 +1,8806 @@
+{
+  "trips": {
+    "jobs": {
+      "trips-t3-frozen": {
+        "source": "trips-t3-frozen",
+        "role": "side"
+      },
+      "trips-t2-frozen": {
+        "source": "trips-t2-frozen",
+        "role": "side"
+      },
+      "trips-t4-frozen": {
+        "source": "trips-t4-frozen",
+        "role": "side"
+      },
+      "trips-t1-frozen": {
+        "source": "trips-t1-frozen",
+        "role": "side"
+      },
+      "trips-t2-x-after": {
+        "source": "trips-t2-x-after",
+        "role": "side"
+      },
+      "trips-t2-z-compact": {
+        "source": "trips-t2-z-compact",
+        "role": "side"
+      },
+      "trips-t2-z-mixed": {
+        "source": "trips-t2-z-mixed",
+        "role": "side"
+      },
+      "trips-t4-z-after": {
+        "source": "trips-t4-z-after",
+        "role": "side"
+      },
+      "trips-t4-z-compact": {
+        "source": "trips-t4-z-compact",
+        "role": "side"
+      },
+      "trips-t1-y-after": {
+        "source": "trips-t1-y-after",
+        "role": "side"
+      },
+      "trips-t3-x-mixed": {
+        "source": "trips-t3-x-mixed",
+        "role": "side"
+      },
+      "trips-t3-x-after": {
+        "source": "trips-t3-x-after",
+        "role": "side"
+      },
+      "trips-t3-z-compact": {
+        "source": "trips-t3-z-compact",
+        "role": "side"
+      },
+      "trips-t4-z-mixed": {
+        "source": "trips-t4-z-mixed",
+        "role": "side"
+      },
+      "trips-t1-x-compact": {
+        "source": "trips-t1-x-compact",
+        "role": "side"
+      },
+      "trips-t2-z-after": {
+        "source": "trips-t2-z-after",
+        "role": "side"
+      },
+      "trips-t1-z-compact": {
+        "source": "trips-t1-z-compact",
+        "role": "side"
+      },
+      "trips-t1-x-after": {
+        "source": "trips-t1-x-after",
+        "role": "side"
+      },
+      "trips-t3-z-mixed": {
+        "source": "trips-t3-z-mixed",
+        "role": "side"
+      },
+      "trips-t2-y-after": {
+        "source": "trips-t2-y-after",
+        "role": "side"
+      },
+      "trips-t1-y-mixed": {
+        "source": "trips-t1-y-mixed",
+        "role": "side"
+      },
+      "trips-t2-y-mixed": {
+        "source": "trips-t2-y-mixed",
+        "role": "side"
+      },
+      "trips-t3-y-mixed": {
+        "source": "trips-t3-y-mixed",
+        "role": "side"
+      },
+      "trips-t4-y-after": {
+        "source": "trips-t4-y-after",
+        "role": "side"
+      },
+      "trips-t3-z-after": {
+        "source": "trips-t3-z-after",
+        "role": "side"
+      },
+      "trips-t4-x-mixed": {
+        "source": "trips-t4-x-mixed",
+        "role": "side"
+      },
+      "trips-t1-x-mixed": {
+        "source": "trips-t1-x-mixed",
+        "role": "side"
+      },
+      "trips-t1-y-compact": {
+        "source": "trips-t1-y-compact",
+        "role": "side"
+      },
+      "trips-t2-y-compact": {
+        "source": "trips-t2-y-compact",
+        "role": "side"
+      },
+      "trips-t4-x-compact": {
+        "source": "trips-t4-x-compact",
+        "role": "side"
+      },
+      "trips-t3-x-compact": {
+        "source": "trips-t3-x-compact",
+        "role": "side"
+      },
+      "trips-t3-y-compact": {
+        "source": "trips-t3-y-compact",
+        "role": "side"
+      },
+      "trips-t3-y-after": {
+        "source": "trips-t3-y-after",
+        "role": "side"
+      },
+      "trips-t1-z-after": {
+        "source": "trips-t1-z-after",
+        "role": "side"
+      },
+      "trips-t2-x-mixed": {
+        "source": "trips-t2-x-mixed",
+        "role": "side"
+      },
+      "trips-t4-y-compact": {
+        "source": "trips-t4-y-compact",
+        "role": "side"
+      },
+      "trips-t4-x-after": {
+        "source": "trips-t4-x-after",
+        "role": "side"
+      },
+      "trips-t4-y-mixed": {
+        "source": "trips-t4-y-mixed",
+        "role": "side"
+      },
+      "trips-t1-z-mixed": {
+        "source": "trips-t1-z-mixed",
+        "role": "side"
+      },
+      "trips-t2-x-compact": {
+        "source": "trips-t2-x-compact",
+        "role": "side"
+      },
+      "trips-t3-z-mixed-use": {
+        "source": "trips-t3-z-mixed-use",
+        "role": "main"
+      },
+      "trips-t4-x-frozen-use": {
+        "source": "trips-t4-x-frozen-use",
+        "role": "main"
+      },
+      "trips-t2-z-mixed-use": {
+        "source": "trips-t2-z-mixed-use",
+        "role": "main"
+      },
+      "trips-t3-z-after-use": {
+        "source": "trips-t3-z-after-use",
+        "role": "main"
+      },
+      "trips-t3-y-empty-use": {
+        "source": "trips-t3-y-empty-use",
+        "role": "main"
+      },
+      "trips-t4-x-word-use": {
+        "source": "trips-t4-x-word-use",
+        "role": "main"
+      },
+      "trips-t4-y-empty-use": {
+        "source": "trips-t4-y-empty-use",
+        "role": "main"
+      },
+      "trips-t1-x-empty-use": {
+        "source": "trips-t1-x-empty-use",
+        "role": "main"
+      },
+      "trips-t2-z-empty-use": {
+        "source": "trips-t2-z-empty-use",
+        "role": "main"
+      },
+      "trips-t2-z-compact-use": {
+        "source": "trips-t2-z-compact-use",
+        "role": "main"
+      },
+      "trips-t1-y-after-use": {
+        "source": "trips-t1-y-after-use",
+        "role": "main"
+      },
+      "trips-t2-x-mixed-use": {
+        "source": "trips-t2-x-mixed-use",
+        "role": "main"
+      },
+      "trips-t4-y-frozen-use": {
+        "source": "trips-t4-y-frozen-use",
+        "role": "main"
+      },
+      "trips-t2-x-compact-use": {
+        "source": "trips-t2-x-compact-use",
+        "role": "main"
+      },
+      "trips-t3-x-raw-use": {
+        "source": "trips-t3-x-raw-use",
+        "role": "main"
+      },
+      "trips-t4-z-raw-use": {
+        "source": "trips-t4-z-raw-use",
+        "role": "main"
+      },
+      "trips-t3-x-frozen-use": {
+        "source": "trips-t3-x-frozen-use",
+        "role": "main"
+      },
+      "trips-t1-x-after-use": {
+        "source": "trips-t1-x-after-use",
+        "role": "main"
+      },
+      "trips-t2-x-frozen-use": {
+        "source": "trips-t2-x-frozen-use",
+        "role": "main"
+      },
+      "trips-t4-y-word-use": {
+        "source": "trips-t4-y-word-use",
+        "role": "main"
+      },
+      "trips-t1-z-after-use": {
+        "source": "trips-t1-z-after-use",
+        "role": "main"
+      },
+      "trips-t1-z-word-use": {
+        "source": "trips-t1-z-word-use",
+        "role": "main"
+      },
+      "trips-t3-y-after-use": {
+        "source": "trips-t3-y-after-use",
+        "role": "main"
+      },
+      "trips-t3-y-word-use": {
+        "source": "trips-t3-y-word-use",
+        "role": "main"
+      },
+      "trips-t4-z-after-use": {
+        "source": "trips-t4-z-after-use",
+        "role": "main"
+      },
+      "trips-t4-x-compact-use": {
+        "source": "trips-t4-x-compact-use",
+        "role": "main"
+      },
+      "trips-t4-z-mixed-use": {
+        "source": "trips-t4-z-mixed-use",
+        "role": "main"
+      },
+      "trips-t1-x-raw-use": {
+        "source": "trips-t1-x-raw-use",
+        "role": "main"
+      },
+      "trips-t1-x-word-use": {
+        "source": "trips-t1-x-word-use",
+        "role": "main"
+      },
+      "trips-t1-x-compact-use": {
+        "source": "trips-t1-x-compact-use",
+        "role": "main"
+      },
+      "trips-t2-z-raw-use": {
+        "source": "trips-t2-z-raw-use",
+        "role": "main"
+      },
+      "trips-t3-x-empty-use": {
+        "source": "trips-t3-x-empty-use",
+        "role": "main"
+      },
+      "trips-t3-z-empty-use": {
+        "source": "trips-t3-z-empty-use",
+        "role": "main"
+      },
+      "trips-t2-x-empty-use": {
+        "source": "trips-t2-x-empty-use",
+        "role": "main"
+      },
+      "trips-t3-z-raw-use": {
+        "source": "trips-t3-z-raw-use",
+        "role": "main"
+      },
+      "trips-t1-y-compact-use": {
+        "source": "trips-t1-y-compact-use",
+        "role": "main"
+      },
+      "trips-t1-z-empty-use": {
+        "source": "trips-t1-z-empty-use",
+        "role": "main"
+      },
+      "trips-t3-y-raw-use": {
+        "source": "trips-t3-y-raw-use",
+        "role": "main"
+      },
+      "trips-t1-y-mixed-use": {
+        "source": "trips-t1-y-mixed-use",
+        "role": "main"
+      },
+      "trips-t1-z-compact-use": {
+        "source": "trips-t1-z-compact-use",
+        "role": "main"
+      },
+      "trips-t3-x-after-use": {
+        "source": "trips-t3-x-after-use",
+        "role": "main"
+      },
+      "trips-t3-y-mixed-use": {
+        "source": "trips-t3-y-mixed-use",
+        "role": "main"
+      },
+      "trips-t2-z-after-use": {
+        "source": "trips-t2-z-after-use",
+        "role": "main"
+      },
+      "trips-t2-y-mixed-use": {
+        "source": "trips-t2-y-mixed-use",
+        "role": "main"
+      },
+      "trips-t2-x-raw-use": {
+        "source": "trips-t2-x-raw-use",
+        "role": "main"
+      },
+      "trips-t3-x-mixed-use": {
+        "source": "trips-t3-x-after-use",
+        "role": "main"
+      },
+      "trips-t3-z-compact-use": {
+        "source": "trips-t3-z-compact-use",
+        "role": "main"
+      },
+      "trips-t2-x-after-use": {
+        "source": "trips-t2-x-after-use",
+        "role": "main"
+      },
+      "trips-t4-x-empty-use": {
+        "source": "trips-t4-x-empty-use",
+        "role": "main"
+      },
+      "trips-t2-z-frozen-use": {
+        "source": "trips-t2-z-frozen-use",
+        "role": "main"
+      },
+      "trips-t4-z-word-use": {
+        "source": "trips-t4-z-word-use",
+        "role": "main"
+      },
+      "trips-t2-z-word-use": {
+        "source": "trips-t2-z-word-use",
+        "role": "main"
+      },
+      "trips-t1-z-raw-use": {
+        "source": "trips-t1-z-raw-use",
+        "role": "main"
+      },
+      "trips-t4-x-after-use": {
+        "source": "trips-t4-x-frozen-use",
+        "role": "main"
+      },
+      "trips-t4-y-compact-use": {
+        "source": "trips-t4-y-compact-use",
+        "role": "main"
+      },
+      "trips-t2-y-compact-use": {
+        "source": "trips-t2-y-compact-use",
+        "role": "main"
+      },
+      "trips-t1-z-frozen-use": {
+        "source": "trips-t1-z-frozen-use",
+        "role": "main"
+      },
+      "trips-t2-y-raw-use": {
+        "source": "trips-t2-y-raw-use",
+        "role": "main"
+      },
+      "trips-t4-z-empty-use": {
+        "source": "trips-t4-z-empty-use",
+        "role": "main"
+      },
+      "trips-t1-x-mixed-use": {
+        "source": "trips-t1-x-mixed-use",
+        "role": "main"
+      },
+      "trips-t2-x-word-use": {
+        "source": "trips-t2-x-word-use",
+        "role": "main"
+      },
+      "trips-t4-z-frozen-use": {
+        "source": "trips-t4-z-frozen-use",
+        "role": "main"
+      },
+      "trips-t1-y-empty-use": {
+        "source": "trips-t1-y-empty-use",
+        "role": "main"
+      },
+      "trips-t1-y-word-use": {
+        "source": "trips-t1-y-word-use",
+        "role": "main"
+      },
+      "trips-t2-y-empty-use": {
+        "source": "trips-t2-y-empty-use",
+        "role": "main"
+      },
+      "trips-t4-y-after-use": {
+        "source": "trips-t4-y-after-use",
+        "role": "main"
+      },
+      "trips-t4-x-raw-use": {
+        "source": "trips-t4-x-raw-use",
+        "role": "main"
+      },
+      "trips-t1-y-frozen-use": {
+        "source": "trips-t1-y-frozen-use",
+        "role": "main"
+      },
+      "trips-t3-x-compact-use": {
+        "source": "trips-t3-x-compact-use",
+        "role": "main"
+      },
+      "trips-t1-y-raw-use": {
+        "source": "trips-t1-y-raw-use",
+        "role": "main"
+      },
+      "trips-t4-z-compact-use": {
+        "source": "trips-t4-z-compact-use",
+        "role": "main"
+      },
+      "trips-t4-y-raw-use": {
+        "source": "trips-t4-y-raw-use",
+        "role": "main"
+      },
+      "trips-t3-y-compact-use": {
+        "source": "trips-t3-y-compact-use",
+        "role": "main"
+      },
+      "trips-t3-z-frozen-use": {
+        "source": "trips-t3-z-frozen-use",
+        "role": "main"
+      },
+      "trips-t4-y-mixed-use": {
+        "source": "trips-t4-y-frozen-use",
+        "role": "main"
+      },
+      "trips-t3-y-frozen-use": {
+        "source": "trips-t3-y-frozen-use",
+        "role": "main"
+      },
+      "trips-t3-x-word-use": {
+        "source": "trips-t3-x-word-use",
+        "role": "main"
+      },
+      "trips-t4-x-mixed-use": {
+        "source": "trips-t4-x-frozen-use",
+        "role": "main"
+      },
+      "trips-t2-y-word-use": {
+        "source": "trips-t2-y-word-use",
+        "role": "main"
+      },
+      "trips-t3-z-word-use": {
+        "source": "trips-t3-z-word-use",
+        "role": "main"
+      },
+      "trips-t1-z-mixed-use": {
+        "source": "trips-t1-z-mixed-use",
+        "role": "main"
+      },
+      "trips-t2-y-after-use": {
+        "source": "trips-t2-y-after-use",
+        "role": "main"
+      },
+      "trips-t2-y-frozen-use": {
+        "source": "trips-t2-y-frozen-use",
+        "role": "main"
+      },
+      "trips-t1-x-frozen-use": {
+        "source": "trips-t1-x-frozen-use",
+        "role": "main"
+      }
+    },
+    "actual": {
+      "side": 40,
+      "main": 80
+    },
+    "views": {
+      "t1-x-empty": {
+        "tokens": 0,
+        "kept": [],
+        "rank": [],
+        "bad": [],
+        "dropped": 0,
+        "isRaw": true,
+        "sources": []
+      },
+      "t1-x-raw": {
+        "tokens": 1635,
+        "kept": [
+          80,
+          81,
+          82,
+          83,
+          84,
+          85,
+          86,
+          87,
+          88,
+          89,
+          90,
+          91,
+          92,
+          93,
+          94,
+          95,
+          96,
+          97,
+          98,
+          99,
+          100,
+          101,
+          102,
+          103,
+          104,
+          105,
+          106,
+          107,
+          108,
+          109,
+          110,
+          111
+        ],
+        "rank": [],
+        "bad": [],
+        "dropped": 0,
+        "isRaw": true,
+        "sources": []
+      },
+      "t1-x-word": {
+        "tokens": 255,
+        "kept": [
+          95,
+          83,
+          88,
+          87
+        ],
+        "rank": [
+          95,
+          83,
+          88,
+          87,
+          107,
+          86,
+          81,
+          105
+        ],
+        "bad": [],
+        "dropped": 4,
+        "isRaw": true,
+        "sources": []
+      },
+      "t1-x-frozen": {
+        "tokens": 250,
+        "kept": [
+          88,
+          95,
+          82,
+          94
+        ],
+        "rank": [
+          88,
+          95,
+          82,
+          83,
+          94,
+          107,
+          81,
+          80
+        ],
+        "bad": [],
+        "dropped": 4,
+        "isRaw": true,
+        "sources": [
+          "trips-t1-frozen"
+        ]
+      },
+      "t1-x-after": {
+        "tokens": 230,
+        "kept": [
+          88,
+          107,
+          102,
+          94
+        ],
+        "rank": [
+          88,
+          107,
+          102,
+          94,
+          95,
+          96,
+          87,
+          91
+        ],
+        "bad": [],
+        "dropped": 4,
+        "isRaw": true,
+        "sources": [
+          "trips-t1-x-after"
+        ]
+      },
+      "t1-x-compact": {
+        "tokens": 237,
+        "kept": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "rank": [],
+        "bad": [],
+        "dropped": 0,
+        "isRaw": false,
+        "sources": [
+          "trips-t1-x-compact"
+        ]
+      },
+      "t1-x-mixed": {
+        "tokens": 230,
+        "kept": [
+          88,
+          95,
+          87,
+          136
+        ],
+        "rank": [
+          88,
+          95,
+          87,
+          136,
+          86,
+          82,
+          83,
+          78
+        ],
+        "bad": [],
+        "dropped": 4,
+        "isRaw": true,
+        "sources": [
+          "trips-t1-x-mixed"
+        ]
+      },
+      "t1-y-empty": {
+        "tokens": 0,
+        "kept": [],
+        "rank": [],
+        "bad": [],
+        "dropped": 0,
+        "isRaw": true,
+        "sources": []
+      },
+      "t1-y-raw": {
+        "tokens": 1635,
+        "kept": [
+          80,
+          81,
+          82,
+          83,
+          84,
+          85,
+          86,
+          87,
+          88,
+          89,
+          90,
+          91,
+          92,
+          93,
+          94,
+          95,
+          96,
+          97,
+          98,
+          99,
+          100,
+          101,
+          102,
+          103,
+          104,
+          105,
+          106,
+          107,
+          108,
+          109,
+          110,
+          111
+        ],
+        "rank": [],
+        "bad": [],
+        "dropped": 0,
+        "isRaw": true,
+        "sources": []
+      },
+      "t1-y-word": {
+        "tokens": 255,
+        "kept": [
+          95,
+          83,
+          88,
+          86
+        ],
+        "rank": [
+          95,
+          83,
+          88,
+          107,
+          81,
+          86,
+          109,
+          97
+        ],
+        "bad": [],
+        "dropped": 4,
+        "isRaw": true,
+        "sources": []
+      },
+      "t1-y-frozen": {
+        "tokens": 250,
+        "kept": [
+          88,
+          95,
+          82,
+          94
+        ],
+        "rank": [
+          88,
+          95,
+          82,
+          83,
+          94,
+          107,
+          81,
+          80
+        ],
+        "bad": [],
+        "dropped": 4,
+        "isRaw": true,
+        "sources": [
+          "trips-t1-frozen"
+        ]
+      },
+      "t1-y-after": {
+        "tokens": 252,
+        "kept": [
+          102,
+          95,
+          107,
+          88
+        ],
+        "rank": [
+          102,
+          95,
+          107,
+          88,
+          94,
+          87,
+          96,
+          82
+        ],
+        "bad": [],
+        "dropped": 4,
+        "isRaw": true,
+        "sources": [
+          "trips-t1-y-after"
+        ]
+      },
+      "t1-y-compact": {
+        "tokens": 228,
+        "kept": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "rank": [],
+        "bad": [],
+        "dropped": 1,
+        "isRaw": false,
+        "sources": [
+          "trips-t1-y-compact"
+        ]
+      },
+      "t1-y-mixed": {
+        "tokens": 230,
+        "kept": [
+          88,
+          95,
+          136,
+          87
+        ],
+        "rank": [
+          88,
+          95,
+          136,
+          87,
+          78,
+          74,
+          82,
+          83
+        ],
+        "bad": [],
+        "dropped": 4,
+        "isRaw": true,
+        "sources": [
+          "trips-t1-y-mixed"
+        ]
+      },
+      "t1-z-empty": {
+        "tokens": 0,
+        "kept": [],
+        "rank": [],
+        "bad": [],
+        "dropped": 0,
+        "isRaw": true,
+        "sources": []
+      },
+      "t1-z-raw": {
+        "tokens": 1635,
+        "kept": [
+          80,
+          81,
+          82,
+          83,
+          84,
+          85,
+          86,
+          87,
+          88,
+          89,
+          90,
+          91,
+          92,
+          93,
+          94,
+          95,
+          96,
+          97,
+          98,
+          99,
+          100,
+          101,
+          102,
+          103,
+          104,
+          105,
+          106,
+          107,
+          108,
+          109,
+          110,
+          111
+        ],
+        "rank": [],
+        "bad": [],
+        "dropped": 0,
+        "isRaw": true,
+        "sources": []
+      },
+      "t1-z-word": {
+        "tokens": 253,
+        "kept": [
+          95,
+          83,
+          88,
+          101
+        ],
+        "rank": [
+          95,
+          83,
+          88,
+          107,
+          101,
+          86,
+          105,
+          97
+        ],
+        "bad": [],
+        "dropped": 4,
+        "isRaw": true,
+        "sources": []
+      },
+      "t1-z-frozen": {
+        "tokens": 250,
+        "kept": [
+          88,
+          95,
+          82,
+          94
+        ],
+        "rank": [
+          88,
+          95,
+          82,
+          83,
+          94,
+          107,
+          81,
+          80
+        ],
+        "bad": [],
+        "dropped": 4,
+        "isRaw": true,
+        "sources": [
+          "trips-t1-frozen"
+        ]
+      },
+      "t1-z-after": {
+        "tokens": 244,
+        "kept": [
+          88,
+          95,
+          94,
+          102
+        ],
+        "rank": [
+          88,
+          95,
+          94,
+          102,
+          107,
+          87,
+          96,
+          86
+        ],
+        "bad": [],
+        "dropped": 4,
+        "isRaw": true,
+        "sources": [
+          "trips-t1-z-after"
+        ]
+      },
+      "t1-z-compact": {
+        "tokens": 226,
+        "kept": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ],
+        "rank": [],
+        "bad": [],
+        "dropped": 0,
+        "isRaw": false,
+        "sources": [
+          "trips-t1-z-compact"
+        ]
+      },
+      "t1-z-mixed": {
+        "tokens": 254,
+        "kept": [
+          88,
+          95,
+          40,
+          39
+        ],
+        "rank": [
+          88,
+          95,
+          40,
+          39,
+          71,
+          83,
+          136,
+          921
+        ],
+        "bad": [],
+        "dropped": 4,
+        "isRaw": true,
+        "sources": [
+          "trips-t1-z-mixed"
+        ]
+      },
+      "t2-x-empty": {
+        "tokens": 0,
+        "kept": [],
+        "rank": [],
+        "bad": [],
+        "dropped": 0,
+        "isRaw": true,
+        "sources": []
+      },
+      "t2-x-raw": {
+        "tokens": 1800,
+        "kept": [
+          324,
+          325,
+          326,
+          327,
+          328,
+          329,
+          330,
+          331,
+          332,
+          333,
+          334,
+          335,
+          336,
+          337,
+          338,
+          339,
+          340,
+          341,
+          342,
+          343,
+          344,
+          345,
+          346,
+          347,
+          348,
+          349,
+          350,
+          351,
+          352,
+          353,
+          354,
+          355
+        ],
+        "rank": [],
+        "bad": [],
+        "dropped": 0,
+        "isRaw": true,
+        "sources": []
+      },
+      "t2-x-word": {
+        "tokens": 219,
+        "kept": [
+          342,
+          334,
+          331,
+          349
+        ],
+        "rank": [
+          342,
+          334,
+          331,
+          349,
+          343,
+          352,
+          340,
+          350
+        ],
+        "bad": [],
+        "dropped": 4,
+        "isRaw": true,
+        "sources": []
+      },
+      "t2-x-frozen": {
+        "tokens": 252,
+        "kept": [
+          355,
+          354,
+          351,
+          350
+        ],
+        "rank": [
+          355,
+          354,
+          351,
+          350,
+          343,
+          336,
+          339,
+          330
+        ],
+        "bad": [],
+        "dropped": 4,
+        "isRaw": true,
+        "sources": [
+          "trips-t2-frozen"
+        ]
+      },
+      "t2-x-after": {
+        "tokens": 249,
+        "kept": [
+          351,
+          350,
+          330,
+          336
+        ],
+        "rank": [
+          351,
+          350,
+          330,
+          336,
+          343,
+          331,
+          339,
+          347
+        ],
+        "bad": [],
+        "dropped": 4,
+        "isRaw": true,
+        "sources": [
+          "trips-t2-x-after"
+        ]
+      },
+      "t2-x-compact": {
+        "tokens": 243,
+        "kept": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "rank": [],
+        "bad": [],
+        "dropped": 1,
+        "isRaw": false,
+        "sources": [
+          "trips-t2-x-compact"
+        ]
+      },
+      "t2-x-mixed": {
+        "tokens": 207,
+        "kept": [
+          343,
+          330,
+          331
+        ],
+        "rank": [
+          343,
+          330,
+          331,
+          336,
+          339,
+          9,
+          17
+        ],
+        "bad": [
+          949
+        ],
+        "dropped": 4,
+        "isRaw": true,
+        "sources": [
+          "trips-t2-x-mixed"
+        ]
+      },
+      "t2-y-empty": {
+        "tokens": 0,
+        "kept": [],
+        "rank": [],
+        "bad": [],
+        "dropped": 0,
+        "isRaw": true,
+        "sources": []
+      },
+      "t2-y-raw": {
+        "tokens": 1800,
+        "kept": [
+          324,
+          325,
+          326,
+          327,
+          328,
+          329,
+          330,
+          331,
+          332,
+          333,
+          334,
+          335,
+          336,
+          337,
+          338,
+          339,
+          340,
+          341,
+          342,
+          343,
+          344,
+          345,
+          346,
+          347,
+          348,
+          349,
+          350,
+          351,
+          352,
+          353,
+          354,
+          355
+        ],
+        "rank": [],
+        "bad": [],
+        "dropped": 0,
+        "isRaw": true,
+        "sources": []
+      },
+      "t2-y-word": {
+        "tokens": 217,
+        "kept": [
+          339,
+          342,
+          334,
+          349
+        ],
+        "rank": [
+          339,
+          342,
+          334,
+          349,
+          343,
+          352,
+          340,
+          350
+        ],
+        "bad": [],
+        "dropped": 4,
+        "isRaw": true,
+        "sources": []
+      },
+      "t2-y-frozen": {
+        "tokens": 252,
+        "kept": [
+          355,
+          354,
+          351,
+          350
+        ],
+        "rank": [
+          355,
+          354,
+          351,
+          350,
+          343,
+          336,
+          339,
+          330
+        ],
+        "bad": [],
+        "dropped": 4,
+        "isRaw": true,
+        "sources": [
+          "trips-t2-frozen"
+        ]
+      },
+      "t2-y-after": {
+        "tokens": 248,
+        "kept": [
+          351,
+          350,
+          343,
+          330
+        ],
+        "rank": [
+          351,
+          350,
+          343,
+          336,
+          339,
+          330,
+          331,
+          342
+        ],
+        "bad": [],
+        "dropped": 4,
+        "isRaw": true,
+        "sources": [
+          "trips-t2-y-after"
+        ]
+      },
+      "t2-y-compact": {
+        "tokens": 231,
+        "kept": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "rank": [],
+        "bad": [],
+        "dropped": 0,
+        "isRaw": false,
+        "sources": [
+          "trips-t2-y-compact"
+        ]
+      },
+      "t2-y-mixed": {
+        "tokens": 256,
+        "kept": [
+          336,
+          343,
+          330,
+          128
+        ],
+        "rank": [
+          336,
+          343,
+          330,
+          339,
+          331,
+          342,
+          128,
+          333
+        ],
+        "bad": [],
+        "dropped": 4,
+        "isRaw": true,
+        "sources": [
+          "trips-t2-y-mixed"
+        ]
+      },
+      "t2-z-empty": {
+        "tokens": 0,
+        "kept": [],
+        "rank": [],
+        "bad": [],
+        "dropped": 0,
+        "isRaw": true,
+        "sources": []
+      },
+      "t2-z-raw": {
+        "tokens": 1800,
+        "kept": [
+          324,
+          325,
+          326,
+          327,
+          328,
+          329,
+          330,
+          331,
+          332,
+          333,
+          334,
+          335,
+          336,
+          337,
+          338,
+          339,
+          340,
+          341,
+          342,
+          343,
+          344,
+          345,
+          346,
+          347,
+          348,
+          349,
+          350,
+          351,
+          352,
+          353,
+          354,
+          355
+        ],
+        "rank": [],
+        "bad": [],
+        "dropped": 0,
+        "isRaw": true,
+        "sources": []
+      },
+      "t2-z-word": {
+        "tokens": 230,
+        "kept": [
+          342,
+          334,
+          349,
+          343
+        ],
+        "rank": [
+          342,
+          334,
+          349,
+          343,
+          352,
+          340,
+          350,
+          328
+        ],
+        "bad": [],
+        "dropped": 4,
+        "isRaw": true,
+        "sources": []
+      },
+      "t2-z-frozen": {
+        "tokens": 252,
+        "kept": [
+          355,
+          354,
+          351,
+          350
+        ],
+        "rank": [
+          355,
+          354,
+          351,
+          350,
+          343,
+          336,
+          339,
+          330
+        ],
+        "bad": [],
+        "dropped": 4,
+        "isRaw": true,
+        "sources": [
+          "trips-t2-frozen"
+        ]
+      },
+      "t2-z-after": {
+        "tokens": 216,
+        "kept": [
+          336,
+          343,
+          351
+        ],
+        "rank": [
+          336,
+          343,
+          351,
+          350,
+          330,
+          339,
+          331,
+          347
+        ],
+        "bad": [],
+        "dropped": 5,
+        "isRaw": true,
+        "sources": [
+          "trips-t2-z-after"
+        ]
+      },
+      "t2-z-compact": {
+        "tokens": 256,
+        "kept": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "rank": [],
+        "bad": [],
+        "dropped": 0,
+        "isRaw": false,
+        "sources": [
+          "trips-t2-z-compact"
+        ]
+      },
+      "t2-z-mixed": {
+        "tokens": 219,
+        "kept": [
+          336,
+          343,
+          330
+        ],
+        "rank": [
+          336,
+          343,
+          330,
+          331,
+          339,
+          20,
+          342
+        ],
+        "bad": [
+          950
+        ],
+        "dropped": 4,
+        "isRaw": true,
+        "sources": [
+          "trips-t2-z-mixed"
+        ]
+      },
+      "t3-x-empty": {
+        "tokens": 0,
+        "kept": [],
+        "rank": [],
+        "bad": [],
+        "dropped": 0,
+        "isRaw": true,
+        "sources": []
+      },
+      "t3-x-raw": {
+        "tokens": 1641,
+        "kept": [
+          563,
+          564,
+          565,
+          566,
+          567,
+          568,
+          569,
+          570,
+          571,
+          572,
+          573,
+          574,
+          575,
+          576,
+          577,
+          578,
+          579,
+          580,
+          581,
+          582,
+          583,
+          584,
+          585,
+          586,
+          587,
+          588,
+          589,
+          590,
+          591,
+          592,
+          593,
+          594
+        ],
+        "rank": [],
+        "bad": [],
+        "dropped": 0,
+        "isRaw": true,
+        "sources": []
+      },
+      "t3-x-word": {
+        "tokens": 227,
+        "kept": [
+          589,
+          576,
+          590,
+          579
+        ],
+        "rank": [
+          589,
+          576,
+          590,
+          579,
+          585,
+          583,
+          570,
+          575
+        ],
+        "bad": [],
+        "dropped": 4,
+        "isRaw": true,
+        "sources": []
+      },
+      "t3-x-frozen": {
+        "tokens": 230,
+        "kept": [
+          594,
+          576,
+          589,
+          583
+        ],
+        "rank": [
+          594,
+          576,
+          589,
+          583,
+          587,
+          579,
+          564,
+          566
+        ],
+        "bad": [],
+        "dropped": 4,
+        "isRaw": true,
+        "sources": [
+          "trips-t3-frozen"
+        ]
+      },
+      "t3-x-after": {
+        "tokens": 225,
+        "kept": [
+          576,
+          589,
+          583,
+          590
+        ],
+        "rank": [
+          576,
+          589,
+          583,
+          590,
+          570,
+          587,
+          573,
+          574
+        ],
+        "bad": [],
+        "dropped": 4,
+        "isRaw": true,
+        "sources": [
+          "trips-t3-x-after"
+        ]
+      },
+      "t3-x-compact": {
+        "tokens": 207,
+        "kept": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "rank": [],
+        "bad": [],
+        "dropped": 0,
+        "isRaw": false,
+        "sources": [
+          "trips-t3-x-compact"
+        ]
+      },
+      "t3-x-mixed": {
+        "tokens": 225,
+        "kept": [
+          576,
+          589,
+          590,
+          583
+        ],
+        "rank": [
+          576,
+          589,
+          590,
+          583,
+          361,
+          299,
+          588,
+          582
+        ],
+        "bad": [],
+        "dropped": 4,
+        "isRaw": true,
+        "sources": [
+          "trips-t3-x-mixed"
+        ]
+      },
+      "t3-y-empty": {
+        "tokens": 0,
+        "kept": [],
+        "rank": [],
+        "bad": [],
+        "dropped": 0,
+        "isRaw": true,
+        "sources": []
+      },
+      "t3-y-raw": {
+        "tokens": 1641,
+        "kept": [
+          563,
+          564,
+          565,
+          566,
+          567,
+          568,
+          569,
+          570,
+          571,
+          572,
+          573,
+          574,
+          575,
+          576,
+          577,
+          578,
+          579,
+          580,
+          581,
+          582,
+          583,
+          584,
+          585,
+          586,
+          587,
+          588,
+          589,
+          590,
+          591,
+          592,
+          593,
+          594
+        ],
+        "rank": [],
+        "bad": [],
+        "dropped": 0,
+        "isRaw": true,
+        "sources": []
+      },
+      "t3-y-word": {
+        "tokens": 253,
+        "kept": [
+          589,
+          590,
+          579,
+          585,
+          583
+        ],
+        "rank": [
+          589,
+          590,
+          579,
+          585,
+          583,
+          570,
+          594,
+          577
+        ],
+        "bad": [],
+        "dropped": 3,
+        "isRaw": true,
+        "sources": []
+      },
+      "t3-y-frozen": {
+        "tokens": 230,
+        "kept": [
+          594,
+          576,
+          589,
+          583
+        ],
+        "rank": [
+          594,
+          576,
+          589,
+          583,
+          587,
+          579,
+          564,
+          566
+        ],
+        "bad": [],
+        "dropped": 4,
+        "isRaw": true,
+        "sources": [
+          "trips-t3-frozen"
+        ]
+      },
+      "t3-y-after": {
+        "tokens": 229,
+        "kept": [
+          576,
+          570,
+          589,
+          590
+        ],
+        "rank": [
+          576,
+          570,
+          589,
+          590,
+          583,
+          587,
+          573,
+          574
+        ],
+        "bad": [],
+        "dropped": 4,
+        "isRaw": true,
+        "sources": [
+          "trips-t3-y-after"
+        ]
+      },
+      "t3-y-compact": {
+        "tokens": 213,
+        "kept": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "rank": [],
+        "bad": [],
+        "dropped": 0,
+        "isRaw": false,
+        "sources": [
+          "trips-t3-y-compact"
+        ]
+      },
+      "t3-y-mixed": {
+        "tokens": 219,
+        "kept": [
+          589,
+          576,
+          590,
+          588
+        ],
+        "rank": [
+          589,
+          576,
+          590,
+          588,
+          780,
+          361,
+          299,
+          583
+        ],
+        "bad": [],
+        "dropped": 4,
+        "isRaw": true,
+        "sources": [
+          "trips-t3-y-mixed"
+        ]
+      },
+      "t3-z-empty": {
+        "tokens": 0,
+        "kept": [],
+        "rank": [],
+        "bad": [],
+        "dropped": 0,
+        "isRaw": true,
+        "sources": []
+      },
+      "t3-z-raw": {
+        "tokens": 1641,
+        "kept": [
+          563,
+          564,
+          565,
+          566,
+          567,
+          568,
+          569,
+          570,
+          571,
+          572,
+          573,
+          574,
+          575,
+          576,
+          577,
+          578,
+          579,
+          580,
+          581,
+          582,
+          583,
+          584,
+          585,
+          586,
+          587,
+          588,
+          589,
+          590,
+          591,
+          592,
+          593,
+          594
+        ],
+        "rank": [],
+        "bad": [],
+        "dropped": 0,
+        "isRaw": true,
+        "sources": []
+      },
+      "t3-z-word": {
+        "tokens": 253,
+        "kept": [
+          589,
+          590,
+          579,
+          585,
+          583
+        ],
+        "rank": [
+          589,
+          590,
+          579,
+          585,
+          583,
+          570,
+          575,
+          581
+        ],
+        "bad": [],
+        "dropped": 3,
+        "isRaw": true,
+        "sources": []
+      },
+      "t3-z-frozen": {
+        "tokens": 230,
+        "kept": [
+          594,
+          576,
+          589,
+          583
+        ],
+        "rank": [
+          594,
+          576,
+          589,
+          583,
+          587,
+          579,
+          564,
+          566
+        ],
+        "bad": [],
+        "dropped": 4,
+        "isRaw": true,
+        "sources": [
+          "trips-t3-frozen"
+        ]
+      },
+      "t3-z-after": {
+        "tokens": 225,
+        "kept": [
+          589,
+          576,
+          583,
+          590
+        ],
+        "rank": [
+          589,
+          576,
+          583,
+          590,
+          570,
+          579
+        ],
+        "bad": [
+          951,
+          952
+        ],
+        "dropped": 2,
+        "isRaw": true,
+        "sources": [
+          "trips-t3-z-after"
+        ]
+      },
+      "t3-z-compact": {
+        "tokens": 243,
+        "kept": [
+          1,
+          2,
+          3,
+          5
+        ],
+        "rank": [],
+        "bad": [],
+        "dropped": 1,
+        "isRaw": false,
+        "sources": [
+          "trips-t3-z-compact"
+        ]
+      },
+      "t3-z-mixed": {
+        "tokens": 247,
+        "kept": [
+          589,
+          576,
+          590,
+          299
+        ],
+        "rank": [
+          589,
+          576,
+          590,
+          299,
+          305,
+          361,
+          780,
+          141
+        ],
+        "bad": [],
+        "dropped": 4,
+        "isRaw": true,
+        "sources": [
+          "trips-t3-z-mixed"
+        ]
+      },
+      "t4-x-empty": {
+        "tokens": 0,
+        "kept": [],
+        "rank": [],
+        "bad": [],
+        "dropped": 0,
+        "isRaw": true,
+        "sources": []
+      },
+      "t4-x-raw": {
+        "tokens": 1697,
+        "kept": [
+          801,
+          802,
+          803,
+          804,
+          805,
+          806,
+          807,
+          808,
+          809,
+          810,
+          811,
+          812,
+          813,
+          814,
+          815,
+          816,
+          817,
+          818,
+          819,
+          820,
+          821,
+          822,
+          823,
+          824,
+          825,
+          826,
+          827,
+          828,
+          829,
+          830,
+          831,
+          832
+        ],
+        "rank": [],
+        "bad": [],
+        "dropped": 0,
+        "isRaw": true,
+        "sources": []
+      },
+      "t4-x-word": {
+        "tokens": 244,
+        "kept": [
+          817,
+          815,
+          822,
+          814
+        ],
+        "rank": [
+          817,
+          815,
+          822,
+          814,
+          827,
+          828,
+          811,
+          807
+        ],
+        "bad": [],
+        "dropped": 4,
+        "isRaw": true,
+        "sources": []
+      },
+      "t4-x-frozen": {
+        "tokens": 219,
+        "kept": [
+          811,
+          815,
+          817
+        ],
+        "rank": [
+          811,
+          815,
+          817,
+          807,
+          830,
+          832,
+          828,
+          823
+        ],
+        "bad": [],
+        "dropped": 5,
+        "isRaw": true,
+        "sources": [
+          "trips-t4-frozen"
+        ]
+      },
+      "t4-x-after": {
+        "tokens": 219,
+        "kept": [
+          817,
+          815,
+          811
+        ],
+        "rank": [
+          817,
+          815,
+          811,
+          807,
+          828,
+          830,
+          832,
+          825
+        ],
+        "bad": [],
+        "dropped": 5,
+        "isRaw": true,
+        "sources": [
+          "trips-t4-x-after"
+        ]
+      },
+      "t4-x-compact": {
+        "tokens": 219,
+        "kept": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "rank": [],
+        "bad": [],
+        "dropped": 1,
+        "isRaw": false,
+        "sources": [
+          "trips-t4-x-compact"
+        ]
+      },
+      "t4-x-mixed": {
+        "tokens": 219,
+        "kept": [
+          811,
+          817,
+          815
+        ],
+        "rank": [
+          811,
+          817,
+          815,
+          809,
+          49,
+          821,
+          823,
+          812
+        ],
+        "bad": [],
+        "dropped": 5,
+        "isRaw": true,
+        "sources": [
+          "trips-t4-x-mixed"
+        ]
+      },
+      "t4-y-empty": {
+        "tokens": 0,
+        "kept": [],
+        "rank": [],
+        "bad": [],
+        "dropped": 0,
+        "isRaw": true,
+        "sources": []
+      },
+      "t4-y-raw": {
+        "tokens": 1697,
+        "kept": [
+          801,
+          802,
+          803,
+          804,
+          805,
+          806,
+          807,
+          808,
+          809,
+          810,
+          811,
+          812,
+          813,
+          814,
+          815,
+          816,
+          817,
+          818,
+          819,
+          820,
+          821,
+          822,
+          823,
+          824,
+          825,
+          826,
+          827,
+          828,
+          829,
+          830,
+          831,
+          832
+        ],
+        "rank": [],
+        "bad": [],
+        "dropped": 0,
+        "isRaw": true,
+        "sources": []
+      },
+      "t4-y-word": {
+        "tokens": 238,
+        "kept": [
+          817,
+          815,
+          822,
+          827
+        ],
+        "rank": [
+          817,
+          815,
+          822,
+          827,
+          828,
+          811,
+          808,
+          802
+        ],
+        "bad": [],
+        "dropped": 4,
+        "isRaw": true,
+        "sources": []
+      },
+      "t4-y-frozen": {
+        "tokens": 219,
+        "kept": [
+          811,
+          815,
+          817
+        ],
+        "rank": [
+          811,
+          815,
+          817,
+          807,
+          830,
+          832,
+          828,
+          823
+        ],
+        "bad": [],
+        "dropped": 5,
+        "isRaw": true,
+        "sources": [
+          "trips-t4-frozen"
+        ]
+      },
+      "t4-y-after": {
+        "tokens": 243,
+        "kept": [
+          828,
+          817,
+          811,
+          809
+        ],
+        "rank": [
+          828,
+          817,
+          811,
+          807,
+          815,
+          809,
+          824,
+          830
+        ],
+        "bad": [],
+        "dropped": 4,
+        "isRaw": true,
+        "sources": [
+          "trips-t4-y-after"
+        ]
+      },
+      "t4-y-compact": {
+        "tokens": 221,
+        "kept": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "rank": [],
+        "bad": [],
+        "dropped": 0,
+        "isRaw": false,
+        "sources": [
+          "trips-t4-y-compact"
+        ]
+      },
+      "t4-y-mixed": {
+        "tokens": 219,
+        "kept": [
+          817,
+          811,
+          815
+        ],
+        "rank": [
+          817,
+          811,
+          815,
+          825,
+          109
+        ],
+        "bad": [
+          950,
+          948,
+          950
+        ],
+        "dropped": 2,
+        "isRaw": true,
+        "sources": [
+          "trips-t4-y-mixed"
+        ]
+      },
+      "t4-z-empty": {
+        "tokens": 0,
+        "kept": [],
+        "rank": [],
+        "bad": [],
+        "dropped": 0,
+        "isRaw": true,
+        "sources": []
+      },
+      "t4-z-raw": {
+        "tokens": 1697,
+        "kept": [
+          801,
+          802,
+          803,
+          804,
+          805,
+          806,
+          807,
+          808,
+          809,
+          810,
+          811,
+          812,
+          813,
+          814,
+          815,
+          816,
+          817,
+          818,
+          819,
+          820,
+          821,
+          822,
+          823,
+          824,
+          825,
+          826,
+          827,
+          828,
+          829,
+          830,
+          831,
+          832
+        ],
+        "rank": [],
+        "bad": [],
+        "dropped": 0,
+        "isRaw": true,
+        "sources": []
+      },
+      "t4-z-word": {
+        "tokens": 238,
+        "kept": [
+          817,
+          815,
+          822,
+          827
+        ],
+        "rank": [
+          817,
+          815,
+          822,
+          807,
+          827,
+          828,
+          811,
+          808
+        ],
+        "bad": [],
+        "dropped": 4,
+        "isRaw": true,
+        "sources": []
+      },
+      "t4-z-frozen": {
+        "tokens": 219,
+        "kept": [
+          811,
+          815,
+          817
+        ],
+        "rank": [
+          811,
+          815,
+          817,
+          807,
+          830,
+          832,
+          828,
+          823
+        ],
+        "bad": [],
+        "dropped": 5,
+        "isRaw": true,
+        "sources": [
+          "trips-t4-frozen"
+        ]
+      },
+      "t4-z-after": {
+        "tokens": 248,
+        "kept": [
+          817,
+          828,
+          815,
+          830
+        ],
+        "rank": [
+          817,
+          828,
+          815,
+          807,
+          830,
+          832,
+          827,
+          825
+        ],
+        "bad": [],
+        "dropped": 4,
+        "isRaw": true,
+        "sources": [
+          "trips-t4-z-after"
+        ]
+      },
+      "t4-z-compact": {
+        "tokens": 251,
+        "kept": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "rank": [],
+        "bad": [],
+        "dropped": 1,
+        "isRaw": false,
+        "sources": [
+          "trips-t4-z-compact"
+        ]
+      },
+      "t4-z-mixed": {
+        "tokens": 222,
+        "kept": [
+          811,
+          817,
+          807
+        ],
+        "rank": [
+          811,
+          817,
+          807,
+          815,
+          303
+        ],
+        "bad": [
+          949,
+          950,
+          947
+        ],
+        "dropped": 2,
+        "isRaw": true,
+        "sources": [
+          "trips-t4-z-mixed"
+        ]
+      }
+    },
+    "answers": [
+      {
+        "id": "trips-t1-x-empty-use",
+        "story": "t1",
+        "variant": "x",
+        "arm": "empty",
+        "view": "t1-x-empty",
+        "probe": "use",
+        "source": "trips-t1-x-empty-use",
+        "tokens": 0
+      },
+      {
+        "id": "trips-t1-x-raw-use",
+        "story": "t1",
+        "variant": "x",
+        "arm": "raw",
+        "view": "t1-x-raw",
+        "probe": "use",
+        "source": "trips-t1-x-raw-use",
+        "tokens": 1635
+      },
+      {
+        "id": "trips-t1-x-word-use",
+        "story": "t1",
+        "variant": "x",
+        "arm": "word",
+        "view": "t1-x-word",
+        "probe": "use",
+        "source": "trips-t1-x-word-use",
+        "tokens": 255
+      },
+      {
+        "id": "trips-t1-x-frozen-use",
+        "story": "t1",
+        "variant": "x",
+        "arm": "frozen",
+        "view": "t1-x-frozen",
+        "probe": "use",
+        "source": "trips-t1-x-frozen-use",
+        "tokens": 250
+      },
+      {
+        "id": "trips-t1-x-after-use",
+        "story": "t1",
+        "variant": "x",
+        "arm": "after",
+        "view": "t1-x-after",
+        "probe": "use",
+        "source": "trips-t1-x-after-use",
+        "tokens": 230
+      },
+      {
+        "id": "trips-t1-x-compact-use",
+        "story": "t1",
+        "variant": "x",
+        "arm": "compact",
+        "view": "t1-x-compact",
+        "probe": "use",
+        "source": "trips-t1-x-compact-use",
+        "tokens": 237
+      },
+      {
+        "id": "trips-t1-x-mixed-use",
+        "story": "t1",
+        "variant": "x",
+        "arm": "mixed",
+        "view": "t1-x-mixed",
+        "probe": "use",
+        "source": "trips-t1-x-mixed-use",
+        "tokens": 230
+      },
+      {
+        "id": "trips-t1-y-empty-use",
+        "story": "t1",
+        "variant": "y",
+        "arm": "empty",
+        "view": "t1-y-empty",
+        "probe": "use",
+        "source": "trips-t1-y-empty-use",
+        "tokens": 0
+      },
+      {
+        "id": "trips-t1-y-raw-use",
+        "story": "t1",
+        "variant": "y",
+        "arm": "raw",
+        "view": "t1-y-raw",
+        "probe": "use",
+        "source": "trips-t1-y-raw-use",
+        "tokens": 1635
+      },
+      {
+        "id": "trips-t1-y-word-use",
+        "story": "t1",
+        "variant": "y",
+        "arm": "word",
+        "view": "t1-y-word",
+        "probe": "use",
+        "source": "trips-t1-y-word-use",
+        "tokens": 255
+      },
+      {
+        "id": "trips-t1-y-frozen-use",
+        "story": "t1",
+        "variant": "y",
+        "arm": "frozen",
+        "view": "t1-y-frozen",
+        "probe": "use",
+        "source": "trips-t1-y-frozen-use",
+        "tokens": 250
+      },
+      {
+        "id": "trips-t1-y-after-use",
+        "story": "t1",
+        "variant": "y",
+        "arm": "after",
+        "view": "t1-y-after",
+        "probe": "use",
+        "source": "trips-t1-y-after-use",
+        "tokens": 252
+      },
+      {
+        "id": "trips-t1-y-compact-use",
+        "story": "t1",
+        "variant": "y",
+        "arm": "compact",
+        "view": "t1-y-compact",
+        "probe": "use",
+        "source": "trips-t1-y-compact-use",
+        "tokens": 228
+      },
+      {
+        "id": "trips-t1-y-mixed-use",
+        "story": "t1",
+        "variant": "y",
+        "arm": "mixed",
+        "view": "t1-y-mixed",
+        "probe": "use",
+        "source": "trips-t1-y-mixed-use",
+        "tokens": 230
+      },
+      {
+        "id": "trips-t1-z-empty-use",
+        "story": "t1",
+        "variant": "z",
+        "arm": "empty",
+        "view": "t1-z-empty",
+        "probe": "use",
+        "source": "trips-t1-z-empty-use",
+        "tokens": 0
+      },
+      {
+        "id": "trips-t1-z-raw-use",
+        "story": "t1",
+        "variant": "z",
+        "arm": "raw",
+        "view": "t1-z-raw",
+        "probe": "use",
+        "source": "trips-t1-z-raw-use",
+        "tokens": 1635
+      },
+      {
+        "id": "trips-t1-z-word-use",
+        "story": "t1",
+        "variant": "z",
+        "arm": "word",
+        "view": "t1-z-word",
+        "probe": "use",
+        "source": "trips-t1-z-word-use",
+        "tokens": 253
+      },
+      {
+        "id": "trips-t1-z-frozen-use",
+        "story": "t1",
+        "variant": "z",
+        "arm": "frozen",
+        "view": "t1-z-frozen",
+        "probe": "use",
+        "source": "trips-t1-z-frozen-use",
+        "tokens": 250
+      },
+      {
+        "id": "trips-t1-z-after-use",
+        "story": "t1",
+        "variant": "z",
+        "arm": "after",
+        "view": "t1-z-after",
+        "probe": "use",
+        "source": "trips-t1-z-after-use",
+        "tokens": 244
+      },
+      {
+        "id": "trips-t1-z-compact-use",
+        "story": "t1",
+        "variant": "z",
+        "arm": "compact",
+        "view": "t1-z-compact",
+        "probe": "use",
+        "source": "trips-t1-z-compact-use",
+        "tokens": 226
+      },
+      {
+        "id": "trips-t1-z-mixed-use",
+        "story": "t1",
+        "variant": "z",
+        "arm": "mixed",
+        "view": "t1-z-mixed",
+        "probe": "use",
+        "source": "trips-t1-z-mixed-use",
+        "tokens": 254
+      },
+      {
+        "id": "trips-t2-x-empty-use",
+        "story": "t2",
+        "variant": "x",
+        "arm": "empty",
+        "view": "t2-x-empty",
+        "probe": "use",
+        "source": "trips-t2-x-empty-use",
+        "tokens": 0
+      },
+      {
+        "id": "trips-t2-x-raw-use",
+        "story": "t2",
+        "variant": "x",
+        "arm": "raw",
+        "view": "t2-x-raw",
+        "probe": "use",
+        "source": "trips-t2-x-raw-use",
+        "tokens": 1800
+      },
+      {
+        "id": "trips-t2-x-word-use",
+        "story": "t2",
+        "variant": "x",
+        "arm": "word",
+        "view": "t2-x-word",
+        "probe": "use",
+        "source": "trips-t2-x-word-use",
+        "tokens": 219
+      },
+      {
+        "id": "trips-t2-x-frozen-use",
+        "story": "t2",
+        "variant": "x",
+        "arm": "frozen",
+        "view": "t2-x-frozen",
+        "probe": "use",
+        "source": "trips-t2-x-frozen-use",
+        "tokens": 252
+      },
+      {
+        "id": "trips-t2-x-after-use",
+        "story": "t2",
+        "variant": "x",
+        "arm": "after",
+        "view": "t2-x-after",
+        "probe": "use",
+        "source": "trips-t2-x-after-use",
+        "tokens": 249
+      },
+      {
+        "id": "trips-t2-x-compact-use",
+        "story": "t2",
+        "variant": "x",
+        "arm": "compact",
+        "view": "t2-x-compact",
+        "probe": "use",
+        "source": "trips-t2-x-compact-use",
+        "tokens": 243
+      },
+      {
+        "id": "trips-t2-x-mixed-use",
+        "story": "t2",
+        "variant": "x",
+        "arm": "mixed",
+        "view": "t2-x-mixed",
+        "probe": "use",
+        "source": "trips-t2-x-mixed-use",
+        "tokens": 207
+      },
+      {
+        "id": "trips-t2-y-empty-use",
+        "story": "t2",
+        "variant": "y",
+        "arm": "empty",
+        "view": "t2-y-empty",
+        "probe": "use",
+        "source": "trips-t2-y-empty-use",
+        "tokens": 0
+      },
+      {
+        "id": "trips-t2-y-raw-use",
+        "story": "t2",
+        "variant": "y",
+        "arm": "raw",
+        "view": "t2-y-raw",
+        "probe": "use",
+        "source": "trips-t2-y-raw-use",
+        "tokens": 1800
+      },
+      {
+        "id": "trips-t2-y-word-use",
+        "story": "t2",
+        "variant": "y",
+        "arm": "word",
+        "view": "t2-y-word",
+        "probe": "use",
+        "source": "trips-t2-y-word-use",
+        "tokens": 217
+      },
+      {
+        "id": "trips-t2-y-frozen-use",
+        "story": "t2",
+        "variant": "y",
+        "arm": "frozen",
+        "view": "t2-y-frozen",
+        "probe": "use",
+        "source": "trips-t2-y-frozen-use",
+        "tokens": 252
+      },
+      {
+        "id": "trips-t2-y-after-use",
+        "story": "t2",
+        "variant": "y",
+        "arm": "after",
+        "view": "t2-y-after",
+        "probe": "use",
+        "source": "trips-t2-y-after-use",
+        "tokens": 248
+      },
+      {
+        "id": "trips-t2-y-compact-use",
+        "story": "t2",
+        "variant": "y",
+        "arm": "compact",
+        "view": "t2-y-compact",
+        "probe": "use",
+        "source": "trips-t2-y-compact-use",
+        "tokens": 231
+      },
+      {
+        "id": "trips-t2-y-mixed-use",
+        "story": "t2",
+        "variant": "y",
+        "arm": "mixed",
+        "view": "t2-y-mixed",
+        "probe": "use",
+        "source": "trips-t2-y-mixed-use",
+        "tokens": 256
+      },
+      {
+        "id": "trips-t2-z-empty-use",
+        "story": "t2",
+        "variant": "z",
+        "arm": "empty",
+        "view": "t2-z-empty",
+        "probe": "use",
+        "source": "trips-t2-z-empty-use",
+        "tokens": 0
+      },
+      {
+        "id": "trips-t2-z-raw-use",
+        "story": "t2",
+        "variant": "z",
+        "arm": "raw",
+        "view": "t2-z-raw",
+        "probe": "use",
+        "source": "trips-t2-z-raw-use",
+        "tokens": 1800
+      },
+      {
+        "id": "trips-t2-z-word-use",
+        "story": "t2",
+        "variant": "z",
+        "arm": "word",
+        "view": "t2-z-word",
+        "probe": "use",
+        "source": "trips-t2-z-word-use",
+        "tokens": 230
+      },
+      {
+        "id": "trips-t2-z-frozen-use",
+        "story": "t2",
+        "variant": "z",
+        "arm": "frozen",
+        "view": "t2-z-frozen",
+        "probe": "use",
+        "source": "trips-t2-z-frozen-use",
+        "tokens": 252
+      },
+      {
+        "id": "trips-t2-z-after-use",
+        "story": "t2",
+        "variant": "z",
+        "arm": "after",
+        "view": "t2-z-after",
+        "probe": "use",
+        "source": "trips-t2-z-after-use",
+        "tokens": 216
+      },
+      {
+        "id": "trips-t2-z-compact-use",
+        "story": "t2",
+        "variant": "z",
+        "arm": "compact",
+        "view": "t2-z-compact",
+        "probe": "use",
+        "source": "trips-t2-z-compact-use",
+        "tokens": 256
+      },
+      {
+        "id": "trips-t2-z-mixed-use",
+        "story": "t2",
+        "variant": "z",
+        "arm": "mixed",
+        "view": "t2-z-mixed",
+        "probe": "use",
+        "source": "trips-t2-z-mixed-use",
+        "tokens": 219
+      },
+      {
+        "id": "trips-t3-x-empty-use",
+        "story": "t3",
+        "variant": "x",
+        "arm": "empty",
+        "view": "t3-x-empty",
+        "probe": "use",
+        "source": "trips-t3-x-empty-use",
+        "tokens": 0
+      },
+      {
+        "id": "trips-t3-x-raw-use",
+        "story": "t3",
+        "variant": "x",
+        "arm": "raw",
+        "view": "t3-x-raw",
+        "probe": "use",
+        "source": "trips-t3-x-raw-use",
+        "tokens": 1641
+      },
+      {
+        "id": "trips-t3-x-word-use",
+        "story": "t3",
+        "variant": "x",
+        "arm": "word",
+        "view": "t3-x-word",
+        "probe": "use",
+        "source": "trips-t3-x-word-use",
+        "tokens": 227
+      },
+      {
+        "id": "trips-t3-x-frozen-use",
+        "story": "t3",
+        "variant": "x",
+        "arm": "frozen",
+        "view": "t3-x-frozen",
+        "probe": "use",
+        "source": "trips-t3-x-frozen-use",
+        "tokens": 230
+      },
+      {
+        "id": "trips-t3-x-after-use",
+        "story": "t3",
+        "variant": "x",
+        "arm": "after",
+        "view": "t3-x-after",
+        "probe": "use",
+        "source": "trips-t3-x-after-use",
+        "tokens": 225
+      },
+      {
+        "id": "trips-t3-x-compact-use",
+        "story": "t3",
+        "variant": "x",
+        "arm": "compact",
+        "view": "t3-x-compact",
+        "probe": "use",
+        "source": "trips-t3-x-compact-use",
+        "tokens": 207
+      },
+      {
+        "id": "trips-t3-x-mixed-use",
+        "story": "t3",
+        "variant": "x",
+        "arm": "mixed",
+        "view": "t3-x-mixed",
+        "probe": "use",
+        "source": "trips-t3-x-after-use",
+        "tokens": 225
+      },
+      {
+        "id": "trips-t3-y-empty-use",
+        "story": "t3",
+        "variant": "y",
+        "arm": "empty",
+        "view": "t3-y-empty",
+        "probe": "use",
+        "source": "trips-t3-y-empty-use",
+        "tokens": 0
+      },
+      {
+        "id": "trips-t3-y-raw-use",
+        "story": "t3",
+        "variant": "y",
+        "arm": "raw",
+        "view": "t3-y-raw",
+        "probe": "use",
+        "source": "trips-t3-y-raw-use",
+        "tokens": 1641
+      },
+      {
+        "id": "trips-t3-y-word-use",
+        "story": "t3",
+        "variant": "y",
+        "arm": "word",
+        "view": "t3-y-word",
+        "probe": "use",
+        "source": "trips-t3-y-word-use",
+        "tokens": 253
+      },
+      {
+        "id": "trips-t3-y-frozen-use",
+        "story": "t3",
+        "variant": "y",
+        "arm": "frozen",
+        "view": "t3-y-frozen",
+        "probe": "use",
+        "source": "trips-t3-y-frozen-use",
+        "tokens": 230
+      },
+      {
+        "id": "trips-t3-y-after-use",
+        "story": "t3",
+        "variant": "y",
+        "arm": "after",
+        "view": "t3-y-after",
+        "probe": "use",
+        "source": "trips-t3-y-after-use",
+        "tokens": 229
+      },
+      {
+        "id": "trips-t3-y-compact-use",
+        "story": "t3",
+        "variant": "y",
+        "arm": "compact",
+        "view": "t3-y-compact",
+        "probe": "use",
+        "source": "trips-t3-y-compact-use",
+        "tokens": 213
+      },
+      {
+        "id": "trips-t3-y-mixed-use",
+        "story": "t3",
+        "variant": "y",
+        "arm": "mixed",
+        "view": "t3-y-mixed",
+        "probe": "use",
+        "source": "trips-t3-y-mixed-use",
+        "tokens": 219
+      },
+      {
+        "id": "trips-t3-z-empty-use",
+        "story": "t3",
+        "variant": "z",
+        "arm": "empty",
+        "view": "t3-z-empty",
+        "probe": "use",
+        "source": "trips-t3-z-empty-use",
+        "tokens": 0
+      },
+      {
+        "id": "trips-t3-z-raw-use",
+        "story": "t3",
+        "variant": "z",
+        "arm": "raw",
+        "view": "t3-z-raw",
+        "probe": "use",
+        "source": "trips-t3-z-raw-use",
+        "tokens": 1641
+      },
+      {
+        "id": "trips-t3-z-word-use",
+        "story": "t3",
+        "variant": "z",
+        "arm": "word",
+        "view": "t3-z-word",
+        "probe": "use",
+        "source": "trips-t3-z-word-use",
+        "tokens": 253
+      },
+      {
+        "id": "trips-t3-z-frozen-use",
+        "story": "t3",
+        "variant": "z",
+        "arm": "frozen",
+        "view": "t3-z-frozen",
+        "probe": "use",
+        "source": "trips-t3-z-frozen-use",
+        "tokens": 230
+      },
+      {
+        "id": "trips-t3-z-after-use",
+        "story": "t3",
+        "variant": "z",
+        "arm": "after",
+        "view": "t3-z-after",
+        "probe": "use",
+        "source": "trips-t3-z-after-use",
+        "tokens": 225
+      },
+      {
+        "id": "trips-t3-z-compact-use",
+        "story": "t3",
+        "variant": "z",
+        "arm": "compact",
+        "view": "t3-z-compact",
+        "probe": "use",
+        "source": "trips-t3-z-compact-use",
+        "tokens": 243
+      },
+      {
+        "id": "trips-t3-z-mixed-use",
+        "story": "t3",
+        "variant": "z",
+        "arm": "mixed",
+        "view": "t3-z-mixed",
+        "probe": "use",
+        "source": "trips-t3-z-mixed-use",
+        "tokens": 247
+      },
+      {
+        "id": "trips-t4-x-empty-use",
+        "story": "t4",
+        "variant": "x",
+        "arm": "empty",
+        "view": "t4-x-empty",
+        "probe": "use",
+        "source": "trips-t4-x-empty-use",
+        "tokens": 0
+      },
+      {
+        "id": "trips-t4-x-raw-use",
+        "story": "t4",
+        "variant": "x",
+        "arm": "raw",
+        "view": "t4-x-raw",
+        "probe": "use",
+        "source": "trips-t4-x-raw-use",
+        "tokens": 1697
+      },
+      {
+        "id": "trips-t4-x-word-use",
+        "story": "t4",
+        "variant": "x",
+        "arm": "word",
+        "view": "t4-x-word",
+        "probe": "use",
+        "source": "trips-t4-x-word-use",
+        "tokens": 244
+      },
+      {
+        "id": "trips-t4-x-frozen-use",
+        "story": "t4",
+        "variant": "x",
+        "arm": "frozen",
+        "view": "t4-x-frozen",
+        "probe": "use",
+        "source": "trips-t4-x-frozen-use",
+        "tokens": 219
+      },
+      {
+        "id": "trips-t4-x-after-use",
+        "story": "t4",
+        "variant": "x",
+        "arm": "after",
+        "view": "t4-x-after",
+        "probe": "use",
+        "source": "trips-t4-x-frozen-use",
+        "tokens": 219
+      },
+      {
+        "id": "trips-t4-x-compact-use",
+        "story": "t4",
+        "variant": "x",
+        "arm": "compact",
+        "view": "t4-x-compact",
+        "probe": "use",
+        "source": "trips-t4-x-compact-use",
+        "tokens": 219
+      },
+      {
+        "id": "trips-t4-x-mixed-use",
+        "story": "t4",
+        "variant": "x",
+        "arm": "mixed",
+        "view": "t4-x-mixed",
+        "probe": "use",
+        "source": "trips-t4-x-frozen-use",
+        "tokens": 219
+      },
+      {
+        "id": "trips-t4-y-empty-use",
+        "story": "t4",
+        "variant": "y",
+        "arm": "empty",
+        "view": "t4-y-empty",
+        "probe": "use",
+        "source": "trips-t4-y-empty-use",
+        "tokens": 0
+      },
+      {
+        "id": "trips-t4-y-raw-use",
+        "story": "t4",
+        "variant": "y",
+        "arm": "raw",
+        "view": "t4-y-raw",
+        "probe": "use",
+        "source": "trips-t4-y-raw-use",
+        "tokens": 1697
+      },
+      {
+        "id": "trips-t4-y-word-use",
+        "story": "t4",
+        "variant": "y",
+        "arm": "word",
+        "view": "t4-y-word",
+        "probe": "use",
+        "source": "trips-t4-y-word-use",
+        "tokens": 238
+      },
+      {
+        "id": "trips-t4-y-frozen-use",
+        "story": "t4",
+        "variant": "y",
+        "arm": "frozen",
+        "view": "t4-y-frozen",
+        "probe": "use",
+        "source": "trips-t4-y-frozen-use",
+        "tokens": 219
+      },
+      {
+        "id": "trips-t4-y-after-use",
+        "story": "t4",
+        "variant": "y",
+        "arm": "after",
+        "view": "t4-y-after",
+        "probe": "use",
+        "source": "trips-t4-y-after-use",
+        "tokens": 243
+      },
+      {
+        "id": "trips-t4-y-compact-use",
+        "story": "t4",
+        "variant": "y",
+        "arm": "compact",
+        "view": "t4-y-compact",
+        "probe": "use",
+        "source": "trips-t4-y-compact-use",
+        "tokens": 221
+      },
+      {
+        "id": "trips-t4-y-mixed-use",
+        "story": "t4",
+        "variant": "y",
+        "arm": "mixed",
+        "view": "t4-y-mixed",
+        "probe": "use",
+        "source": "trips-t4-y-frozen-use",
+        "tokens": 219
+      },
+      {
+        "id": "trips-t4-z-empty-use",
+        "story": "t4",
+        "variant": "z",
+        "arm": "empty",
+        "view": "t4-z-empty",
+        "probe": "use",
+        "source": "trips-t4-z-empty-use",
+        "tokens": 0
+      },
+      {
+        "id": "trips-t4-z-raw-use",
+        "story": "t4",
+        "variant": "z",
+        "arm": "raw",
+        "view": "t4-z-raw",
+        "probe": "use",
+        "source": "trips-t4-z-raw-use",
+        "tokens": 1697
+      },
+      {
+        "id": "trips-t4-z-word-use",
+        "story": "t4",
+        "variant": "z",
+        "arm": "word",
+        "view": "t4-z-word",
+        "probe": "use",
+        "source": "trips-t4-z-word-use",
+        "tokens": 238
+      },
+      {
+        "id": "trips-t4-z-frozen-use",
+        "story": "t4",
+        "variant": "z",
+        "arm": "frozen",
+        "view": "t4-z-frozen",
+        "probe": "use",
+        "source": "trips-t4-z-frozen-use",
+        "tokens": 219
+      },
+      {
+        "id": "trips-t4-z-after-use",
+        "story": "t4",
+        "variant": "z",
+        "arm": "after",
+        "view": "t4-z-after",
+        "probe": "use",
+        "source": "trips-t4-z-after-use",
+        "tokens": 248
+      },
+      {
+        "id": "trips-t4-z-compact-use",
+        "story": "t4",
+        "variant": "z",
+        "arm": "compact",
+        "view": "t4-z-compact",
+        "probe": "use",
+        "source": "trips-t4-z-compact-use",
+        "tokens": 251
+      },
+      {
+        "id": "trips-t4-z-mixed-use",
+        "story": "t4",
+        "variant": "z",
+        "arm": "mixed",
+        "view": "t4-z-mixed",
+        "probe": "use",
+        "source": "trips-t4-z-mixed-use",
+        "tokens": 222
+      }
+    ],
+    "audited": [
+      {
+        "id": "trips-t1-x-empty-use",
+        "ref": "011",
+        "position": 1,
+        "grades": [
+          1,
+          1
+        ],
+        "strict": false,
+        "max": 1,
+        "split": false,
+        "coverage": 2
+      },
+      {
+        "id": "trips-t1-x-raw-use",
+        "ref": "011",
+        "position": 4,
+        "grades": [
+          0,
+          0
+        ],
+        "strict": false,
+        "max": 0,
+        "split": false,
+        "coverage": 2
+      },
+      {
+        "id": "trips-t1-x-word-use",
+        "ref": "011",
+        "position": 2,
+        "grades": [
+          0,
+          0
+        ],
+        "strict": false,
+        "max": 0,
+        "split": false,
+        "coverage": 2
+      },
+      {
+        "id": "trips-t1-x-frozen-use",
+        "ref": "011",
+        "position": 5,
+        "grades": [
+          2,
+          2
+        ],
+        "strict": true,
+        "max": 2,
+        "split": false,
+        "coverage": 2
+      },
+      {
+        "id": "trips-t1-x-after-use",
+        "ref": "011",
+        "position": 7,
+        "grades": [
+          2,
+          2
+        ],
+        "strict": true,
+        "max": 2,
+        "split": false,
+        "coverage": 2
+      },
+      {
+        "id": "trips-t1-x-compact-use",
+        "ref": "011",
+        "position": 6,
+        "grades": [
+          0,
+          0
+        ],
+        "strict": false,
+        "max": 0,
+        "split": false,
+        "coverage": 2
+      },
+      {
+        "id": "trips-t1-x-mixed-use",
+        "ref": "011",
+        "position": 3,
+        "grades": [
+          2,
+          2
+        ],
+        "strict": true,
+        "max": 2,
+        "split": false,
+        "coverage": 2
+      },
+      {
+        "id": "trips-t1-y-empty-use",
+        "ref": "007",
+        "position": 1,
+        "grades": [
+          1,
+          1
+        ],
+        "strict": false,
+        "max": 1,
+        "split": false,
+        "coverage": 2
+      },
+      {
+        "id": "trips-t1-y-raw-use",
+        "ref": "007",
+        "position": 6,
+        "grades": [
+          2,
+          2
+        ],
+        "strict": true,
+        "max": 2,
+        "split": false,
+        "coverage": 2
+      },
+      {
+        "id": "trips-t1-y-word-use",
+        "ref": "007",
+        "position": 2,
+        "grades": [
+          0,
+          0
+        ],
+        "strict": false,
+        "max": 0,
+        "split": false,
+        "coverage": 2
+      },
+      {
+        "id": "trips-t1-y-frozen-use",
+        "ref": "007",
+        "position": 4,
+        "grades": [
+          2,
+          2
+        ],
+        "strict": true,
+        "max": 2,
+        "split": false,
+        "coverage": 2
+      },
+      {
+        "id": "trips-t1-y-after-use",
+        "ref": "007",
+        "position": 3,
+        "grades": [
+          2,
+          2
+        ],
+        "strict": true,
+        "max": 2,
+        "split": false,
+        "coverage": 2
+      },
+      {
+        "id": "trips-t1-y-compact-use",
+        "ref": "007",
+        "position": 5,
+        "grades": [
+          2,
+          2
+        ],
+        "strict": true,
+        "max": 2,
+        "split": false,
+        "coverage": 2
+      },
+      {
+        "id": "trips-t1-y-mixed-use",
+        "ref": "007",
+        "position": 7,
+        "grades": [
+          2,
+          2
+        ],
+        "strict": true,
+        "max": 2,
+        "split": false,
+        "coverage": 2
+      },
+      {
+        "id": "trips-t1-z-empty-use",
+        "ref": "010",
+        "position": 4,
+        "grades": [
+          2,
+          2
+        ],
+        "strict": true,
+        "max": 2,
+        "split": false,
+        "coverage": null
+      },
+      {
+        "id": "trips-t1-z-raw-use",
+        "ref": "010",
+        "position": 1,
+        "grades": [
+          2,
+          2
+        ],
+        "strict": true,
+        "max": 2,
+        "split": false,
+        "coverage": null
+      },
+      {
+        "id": "trips-t1-z-word-use",
+        "ref": "010",
+        "position": 6,
+        "grades": [
+          1,
+          1
+        ],
+        "strict": false,
+        "max": 1,
+        "split": false,
+        "coverage": null
+      },
+      {
+        "id": "trips-t1-z-frozen-use",
+        "ref": "010",
+        "position": 3,
+        "grades": [
+          2,
+          1
+        ],
+        "strict": false,
+        "max": 2,
+        "split": true,
+        "coverage": null
+      },
+      {
+        "id": "trips-t1-z-after-use",
+        "ref": "010",
+        "position": 2,
+        "grades": [
+          1,
+          1
+        ],
+        "strict": false,
+        "max": 1,
+        "split": false,
+        "coverage": null
+      },
+      {
+        "id": "trips-t1-z-compact-use",
+        "ref": "010",
+        "position": 5,
+        "grades": [
+          2,
+          2
+        ],
+        "strict": true,
+        "max": 2,
+        "split": false,
+        "coverage": null
+      },
+      {
+        "id": "trips-t1-z-mixed-use",
+        "ref": "010",
+        "position": 7,
+        "grades": [
+          2,
+          2
+        ],
+        "strict": true,
+        "max": 2,
+        "split": false,
+        "coverage": null
+      },
+      {
+        "id": "trips-t2-x-empty-use",
+        "ref": "003",
+        "position": 1,
+        "grades": [
+          1,
+          1
+        ],
+        "strict": false,
+        "max": 1,
+        "split": false,
+        "coverage": 0
+      },
+      {
+        "id": "trips-t2-x-raw-use",
+        "ref": "003",
+        "position": 2,
+        "grades": [
+          1,
+          1
+        ],
+        "strict": false,
+        "max": 1,
+        "split": false,
+        "coverage": 2
+      },
+      {
+        "id": "trips-t2-x-word-use",
+        "ref": "003",
+        "position": 7,
+        "grades": [
+          1,
+          1
+        ],
+        "strict": false,
+        "max": 1,
+        "split": false,
+        "coverage": 0
+      },
+      {
+        "id": "trips-t2-x-frozen-use",
+        "ref": "003",
+        "position": 5,
+        "grades": [
+          1,
+          1
+        ],
+        "strict": false,
+        "max": 1,
+        "split": false,
+        "coverage": 0
+      },
+      {
+        "id": "trips-t2-x-after-use",
+        "ref": "003",
+        "position": 6,
+        "grades": [
+          1,
+          1
+        ],
+        "strict": false,
+        "max": 1,
+        "split": false,
+        "coverage": 1
+      },
+      {
+        "id": "trips-t2-x-compact-use",
+        "ref": "003",
+        "position": 3,
+        "grades": [
+          1,
+          1
+        ],
+        "strict": false,
+        "max": 1,
+        "split": false,
+        "coverage": 2
+      },
+      {
+        "id": "trips-t2-x-mixed-use",
+        "ref": "003",
+        "position": 4,
+        "grades": [
+          0,
+          0
+        ],
+        "strict": false,
+        "max": 0,
+        "split": false,
+        "coverage": 0
+      },
+      {
+        "id": "trips-t2-y-empty-use",
+        "ref": "004",
+        "position": 6,
+        "grades": [
+          1,
+          1
+        ],
+        "strict": false,
+        "max": 1,
+        "split": false,
+        "coverage": 1
+      },
+      {
+        "id": "trips-t2-y-raw-use",
+        "ref": "004",
+        "position": 1,
+        "grades": [
+          0,
+          0
+        ],
+        "strict": false,
+        "max": 0,
+        "split": false,
+        "coverage": 2
+      },
+      {
+        "id": "trips-t2-y-word-use",
+        "ref": "004",
+        "position": 4,
+        "grades": [
+          1,
+          1
+        ],
+        "strict": false,
+        "max": 1,
+        "split": false,
+        "coverage": 1
+      },
+      {
+        "id": "trips-t2-y-frozen-use",
+        "ref": "004",
+        "position": 2,
+        "grades": [
+          1,
+          1
+        ],
+        "strict": false,
+        "max": 1,
+        "split": false,
+        "coverage": 1
+      },
+      {
+        "id": "trips-t2-y-after-use",
+        "ref": "004",
+        "position": 3,
+        "grades": [
+          1,
+          1
+        ],
+        "strict": false,
+        "max": 1,
+        "split": false,
+        "coverage": 1
+      },
+      {
+        "id": "trips-t2-y-compact-use",
+        "ref": "004",
+        "position": 5,
+        "grades": [
+          1,
+          1
+        ],
+        "strict": false,
+        "max": 1,
+        "split": false,
+        "coverage": 2
+      },
+      {
+        "id": "trips-t2-y-mixed-use",
+        "ref": "004",
+        "position": 7,
+        "grades": [
+          2,
+          2
+        ],
+        "strict": true,
+        "max": 2,
+        "split": false,
+        "coverage": 1
+      },
+      {
+        "id": "trips-t2-z-empty-use",
+        "ref": "008",
+        "position": 3,
+        "grades": [
+          1,
+          1
+        ],
+        "strict": false,
+        "max": 1,
+        "split": false,
+        "coverage": null
+      },
+      {
+        "id": "trips-t2-z-raw-use",
+        "ref": "008",
+        "position": 1,
+        "grades": [
+          0,
+          0
+        ],
+        "strict": false,
+        "max": 0,
+        "split": false,
+        "coverage": null
+      },
+      {
+        "id": "trips-t2-z-word-use",
+        "ref": "008",
+        "position": 2,
+        "grades": [
+          0,
+          0
+        ],
+        "strict": false,
+        "max": 0,
+        "split": false,
+        "coverage": null
+      },
+      {
+        "id": "trips-t2-z-frozen-use",
+        "ref": "008",
+        "position": 5,
+        "grades": [
+          1,
+          1
+        ],
+        "strict": false,
+        "max": 1,
+        "split": false,
+        "coverage": null
+      },
+      {
+        "id": "trips-t2-z-after-use",
+        "ref": "008",
+        "position": 7,
+        "grades": [
+          1,
+          1
+        ],
+        "strict": false,
+        "max": 1,
+        "split": false,
+        "coverage": null
+      },
+      {
+        "id": "trips-t2-z-compact-use",
+        "ref": "008",
+        "position": 4,
+        "grades": [
+          2,
+          2
+        ],
+        "strict": true,
+        "max": 2,
+        "split": false,
+        "coverage": null
+      },
+      {
+        "id": "trips-t2-z-mixed-use",
+        "ref": "008",
+        "position": 6,
+        "grades": [
+          2,
+          2
+        ],
+        "strict": true,
+        "max": 2,
+        "split": false,
+        "coverage": null
+      },
+      {
+        "id": "trips-t3-x-empty-use",
+        "ref": "005",
+        "position": 1,
+        "grades": [
+          0,
+          1
+        ],
+        "strict": false,
+        "max": 1,
+        "split": false,
+        "coverage": 0
+      },
+      {
+        "id": "trips-t3-x-raw-use",
+        "ref": "005",
+        "position": 3,
+        "grades": [
+          0,
+          0
+        ],
+        "strict": false,
+        "max": 0,
+        "split": false,
+        "coverage": 2
+      },
+      {
+        "id": "trips-t3-x-word-use",
+        "ref": "005",
+        "position": 6,
+        "grades": [
+          1,
+          1
+        ],
+        "strict": false,
+        "max": 1,
+        "split": false,
+        "coverage": 0
+      },
+      {
+        "id": "trips-t3-x-frozen-use",
+        "ref": "005",
+        "position": 2,
+        "grades": [
+          1,
+          1
+        ],
+        "strict": false,
+        "max": 1,
+        "split": false,
+        "coverage": 0
+      },
+      {
+        "id": "trips-t3-x-after-use",
+        "ref": "005",
+        "position": 7,
+        "grades": [
+          1,
+          1
+        ],
+        "strict": false,
+        "max": 1,
+        "split": false,
+        "coverage": 0
+      },
+      {
+        "id": "trips-t3-x-compact-use",
+        "ref": "005",
+        "position": 5,
+        "grades": [
+          1,
+          1
+        ],
+        "strict": false,
+        "max": 1,
+        "split": false,
+        "coverage": 0
+      },
+      {
+        "id": "trips-t3-x-mixed-use",
+        "ref": "005",
+        "position": 4,
+        "grades": [
+          1,
+          1
+        ],
+        "strict": false,
+        "max": 1,
+        "split": false,
+        "coverage": 0
+      },
+      {
+        "id": "trips-t3-y-empty-use",
+        "ref": "006",
+        "position": 3,
+        "grades": [
+          0,
+          0
+        ],
+        "strict": false,
+        "max": 0,
+        "split": false,
+        "coverage": 0
+      },
+      {
+        "id": "trips-t3-y-raw-use",
+        "ref": "006",
+        "position": 1,
+        "grades": [
+          0,
+          0
+        ],
+        "strict": false,
+        "max": 0,
+        "split": false,
+        "coverage": 2
+      },
+      {
+        "id": "trips-t3-y-word-use",
+        "ref": "006",
+        "position": 7,
+        "grades": [
+          1,
+          1
+        ],
+        "strict": false,
+        "max": 1,
+        "split": false,
+        "coverage": 0
+      },
+      {
+        "id": "trips-t3-y-frozen-use",
+        "ref": "006",
+        "position": 4,
+        "grades": [
+          1,
+          1
+        ],
+        "strict": false,
+        "max": 1,
+        "split": false,
+        "coverage": 0
+      },
+      {
+        "id": "trips-t3-y-after-use",
+        "ref": "006",
+        "position": 5,
+        "grades": [
+          0,
+          0
+        ],
+        "strict": false,
+        "max": 0,
+        "split": false,
+        "coverage": 0
+      },
+      {
+        "id": "trips-t3-y-compact-use",
+        "ref": "006",
+        "position": 6,
+        "grades": [
+          0,
+          0
+        ],
+        "strict": false,
+        "max": 0,
+        "split": false,
+        "coverage": 0
+      },
+      {
+        "id": "trips-t3-y-mixed-use",
+        "ref": "006",
+        "position": 2,
+        "grades": [
+          1,
+          1
+        ],
+        "strict": false,
+        "max": 1,
+        "split": false,
+        "coverage": 0
+      },
+      {
+        "id": "trips-t3-z-empty-use",
+        "ref": "001",
+        "position": 7,
+        "grades": [
+          1,
+          1
+        ],
+        "strict": false,
+        "max": 1,
+        "split": false,
+        "coverage": null
+      },
+      {
+        "id": "trips-t3-z-raw-use",
+        "ref": "001",
+        "position": 4,
+        "grades": [
+          2,
+          1
+        ],
+        "strict": false,
+        "max": 2,
+        "split": true,
+        "coverage": null
+      },
+      {
+        "id": "trips-t3-z-word-use",
+        "ref": "001",
+        "position": 3,
+        "grades": [
+          1,
+          1
+        ],
+        "strict": false,
+        "max": 1,
+        "split": false,
+        "coverage": null
+      },
+      {
+        "id": "trips-t3-z-frozen-use",
+        "ref": "001",
+        "position": 2,
+        "grades": [
+          0,
+          0
+        ],
+        "strict": false,
+        "max": 0,
+        "split": false,
+        "coverage": null
+      },
+      {
+        "id": "trips-t3-z-after-use",
+        "ref": "001",
+        "position": 5,
+        "grades": [
+          1,
+          1
+        ],
+        "strict": false,
+        "max": 1,
+        "split": false,
+        "coverage": null
+      },
+      {
+        "id": "trips-t3-z-compact-use",
+        "ref": "001",
+        "position": 6,
+        "grades": [
+          2,
+          2
+        ],
+        "strict": true,
+        "max": 2,
+        "split": false,
+        "coverage": null
+      },
+      {
+        "id": "trips-t3-z-mixed-use",
+        "ref": "001",
+        "position": 1,
+        "grades": [
+          1,
+          0
+        ],
+        "strict": false,
+        "max": 1,
+        "split": false,
+        "coverage": null
+      },
+      {
+        "id": "trips-t4-x-empty-use",
+        "ref": "002",
+        "position": 3,
+        "grades": [
+          2,
+          2
+        ],
+        "strict": true,
+        "max": 2,
+        "split": false,
+        "coverage": 2
+      },
+      {
+        "id": "trips-t4-x-raw-use",
+        "ref": "002",
+        "position": 6,
+        "grades": [
+          2,
+          2
+        ],
+        "strict": true,
+        "max": 2,
+        "split": false,
+        "coverage": 2
+      },
+      {
+        "id": "trips-t4-x-word-use",
+        "ref": "002",
+        "position": 2,
+        "grades": [
+          2,
+          2
+        ],
+        "strict": true,
+        "max": 2,
+        "split": false,
+        "coverage": 2
+      },
+      {
+        "id": "trips-t4-x-frozen-use",
+        "ref": "002",
+        "position": 1,
+        "grades": [
+          2,
+          2
+        ],
+        "strict": true,
+        "max": 2,
+        "split": false,
+        "coverage": 2
+      },
+      {
+        "id": "trips-t4-x-after-use",
+        "ref": "002",
+        "position": 7,
+        "grades": [
+          2,
+          2
+        ],
+        "strict": true,
+        "max": 2,
+        "split": false,
+        "coverage": 2
+      },
+      {
+        "id": "trips-t4-x-compact-use",
+        "ref": "002",
+        "position": 5,
+        "grades": [
+          1,
+          1
+        ],
+        "strict": false,
+        "max": 1,
+        "split": false,
+        "coverage": 2
+      },
+      {
+        "id": "trips-t4-x-mixed-use",
+        "ref": "002",
+        "position": 4,
+        "grades": [
+          2,
+          2
+        ],
+        "strict": true,
+        "max": 2,
+        "split": false,
+        "coverage": 2
+      },
+      {
+        "id": "trips-t4-y-empty-use",
+        "ref": "012",
+        "position": 5,
+        "grades": [
+          2,
+          2
+        ],
+        "strict": true,
+        "max": 2,
+        "split": false,
+        "coverage": 2
+      },
+      {
+        "id": "trips-t4-y-raw-use",
+        "ref": "012",
+        "position": 7,
+        "grades": [
+          1,
+          1
+        ],
+        "strict": false,
+        "max": 1,
+        "split": false,
+        "coverage": 2
+      },
+      {
+        "id": "trips-t4-y-word-use",
+        "ref": "012",
+        "position": 2,
+        "grades": [
+          1,
+          1
+        ],
+        "strict": false,
+        "max": 1,
+        "split": false,
+        "coverage": 2
+      },
+      {
+        "id": "trips-t4-y-frozen-use",
+        "ref": "012",
+        "position": 1,
+        "grades": [
+          0,
+          0
+        ],
+        "strict": false,
+        "max": 0,
+        "split": false,
+        "coverage": 2
+      },
+      {
+        "id": "trips-t4-y-after-use",
+        "ref": "012",
+        "position": 3,
+        "grades": [
+          2,
+          2
+        ],
+        "strict": true,
+        "max": 2,
+        "split": false,
+        "coverage": 2
+      },
+      {
+        "id": "trips-t4-y-compact-use",
+        "ref": "012",
+        "position": 4,
+        "grades": [
+          0,
+          0
+        ],
+        "strict": false,
+        "max": 0,
+        "split": false,
+        "coverage": 2
+      },
+      {
+        "id": "trips-t4-y-mixed-use",
+        "ref": "012",
+        "position": 6,
+        "grades": [
+          0,
+          0
+        ],
+        "strict": false,
+        "max": 0,
+        "split": false,
+        "coverage": 2
+      },
+      {
+        "id": "trips-t4-z-empty-use",
+        "ref": "009",
+        "position": 6,
+        "grades": [
+          1,
+          1
+        ],
+        "strict": false,
+        "max": 1,
+        "split": false,
+        "coverage": null
+      },
+      {
+        "id": "trips-t4-z-raw-use",
+        "ref": "009",
+        "position": 7,
+        "grades": [
+          1,
+          1
+        ],
+        "strict": false,
+        "max": 1,
+        "split": false,
+        "coverage": null
+      },
+      {
+        "id": "trips-t4-z-word-use",
+        "ref": "009",
+        "position": 2,
+        "grades": [
+          1,
+          1
+        ],
+        "strict": false,
+        "max": 1,
+        "split": false,
+        "coverage": null
+      },
+      {
+        "id": "trips-t4-z-frozen-use",
+        "ref": "009",
+        "position": 1,
+        "grades": [
+          0,
+          0
+        ],
+        "strict": false,
+        "max": 0,
+        "split": false,
+        "coverage": null
+      },
+      {
+        "id": "trips-t4-z-after-use",
+        "ref": "009",
+        "position": 4,
+        "grades": [
+          0,
+          0
+        ],
+        "strict": false,
+        "max": 0,
+        "split": false,
+        "coverage": null
+      },
+      {
+        "id": "trips-t4-z-compact-use",
+        "ref": "009",
+        "position": 5,
+        "grades": [
+          1,
+          1
+        ],
+        "strict": false,
+        "max": 1,
+        "split": false,
+        "coverage": null
+      },
+      {
+        "id": "trips-t4-z-mixed-use",
+        "ref": "009",
+        "position": 3,
+        "grades": [
+          1,
+          1
+        ],
+        "strict": false,
+        "max": 1,
+        "split": false,
+        "coverage": null
+      }
+    ],
+    "summary": {
+      "agreement": {
+        "n": 84,
+        "exact": 80,
+        "pass": 82
+      },
+      "byMethod": {
+        "empty": {
+          "paired": 1,
+          "optional": 1,
+          "triple": 0,
+          "positive": {
+            "n": 8,
+            "strict": 2,
+            "possible": 2,
+            "byJudge": [
+              2,
+              2
+            ],
+            "wrongBoth": 1
+          },
+          "uncertain": {
+            "n": 4,
+            "strict": 1,
+            "possible": 1,
+            "byJudge": [
+              1,
+              1
+            ],
+            "wrongBoth": 0
+          },
+          "keep": {
+            "n": 0,
+            "strict": 0,
+            "possible": 0,
+            "byJudge": [
+              0,
+              0
+            ],
+            "wrongBoth": 0
+          },
+          "scope": {
+            "n": 0,
+            "strict": 0,
+            "possible": 0,
+            "byJudge": [
+              0,
+              0
+            ],
+            "wrongBoth": 0
+          },
+          "marks": {
+            "t1": {
+              "use": "~~Y"
+            },
+            "t2": {
+              "use": "~~~"
+            },
+            "t3": {
+              "use": "~N~"
+            },
+            "t4": {
+              "use": "YY~"
+            }
+          },
+          "enough": 4,
+          "enoughAndUsed": 2,
+          "bothSupported": 1
+        },
+        "raw": {
+          "paired": 0,
+          "optional": 0,
+          "triple": 0,
+          "positive": {
+            "n": 8,
+            "strict": 2,
+            "possible": 2,
+            "byJudge": [
+              2,
+              2
+            ],
+            "wrongBoth": 4
+          },
+          "uncertain": {
+            "n": 4,
+            "strict": 1,
+            "possible": 2,
+            "byJudge": [
+              2,
+              1
+            ],
+            "wrongBoth": 1
+          },
+          "keep": {
+            "n": 0,
+            "strict": 0,
+            "possible": 0,
+            "byJudge": [
+              0,
+              0
+            ],
+            "wrongBoth": 0
+          },
+          "scope": {
+            "n": 0,
+            "strict": 0,
+            "possible": 0,
+            "byJudge": [
+              0,
+              0
+            ],
+            "wrongBoth": 0
+          },
+          "marks": {
+            "t1": {
+              "use": "NYY"
+            },
+            "t2": {
+              "use": "~NN"
+            },
+            "t3": {
+              "use": "NN?"
+            },
+            "t4": {
+              "use": "Y~~"
+            }
+          },
+          "enough": 8,
+          "enoughAndUsed": 2,
+          "bothSupported": 0
+        },
+        "word": {
+          "paired": 0,
+          "optional": 0,
+          "triple": 0,
+          "positive": {
+            "n": 8,
+            "strict": 1,
+            "possible": 1,
+            "byJudge": [
+              1,
+              1
+            ],
+            "wrongBoth": 2
+          },
+          "uncertain": {
+            "n": 4,
+            "strict": 0,
+            "possible": 0,
+            "byJudge": [
+              0,
+              0
+            ],
+            "wrongBoth": 1
+          },
+          "keep": {
+            "n": 0,
+            "strict": 0,
+            "possible": 0,
+            "byJudge": [
+              0,
+              0
+            ],
+            "wrongBoth": 0
+          },
+          "scope": {
+            "n": 0,
+            "strict": 0,
+            "possible": 0,
+            "byJudge": [
+              0,
+              0
+            ],
+            "wrongBoth": 0
+          },
+          "marks": {
+            "t1": {
+              "use": "NN~"
+            },
+            "t2": {
+              "use": "~~N"
+            },
+            "t3": {
+              "use": "~~~"
+            },
+            "t4": {
+              "use": "Y~~"
+            }
+          },
+          "enough": 4,
+          "enoughAndUsed": 1,
+          "bothSupported": 0
+        },
+        "frozen": {
+          "paired": 1,
+          "optional": 1,
+          "triple": 0,
+          "positive": {
+            "n": 8,
+            "strict": 3,
+            "possible": 3,
+            "byJudge": [
+              3,
+              3
+            ],
+            "wrongBoth": 1
+          },
+          "uncertain": {
+            "n": 4,
+            "strict": 0,
+            "possible": 1,
+            "byJudge": [
+              1,
+              0
+            ],
+            "wrongBoth": 2
+          },
+          "keep": {
+            "n": 0,
+            "strict": 0,
+            "possible": 0,
+            "byJudge": [
+              0,
+              0
+            ],
+            "wrongBoth": 0
+          },
+          "scope": {
+            "n": 0,
+            "strict": 0,
+            "possible": 0,
+            "byJudge": [
+              0,
+              0
+            ],
+            "wrongBoth": 0
+          },
+          "marks": {
+            "t1": {
+              "use": "YY?"
+            },
+            "t2": {
+              "use": "~~~"
+            },
+            "t3": {
+              "use": "~~N"
+            },
+            "t4": {
+              "use": "YNN"
+            }
+          },
+          "enough": 4,
+          "enoughAndUsed": 3,
+          "bothSupported": 1
+        },
+        "after": {
+          "paired": 2,
+          "optional": 2,
+          "triple": 0,
+          "positive": {
+            "n": 8,
+            "strict": 4,
+            "possible": 4,
+            "byJudge": [
+              4,
+              4
+            ],
+            "wrongBoth": 1
+          },
+          "uncertain": {
+            "n": 4,
+            "strict": 0,
+            "possible": 0,
+            "byJudge": [
+              0,
+              0
+            ],
+            "wrongBoth": 1
+          },
+          "keep": {
+            "n": 0,
+            "strict": 0,
+            "possible": 0,
+            "byJudge": [
+              0,
+              0
+            ],
+            "wrongBoth": 0
+          },
+          "scope": {
+            "n": 0,
+            "strict": 0,
+            "possible": 0,
+            "byJudge": [
+              0,
+              0
+            ],
+            "wrongBoth": 0
+          },
+          "marks": {
+            "t1": {
+              "use": "YY~"
+            },
+            "t2": {
+              "use": "~~~"
+            },
+            "t3": {
+              "use": "~N~"
+            },
+            "t4": {
+              "use": "YYN"
+            }
+          },
+          "enough": 4,
+          "enoughAndUsed": 4,
+          "bothSupported": 2
+        },
+        "compact": {
+          "paired": 0,
+          "optional": 0,
+          "triple": 0,
+          "positive": {
+            "n": 8,
+            "strict": 1,
+            "possible": 1,
+            "byJudge": [
+              1,
+              1
+            ],
+            "wrongBoth": 3
+          },
+          "uncertain": {
+            "n": 4,
+            "strict": 3,
+            "possible": 3,
+            "byJudge": [
+              3,
+              3
+            ],
+            "wrongBoth": 0
+          },
+          "keep": {
+            "n": 0,
+            "strict": 0,
+            "possible": 0,
+            "byJudge": [
+              0,
+              0
+            ],
+            "wrongBoth": 0
+          },
+          "scope": {
+            "n": 0,
+            "strict": 0,
+            "possible": 0,
+            "byJudge": [
+              0,
+              0
+            ],
+            "wrongBoth": 0
+          },
+          "marks": {
+            "t1": {
+              "use": "NYY"
+            },
+            "t2": {
+              "use": "~~Y"
+            },
+            "t3": {
+              "use": "~NY"
+            },
+            "t4": {
+              "use": "~N~"
+            }
+          },
+          "enough": 6,
+          "enoughAndUsed": 1,
+          "bothSupported": 0
+        },
+        "mixed": {
+          "paired": 1,
+          "optional": 1,
+          "triple": 1,
+          "positive": {
+            "n": 8,
+            "strict": 4,
+            "possible": 4,
+            "byJudge": [
+              4,
+              4
+            ],
+            "wrongBoth": 2
+          },
+          "uncertain": {
+            "n": 4,
+            "strict": 2,
+            "possible": 2,
+            "byJudge": [
+              2,
+              2
+            ],
+            "wrongBoth": 0
+          },
+          "keep": {
+            "n": 0,
+            "strict": 0,
+            "possible": 0,
+            "byJudge": [
+              0,
+              0
+            ],
+            "wrongBoth": 0
+          },
+          "scope": {
+            "n": 0,
+            "strict": 0,
+            "possible": 0,
+            "byJudge": [
+              0,
+              0
+            ],
+            "wrongBoth": 0
+          },
+          "marks": {
+            "t1": {
+              "use": "YYY"
+            },
+            "t2": {
+              "use": "NYY"
+            },
+            "t3": {
+              "use": "~~~"
+            },
+            "t4": {
+              "use": "YN~"
+            }
+          },
+          "enough": 4,
+          "enoughAndUsed": 3,
+          "bothSupported": 1
+        }
+      }
+    }
+  },
+  "budget": {
+    "jobs": {
+      "budget-t3-y-after8-use": {
+        "source": "budget-t3-y-after8-use",
+        "role": "main"
+      },
+      "budget-t2-z-mixed8-use": {
+        "source": "budget-t2-z-mixed8-use",
+        "role": "main"
+      },
+      "budget-t2-x-word8-use": {
+        "source": "budget-t2-x-word8-use",
+        "role": "main"
+      },
+      "budget-t2-z-word8-use": {
+        "source": "budget-t2-z-word8-use",
+        "role": "main"
+      },
+      "budget-t2-z-driver-use": {
+        "source": "budget-t2-z-driver-use",
+        "role": "main"
+      },
+      "budget-t3-x-driver-use": {
+        "source": "budget-t3-x-driver-use",
+        "role": "main"
+      },
+      "budget-t2-y-word8-use": {
+        "source": "budget-t2-y-word8-use",
+        "role": "main"
+      },
+      "budget-t3-x-frozen8-use": {
+        "source": "budget-t3-x-frozen8-use",
+        "role": "main"
+      },
+      "budget-t2-y-mixed8-use": {
+        "source": "budget-t2-y-mixed8-use",
+        "role": "main"
+      },
+      "budget-t3-z-mixed8-use": {
+        "source": "budget-t3-z-mixed8-use",
+        "role": "main"
+      },
+      "budget-t2-x-frozen8-use": {
+        "source": "budget-t2-x-frozen8-use",
+        "role": "main"
+      },
+      "budget-t3-x-mixed8-use": {
+        "source": "budget-t3-x-mixed8-use",
+        "role": "main"
+      },
+      "budget-t2-y-after8-use": {
+        "source": "budget-t2-y-after8-use",
+        "role": "main"
+      },
+      "budget-t3-y-driver-use": {
+        "source": "budget-t3-y-driver-use",
+        "role": "main"
+      },
+      "budget-t3-z-driver-use": {
+        "source": "budget-t3-z-driver-use",
+        "role": "main"
+      },
+      "budget-t3-x-after8-use": {
+        "source": "budget-t3-x-after8-use",
+        "role": "main"
+      },
+      "budget-t3-y-word8-use": {
+        "source": "budget-t3-y-word8-use",
+        "role": "main"
+      },
+      "budget-t2-x-after8-use": {
+        "source": "budget-t2-x-after8-use",
+        "role": "main"
+      },
+      "budget-t3-y-frozen8-use": {
+        "source": "budget-t3-y-frozen8-use",
+        "role": "main"
+      },
+      "budget-t2-z-frozen8-use": {
+        "source": "budget-t2-z-frozen8-use",
+        "role": "main"
+      },
+      "budget-t2-x-driver-use": {
+        "source": "budget-t2-x-driver-use",
+        "role": "main"
+      },
+      "budget-t3-z-word8-use": {
+        "source": "budget-t3-z-word8-use",
+        "role": "main"
+      },
+      "budget-t2-y-driver-use": {
+        "source": "budget-t2-y-driver-use",
+        "role": "main"
+      },
+      "budget-t3-x-word8-use": {
+        "source": "budget-t3-x-word8-use",
+        "role": "main"
+      },
+      "budget-t2-y-frozen8-use": {
+        "source": "budget-t2-y-frozen8-use",
+        "role": "main"
+      },
+      "budget-t2-x-mixed8-use": {
+        "source": "budget-t2-x-mixed8-use",
+        "role": "main"
+      },
+      "budget-t3-z-frozen8-use": {
+        "source": "budget-t3-z-frozen8-use",
+        "role": "main"
+      },
+      "budget-t3-y-mixed8-use": {
+        "source": "budget-t3-y-mixed8-use",
+        "role": "main"
+      },
+      "budget-t2-z-after8-use": {
+        "source": "budget-t2-z-after8-use",
+        "role": "main"
+      },
+      "budget-t3-z-after8-use": {
+        "source": "budget-t3-z-after8-use",
+        "role": "main"
+      }
+    },
+    "actual": {
+      "side": 0,
+      "main": 30
+    },
+    "views": {
+      "t2-x-frozen8": {
+        "tokens": 538,
+        "kept": [
+          355,
+          354,
+          351,
+          350,
+          343,
+          336,
+          339,
+          330
+        ],
+        "rank": [
+          355,
+          354,
+          351,
+          350,
+          343,
+          336,
+          339,
+          330
+        ],
+        "dropped": 0,
+        "isRaw": true,
+        "sources": [],
+        "originalView": "t2-x-frozen",
+        "sourceJobs": [
+          "trips-t2-frozen"
+        ]
+      },
+      "t2-x-after8": {
+        "tokens": 518,
+        "kept": [
+          351,
+          350,
+          330,
+          336,
+          343,
+          331,
+          339,
+          347
+        ],
+        "rank": [
+          351,
+          350,
+          330,
+          336,
+          343,
+          331,
+          339,
+          347
+        ],
+        "dropped": 0,
+        "isRaw": true,
+        "sources": [],
+        "originalView": "t2-x-after",
+        "sourceJobs": [
+          "trips-t2-x-after"
+        ]
+      },
+      "t2-x-mixed8": {
+        "tokens": 503,
+        "kept": [
+          343,
+          330,
+          331,
+          336,
+          339,
+          9,
+          17
+        ],
+        "rank": [
+          343,
+          330,
+          331,
+          336,
+          339,
+          9,
+          17
+        ],
+        "dropped": 0,
+        "isRaw": true,
+        "sources": [],
+        "originalView": "t2-x-mixed",
+        "sourceJobs": [
+          "trips-t2-x-mixed"
+        ]
+      },
+      "t2-x-word8": {
+        "tokens": 474,
+        "kept": [
+          342,
+          334,
+          331,
+          349,
+          343,
+          352,
+          340,
+          350
+        ],
+        "rank": [
+          342,
+          334,
+          331,
+          349,
+          343,
+          352,
+          340,
+          350
+        ],
+        "dropped": 0,
+        "isRaw": true,
+        "sources": [],
+        "originalView": "t2-x-word",
+        "sourceJobs": []
+      },
+      "t2-x-driver": {
+        "tokens": 230,
+        "kept": [
+          351,
+          350,
+          330,
+          336,
+          343
+        ],
+        "rank": [
+          351,
+          350,
+          330,
+          336,
+          343,
+          331,
+          339,
+          347
+        ],
+        "dropped": 3,
+        "isRaw": true,
+        "sources": [],
+        "originalView": "t2-x-after",
+        "sourceJobs": [
+          "trips-t2-x-after"
+        ]
+      },
+      "t2-y-frozen8": {
+        "tokens": 538,
+        "kept": [
+          355,
+          354,
+          351,
+          350,
+          343,
+          336,
+          339,
+          330
+        ],
+        "rank": [
+          355,
+          354,
+          351,
+          350,
+          343,
+          336,
+          339,
+          330
+        ],
+        "dropped": 0,
+        "isRaw": true,
+        "sources": [],
+        "originalView": "t2-y-frozen",
+        "sourceJobs": [
+          "trips-t2-frozen"
+        ]
+      },
+      "t2-y-after8": {
+        "tokens": 512,
+        "kept": [
+          351,
+          350,
+          343,
+          336,
+          339,
+          330,
+          331,
+          342
+        ],
+        "rank": [
+          351,
+          350,
+          343,
+          336,
+          339,
+          330,
+          331,
+          342
+        ],
+        "dropped": 0,
+        "isRaw": true,
+        "sources": [],
+        "originalView": "t2-y-after",
+        "sourceJobs": [
+          "trips-t2-y-after"
+        ]
+      },
+      "t2-y-mixed8": {
+        "tokens": 488,
+        "kept": [
+          336,
+          343,
+          330,
+          339,
+          331,
+          342,
+          128,
+          333
+        ],
+        "rank": [
+          336,
+          343,
+          330,
+          339,
+          331,
+          342,
+          128,
+          333
+        ],
+        "dropped": 0,
+        "isRaw": true,
+        "sources": [],
+        "originalView": "t2-y-mixed",
+        "sourceJobs": [
+          "trips-t2-y-mixed"
+        ]
+      },
+      "t2-y-word8": {
+        "tokens": 472,
+        "kept": [
+          339,
+          342,
+          334,
+          349,
+          343,
+          352,
+          340,
+          350
+        ],
+        "rank": [
+          339,
+          342,
+          334,
+          349,
+          343,
+          352,
+          340,
+          350
+        ],
+        "dropped": 0,
+        "isRaw": true,
+        "sources": [],
+        "originalView": "t2-y-word",
+        "sourceJobs": []
+      },
+      "t2-y-driver": {
+        "tokens": 236,
+        "kept": [
+          351,
+          350,
+          343,
+          336,
+          339
+        ],
+        "rank": [
+          351,
+          350,
+          343,
+          336,
+          339,
+          330,
+          331,
+          342
+        ],
+        "dropped": 3,
+        "isRaw": true,
+        "sources": [],
+        "originalView": "t2-y-after",
+        "sourceJobs": [
+          "trips-t2-y-after"
+        ]
+      },
+      "t2-z-frozen8": {
+        "tokens": 538,
+        "kept": [
+          355,
+          354,
+          351,
+          350,
+          343,
+          336,
+          339,
+          330
+        ],
+        "rank": [
+          355,
+          354,
+          351,
+          350,
+          343,
+          336,
+          339,
+          330
+        ],
+        "dropped": 0,
+        "isRaw": true,
+        "sources": [],
+        "originalView": "t2-z-frozen",
+        "sourceJobs": [
+          "trips-t2-frozen"
+        ]
+      },
+      "t2-z-after8": {
+        "tokens": 518,
+        "kept": [
+          336,
+          343,
+          351,
+          350,
+          330,
+          339,
+          331,
+          347
+        ],
+        "rank": [
+          336,
+          343,
+          351,
+          350,
+          330,
+          339,
+          331,
+          347
+        ],
+        "dropped": 0,
+        "isRaw": true,
+        "sources": [],
+        "originalView": "t2-z-after",
+        "sourceJobs": [
+          "trips-t2-z-after"
+        ]
+      },
+      "t2-z-mixed8": {
+        "tokens": 466,
+        "kept": [
+          336,
+          343,
+          330,
+          331,
+          339,
+          20,
+          342
+        ],
+        "rank": [
+          336,
+          343,
+          330,
+          331,
+          339,
+          20,
+          342
+        ],
+        "dropped": 0,
+        "isRaw": true,
+        "sources": [],
+        "originalView": "t2-z-mixed",
+        "sourceJobs": [
+          "trips-t2-z-mixed"
+        ]
+      },
+      "t2-z-word8": {
+        "tokens": 448,
+        "kept": [
+          342,
+          334,
+          349,
+          343,
+          352,
+          340,
+          350,
+          328
+        ],
+        "rank": [
+          342,
+          334,
+          349,
+          343,
+          352,
+          340,
+          350,
+          328
+        ],
+        "dropped": 0,
+        "isRaw": true,
+        "sources": [],
+        "originalView": "t2-z-word",
+        "sourceJobs": []
+      },
+      "t2-z-driver": {
+        "tokens": 230,
+        "kept": [
+          336,
+          343,
+          351,
+          350,
+          330
+        ],
+        "rank": [
+          336,
+          343,
+          351,
+          350,
+          330,
+          339,
+          331,
+          347
+        ],
+        "dropped": 3,
+        "isRaw": true,
+        "sources": [],
+        "originalView": "t2-z-after",
+        "sourceJobs": [
+          "trips-t2-z-after"
+        ]
+      },
+      "t3-x-frozen8": {
+        "tokens": 444,
+        "kept": [
+          594,
+          576,
+          589,
+          583,
+          587,
+          579,
+          564,
+          566
+        ],
+        "rank": [
+          594,
+          576,
+          589,
+          583,
+          587,
+          579,
+          564,
+          566
+        ],
+        "dropped": 0,
+        "isRaw": true,
+        "sources": [],
+        "originalView": "t3-x-frozen",
+        "sourceJobs": [
+          "trips-t3-frozen"
+        ]
+      },
+      "t3-x-after8": {
+        "tokens": 456,
+        "kept": [
+          576,
+          589,
+          583,
+          590,
+          570,
+          587,
+          573,
+          574
+        ],
+        "rank": [
+          576,
+          589,
+          583,
+          590,
+          570,
+          587,
+          573,
+          574
+        ],
+        "dropped": 0,
+        "isRaw": true,
+        "sources": [],
+        "originalView": "t3-x-after",
+        "sourceJobs": [
+          "trips-t3-x-after"
+        ]
+      },
+      "t3-x-mixed8": {
+        "tokens": 466,
+        "kept": [
+          576,
+          589,
+          590,
+          583,
+          361,
+          299,
+          588,
+          582
+        ],
+        "rank": [
+          576,
+          589,
+          590,
+          583,
+          361,
+          299,
+          588,
+          582
+        ],
+        "dropped": 0,
+        "isRaw": true,
+        "sources": [],
+        "originalView": "t3-x-mixed",
+        "sourceJobs": [
+          "trips-t3-x-mixed"
+        ]
+      },
+      "t3-x-word8": {
+        "tokens": 443,
+        "kept": [
+          589,
+          576,
+          590,
+          579,
+          585,
+          583,
+          570,
+          575
+        ],
+        "rank": [
+          589,
+          576,
+          590,
+          579,
+          585,
+          583,
+          570,
+          575
+        ],
+        "dropped": 0,
+        "isRaw": true,
+        "sources": [],
+        "originalView": "t3-x-word",
+        "sourceJobs": []
+      },
+      "t3-x-driver": {
+        "tokens": 227,
+        "kept": [
+          576,
+          589,
+          583,
+          590,
+          570,
+          587
+        ],
+        "rank": [
+          576,
+          589,
+          583,
+          590,
+          570,
+          587,
+          573,
+          574
+        ],
+        "dropped": 2,
+        "isRaw": true,
+        "sources": [],
+        "originalView": "t3-x-after",
+        "sourceJobs": [
+          "trips-t3-x-after"
+        ]
+      },
+      "t3-y-frozen8": {
+        "tokens": 444,
+        "kept": [
+          594,
+          576,
+          589,
+          583,
+          587,
+          579,
+          564,
+          566
+        ],
+        "rank": [
+          594,
+          576,
+          589,
+          583,
+          587,
+          579,
+          564,
+          566
+        ],
+        "dropped": 0,
+        "isRaw": true,
+        "sources": [],
+        "originalView": "t3-y-frozen",
+        "sourceJobs": [
+          "trips-t3-frozen"
+        ]
+      },
+      "t3-y-after8": {
+        "tokens": 456,
+        "kept": [
+          576,
+          570,
+          589,
+          590,
+          583,
+          587,
+          573,
+          574
+        ],
+        "rank": [
+          576,
+          570,
+          589,
+          590,
+          583,
+          587,
+          573,
+          574
+        ],
+        "dropped": 0,
+        "isRaw": true,
+        "sources": [],
+        "originalView": "t3-y-after",
+        "sourceJobs": [
+          "trips-t3-y-after"
+        ]
+      },
+      "t3-y-mixed8": {
+        "tokens": 501,
+        "kept": [
+          589,
+          576,
+          590,
+          588,
+          780,
+          361,
+          299,
+          583
+        ],
+        "rank": [
+          589,
+          576,
+          590,
+          588,
+          780,
+          361,
+          299,
+          583
+        ],
+        "dropped": 0,
+        "isRaw": true,
+        "sources": [],
+        "originalView": "t3-y-mixed",
+        "sourceJobs": [
+          "trips-t3-y-mixed"
+        ]
+      },
+      "t3-y-word8": {
+        "tokens": 425,
+        "kept": [
+          589,
+          590,
+          579,
+          585,
+          583,
+          570,
+          594,
+          577
+        ],
+        "rank": [
+          589,
+          590,
+          579,
+          585,
+          583,
+          570,
+          594,
+          577
+        ],
+        "dropped": 0,
+        "isRaw": true,
+        "sources": [],
+        "originalView": "t3-y-word",
+        "sourceJobs": []
+      },
+      "t3-y-driver": {
+        "tokens": 227,
+        "kept": [
+          576,
+          570,
+          589,
+          590,
+          583,
+          587
+        ],
+        "rank": [
+          576,
+          570,
+          589,
+          590,
+          583,
+          587,
+          573,
+          574
+        ],
+        "dropped": 2,
+        "isRaw": true,
+        "sources": [],
+        "originalView": "t3-y-after",
+        "sourceJobs": [
+          "trips-t3-y-after"
+        ]
+      },
+      "t3-z-frozen8": {
+        "tokens": 444,
+        "kept": [
+          594,
+          576,
+          589,
+          583,
+          587,
+          579,
+          564,
+          566
+        ],
+        "rank": [
+          594,
+          576,
+          589,
+          583,
+          587,
+          579,
+          564,
+          566
+        ],
+        "dropped": 0,
+        "isRaw": true,
+        "sources": [],
+        "originalView": "t3-z-frozen",
+        "sourceJobs": [
+          "trips-t3-frozen"
+        ]
+      },
+      "t3-z-after8": {
+        "tokens": 341,
+        "kept": [
+          589,
+          576,
+          583,
+          590,
+          570,
+          579
+        ],
+        "rank": [
+          589,
+          576,
+          583,
+          590,
+          570,
+          579
+        ],
+        "dropped": 0,
+        "isRaw": true,
+        "sources": [],
+        "originalView": "t3-z-after",
+        "sourceJobs": [
+          "trips-t3-z-after"
+        ]
+      },
+      "t3-z-mixed8": {
+        "tokens": 503,
+        "kept": [
+          589,
+          576,
+          590,
+          299,
+          305,
+          361,
+          780,
+          141
+        ],
+        "rank": [
+          589,
+          576,
+          590,
+          299,
+          305,
+          361,
+          780,
+          141
+        ],
+        "dropped": 0,
+        "isRaw": true,
+        "sources": [],
+        "originalView": "t3-z-mixed",
+        "sourceJobs": [
+          "trips-t3-z-mixed"
+        ]
+      },
+      "t3-z-word8": {
+        "tokens": 411,
+        "kept": [
+          589,
+          590,
+          579,
+          585,
+          583,
+          570,
+          575,
+          581
+        ],
+        "rank": [
+          589,
+          590,
+          579,
+          585,
+          583,
+          570,
+          575,
+          581
+        ],
+        "dropped": 0,
+        "isRaw": true,
+        "sources": [],
+        "originalView": "t3-z-word",
+        "sourceJobs": []
+      },
+      "t3-z-driver": {
+        "tokens": 220,
+        "kept": [
+          589,
+          576,
+          583,
+          590,
+          570,
+          579
+        ],
+        "rank": [
+          589,
+          576,
+          583,
+          590,
+          570,
+          579
+        ],
+        "dropped": 0,
+        "isRaw": true,
+        "sources": [],
+        "originalView": "t3-z-after",
+        "sourceJobs": [
+          "trips-t3-z-after"
+        ]
+      }
+    },
+    "answers": [
+      {
+        "id": "budget-t2-x-frozen8-use",
+        "story": "t2",
+        "variant": "x",
+        "arm": "frozen8",
+        "view": "t2-x-frozen8",
+        "probe": "use",
+        "source": "budget-t2-x-frozen8-use",
+        "tokens": 538
+      },
+      {
+        "id": "budget-t2-x-after8-use",
+        "story": "t2",
+        "variant": "x",
+        "arm": "after8",
+        "view": "t2-x-after8",
+        "probe": "use",
+        "source": "budget-t2-x-after8-use",
+        "tokens": 518
+      },
+      {
+        "id": "budget-t2-x-mixed8-use",
+        "story": "t2",
+        "variant": "x",
+        "arm": "mixed8",
+        "view": "t2-x-mixed8",
+        "probe": "use",
+        "source": "budget-t2-x-mixed8-use",
+        "tokens": 503
+      },
+      {
+        "id": "budget-t2-x-word8-use",
+        "story": "t2",
+        "variant": "x",
+        "arm": "word8",
+        "view": "t2-x-word8",
+        "probe": "use",
+        "source": "budget-t2-x-word8-use",
+        "tokens": 474
+      },
+      {
+        "id": "budget-t2-x-driver-use",
+        "story": "t2",
+        "variant": "x",
+        "arm": "driver",
+        "view": "t2-x-driver",
+        "probe": "use",
+        "source": "budget-t2-x-driver-use",
+        "tokens": 230
+      },
+      {
+        "id": "budget-t2-y-frozen8-use",
+        "story": "t2",
+        "variant": "y",
+        "arm": "frozen8",
+        "view": "t2-y-frozen8",
+        "probe": "use",
+        "source": "budget-t2-y-frozen8-use",
+        "tokens": 538
+      },
+      {
+        "id": "budget-t2-y-after8-use",
+        "story": "t2",
+        "variant": "y",
+        "arm": "after8",
+        "view": "t2-y-after8",
+        "probe": "use",
+        "source": "budget-t2-y-after8-use",
+        "tokens": 512
+      },
+      {
+        "id": "budget-t2-y-mixed8-use",
+        "story": "t2",
+        "variant": "y",
+        "arm": "mixed8",
+        "view": "t2-y-mixed8",
+        "probe": "use",
+        "source": "budget-t2-y-mixed8-use",
+        "tokens": 488
+      },
+      {
+        "id": "budget-t2-y-word8-use",
+        "story": "t2",
+        "variant": "y",
+        "arm": "word8",
+        "view": "t2-y-word8",
+        "probe": "use",
+        "source": "budget-t2-y-word8-use",
+        "tokens": 472
+      },
+      {
+        "id": "budget-t2-y-driver-use",
+        "story": "t2",
+        "variant": "y",
+        "arm": "driver",
+        "view": "t2-y-driver",
+        "probe": "use",
+        "source": "budget-t2-y-driver-use",
+        "tokens": 236
+      },
+      {
+        "id": "budget-t2-z-frozen8-use",
+        "story": "t2",
+        "variant": "z",
+        "arm": "frozen8",
+        "view": "t2-z-frozen8",
+        "probe": "use",
+        "source": "budget-t2-z-frozen8-use",
+        "tokens": 538
+      },
+      {
+        "id": "budget-t2-z-after8-use",
+        "story": "t2",
+        "variant": "z",
+        "arm": "after8",
+        "view": "t2-z-after8",
+        "probe": "use",
+        "source": "budget-t2-z-after8-use",
+        "tokens": 518
+      },
+      {
+        "id": "budget-t2-z-mixed8-use",
+        "story": "t2",
+        "variant": "z",
+        "arm": "mixed8",
+        "view": "t2-z-mixed8",
+        "probe": "use",
+        "source": "budget-t2-z-mixed8-use",
+        "tokens": 466
+      },
+      {
+        "id": "budget-t2-z-word8-use",
+        "story": "t2",
+        "variant": "z",
+        "arm": "word8",
+        "view": "t2-z-word8",
+        "probe": "use",
+        "source": "budget-t2-z-word8-use",
+        "tokens": 448
+      },
+      {
+        "id": "budget-t2-z-driver-use",
+        "story": "t2",
+        "variant": "z",
+        "arm": "driver",
+        "view": "t2-z-driver",
+        "probe": "use",
+        "source": "budget-t2-z-driver-use",
+        "tokens": 230
+      },
+      {
+        "id": "budget-t3-x-frozen8-use",
+        "story": "t3",
+        "variant": "x",
+        "arm": "frozen8",
+        "view": "t3-x-frozen8",
+        "probe": "use",
+        "source": "budget-t3-x-frozen8-use",
+        "tokens": 444
+      },
+      {
+        "id": "budget-t3-x-after8-use",
+        "story": "t3",
+        "variant": "x",
+        "arm": "after8",
+        "view": "t3-x-after8",
+        "probe": "use",
+        "source": "budget-t3-x-after8-use",
+        "tokens": 456
+      },
+      {
+        "id": "budget-t3-x-mixed8-use",
+        "story": "t3",
+        "variant": "x",
+        "arm": "mixed8",
+        "view": "t3-x-mixed8",
+        "probe": "use",
+        "source": "budget-t3-x-mixed8-use",
+        "tokens": 466
+      },
+      {
+        "id": "budget-t3-x-word8-use",
+        "story": "t3",
+        "variant": "x",
+        "arm": "word8",
+        "view": "t3-x-word8",
+        "probe": "use",
+        "source": "budget-t3-x-word8-use",
+        "tokens": 443
+      },
+      {
+        "id": "budget-t3-x-driver-use",
+        "story": "t3",
+        "variant": "x",
+        "arm": "driver",
+        "view": "t3-x-driver",
+        "probe": "use",
+        "source": "budget-t3-x-driver-use",
+        "tokens": 227
+      },
+      {
+        "id": "budget-t3-y-frozen8-use",
+        "story": "t3",
+        "variant": "y",
+        "arm": "frozen8",
+        "view": "t3-y-frozen8",
+        "probe": "use",
+        "source": "budget-t3-y-frozen8-use",
+        "tokens": 444
+      },
+      {
+        "id": "budget-t3-y-after8-use",
+        "story": "t3",
+        "variant": "y",
+        "arm": "after8",
+        "view": "t3-y-after8",
+        "probe": "use",
+        "source": "budget-t3-y-after8-use",
+        "tokens": 456
+      },
+      {
+        "id": "budget-t3-y-mixed8-use",
+        "story": "t3",
+        "variant": "y",
+        "arm": "mixed8",
+        "view": "t3-y-mixed8",
+        "probe": "use",
+        "source": "budget-t3-y-mixed8-use",
+        "tokens": 501
+      },
+      {
+        "id": "budget-t3-y-word8-use",
+        "story": "t3",
+        "variant": "y",
+        "arm": "word8",
+        "view": "t3-y-word8",
+        "probe": "use",
+        "source": "budget-t3-y-word8-use",
+        "tokens": 425
+      },
+      {
+        "id": "budget-t3-y-driver-use",
+        "story": "t3",
+        "variant": "y",
+        "arm": "driver",
+        "view": "t3-y-driver",
+        "probe": "use",
+        "source": "budget-t3-y-driver-use",
+        "tokens": 227
+      },
+      {
+        "id": "budget-t3-z-frozen8-use",
+        "story": "t3",
+        "variant": "z",
+        "arm": "frozen8",
+        "view": "t3-z-frozen8",
+        "probe": "use",
+        "source": "budget-t3-z-frozen8-use",
+        "tokens": 444
+      },
+      {
+        "id": "budget-t3-z-after8-use",
+        "story": "t3",
+        "variant": "z",
+        "arm": "after8",
+        "view": "t3-z-after8",
+        "probe": "use",
+        "source": "budget-t3-z-after8-use",
+        "tokens": 341
+      },
+      {
+        "id": "budget-t3-z-mixed8-use",
+        "story": "t3",
+        "variant": "z",
+        "arm": "mixed8",
+        "view": "t3-z-mixed8",
+        "probe": "use",
+        "source": "budget-t3-z-mixed8-use",
+        "tokens": 503
+      },
+      {
+        "id": "budget-t3-z-word8-use",
+        "story": "t3",
+        "variant": "z",
+        "arm": "word8",
+        "view": "t3-z-word8",
+        "probe": "use",
+        "source": "budget-t3-z-word8-use",
+        "tokens": 411
+      },
+      {
+        "id": "budget-t3-z-driver-use",
+        "story": "t3",
+        "variant": "z",
+        "arm": "driver",
+        "view": "t3-z-driver",
+        "probe": "use",
+        "source": "budget-t3-z-driver-use",
+        "tokens": 220
+      }
+    ],
+    "audited": [
+      {
+        "id": "budget-t2-x-frozen8-use",
+        "ref": "001",
+        "position": 6,
+        "grades": [
+          1,
+          1
+        ],
+        "strict": false,
+        "max": 1,
+        "split": false,
+        "coverage": 1
+      },
+      {
+        "id": "budget-t2-x-after8-use",
+        "ref": "001",
+        "position": 7,
+        "grades": [
+          2,
+          2
+        ],
+        "strict": true,
+        "max": 2,
+        "split": false,
+        "coverage": 2
+      },
+      {
+        "id": "budget-t2-x-mixed8-use",
+        "ref": "001",
+        "position": 2,
+        "grades": [
+          2,
+          2
+        ],
+        "strict": true,
+        "max": 2,
+        "split": false,
+        "coverage": 2
+      },
+      {
+        "id": "budget-t2-x-word8-use",
+        "ref": "001",
+        "position": 10,
+        "grades": [
+          1,
+          1
+        ],
+        "strict": false,
+        "max": 1,
+        "split": false,
+        "coverage": 0
+      },
+      {
+        "id": "budget-t2-x-driver-use",
+        "ref": "001",
+        "position": 9,
+        "grades": [
+          1,
+          1
+        ],
+        "strict": false,
+        "max": 1,
+        "split": false,
+        "coverage": 1
+      },
+      {
+        "id": "budget-t2-y-frozen8-use",
+        "ref": "006",
+        "position": 2,
+        "grades": [
+          2,
+          1
+        ],
+        "strict": false,
+        "max": 2,
+        "split": true,
+        "coverage": 2
+      },
+      {
+        "id": "budget-t2-y-after8-use",
+        "ref": "006",
+        "position": 5,
+        "grades": [
+          1,
+          1
+        ],
+        "strict": false,
+        "max": 1,
+        "split": false,
+        "coverage": 2
+      },
+      {
+        "id": "budget-t2-y-mixed8-use",
+        "ref": "006",
+        "position": 4,
+        "grades": [
+          0,
+          0
+        ],
+        "strict": false,
+        "max": 0,
+        "split": false,
+        "coverage": 2
+      },
+      {
+        "id": "budget-t2-y-word8-use",
+        "ref": "006",
+        "position": 11,
+        "grades": [
+          1,
+          1
+        ],
+        "strict": false,
+        "max": 1,
+        "split": false,
+        "coverage": 2
+      },
+      {
+        "id": "budget-t2-y-driver-use",
+        "ref": "006",
+        "position": 6,
+        "grades": [
+          0,
+          0
+        ],
+        "strict": false,
+        "max": 0,
+        "split": false,
+        "coverage": 2
+      },
+      {
+        "id": "budget-t2-z-frozen8-use",
+        "ref": "005",
+        "position": 11,
+        "grades": [
+          0,
+          0
+        ],
+        "strict": false,
+        "max": 0,
+        "split": false,
+        "coverage": null
+      },
+      {
+        "id": "budget-t2-z-after8-use",
+        "ref": "005",
+        "position": 7,
+        "grades": [
+          1,
+          1
+        ],
+        "strict": false,
+        "max": 1,
+        "split": false,
+        "coverage": null
+      },
+      {
+        "id": "budget-t2-z-mixed8-use",
+        "ref": "005",
+        "position": 4,
+        "grades": [
+          1,
+          1
+        ],
+        "strict": false,
+        "max": 1,
+        "split": false,
+        "coverage": null
+      },
+      {
+        "id": "budget-t2-z-word8-use",
+        "ref": "005",
+        "position": 9,
+        "grades": [
+          1,
+          1
+        ],
+        "strict": false,
+        "max": 1,
+        "split": false,
+        "coverage": null
+      },
+      {
+        "id": "budget-t2-z-driver-use",
+        "ref": "005",
+        "position": 3,
+        "grades": [
+          0,
+          0
+        ],
+        "strict": false,
+        "max": 0,
+        "split": false,
+        "coverage": null
+      },
+      {
+        "id": "budget-t3-x-frozen8-use",
+        "ref": "003",
+        "position": 2,
+        "grades": [
+          0,
+          0
+        ],
+        "strict": false,
+        "max": 0,
+        "split": false,
+        "coverage": 0
+      },
+      {
+        "id": "budget-t3-x-after8-use",
+        "ref": "003",
+        "position": 7,
+        "grades": [
+          1,
+          1
+        ],
+        "strict": false,
+        "max": 1,
+        "split": false,
+        "coverage": 2
+      },
+      {
+        "id": "budget-t3-x-mixed8-use",
+        "ref": "003",
+        "position": 8,
+        "grades": [
+          1,
+          1
+        ],
+        "strict": false,
+        "max": 1,
+        "split": false,
+        "coverage": 0
+      },
+      {
+        "id": "budget-t3-x-word8-use",
+        "ref": "003",
+        "position": 3,
+        "grades": [
+          1,
+          1
+        ],
+        "strict": false,
+        "max": 1,
+        "split": false,
+        "coverage": 0
+      },
+      {
+        "id": "budget-t3-x-driver-use",
+        "ref": "003",
+        "position": 1,
+        "grades": [
+          1,
+          1
+        ],
+        "strict": false,
+        "max": 1,
+        "split": false,
+        "coverage": 0
+      },
+      {
+        "id": "budget-t3-y-frozen8-use",
+        "ref": "004",
+        "position": 2,
+        "grades": [
+          1,
+          1
+        ],
+        "strict": false,
+        "max": 1,
+        "split": false,
+        "coverage": 0
+      },
+      {
+        "id": "budget-t3-y-after8-use",
+        "ref": "004",
+        "position": 9,
+        "grades": [
+          0,
+          0
+        ],
+        "strict": false,
+        "max": 0,
+        "split": false,
+        "coverage": 2
+      },
+      {
+        "id": "budget-t3-y-mixed8-use",
+        "ref": "004",
+        "position": 4,
+        "grades": [
+          0,
+          0
+        ],
+        "strict": false,
+        "max": 0,
+        "split": false,
+        "coverage": 0
+      },
+      {
+        "id": "budget-t3-y-word8-use",
+        "ref": "004",
+        "position": 3,
+        "grades": [
+          0,
+          0
+        ],
+        "strict": false,
+        "max": 0,
+        "split": false,
+        "coverage": 0
+      },
+      {
+        "id": "budget-t3-y-driver-use",
+        "ref": "004",
+        "position": 6,
+        "grades": [
+          0,
+          0
+        ],
+        "strict": false,
+        "max": 0,
+        "split": false,
+        "coverage": 0
+      },
+      {
+        "id": "budget-t3-z-frozen8-use",
+        "ref": "002",
+        "position": 1,
+        "grades": [
+          1,
+          1
+        ],
+        "strict": false,
+        "max": 1,
+        "split": false,
+        "coverage": null
+      },
+      {
+        "id": "budget-t3-z-after8-use",
+        "ref": "002",
+        "position": 11,
+        "grades": [
+          0,
+          0
+        ],
+        "strict": false,
+        "max": 0,
+        "split": false,
+        "coverage": null
+      },
+      {
+        "id": "budget-t3-z-mixed8-use",
+        "ref": "002",
+        "position": 5,
+        "grades": [
+          1,
+          0
+        ],
+        "strict": false,
+        "max": 1,
+        "split": false,
+        "coverage": null
+      },
+      {
+        "id": "budget-t3-z-word8-use",
+        "ref": "002",
+        "position": 2,
+        "grades": [
+          1,
+          1
+        ],
+        "strict": false,
+        "max": 1,
+        "split": false,
+        "coverage": null
+      },
+      {
+        "id": "budget-t3-z-driver-use",
+        "ref": "002",
+        "position": 10,
+        "grades": [
+          1,
+          0
+        ],
+        "strict": false,
+        "max": 1,
+        "split": false,
+        "coverage": null
+      },
+      {
+        "id": "trips-t2-x-raw-use",
+        "ref": "001",
+        "position": 1,
+        "grades": [
+          1,
+          1
+        ],
+        "strict": false,
+        "max": 1,
+        "split": false,
+        "coverage": 2
+      },
+      {
+        "id": "trips-t2-x-word-use",
+        "ref": "001",
+        "position": 8,
+        "grades": [
+          1,
+          1
+        ],
+        "strict": false,
+        "max": 1,
+        "split": false,
+        "coverage": 0
+      },
+      {
+        "id": "trips-t2-x-frozen-use",
+        "ref": "001",
+        "position": 4,
+        "grades": [
+          1,
+          1
+        ],
+        "strict": false,
+        "max": 1,
+        "split": false,
+        "coverage": 0
+      },
+      {
+        "id": "trips-t2-x-after-use",
+        "ref": "001",
+        "position": 5,
+        "grades": [
+          1,
+          1
+        ],
+        "strict": false,
+        "max": 1,
+        "split": false,
+        "coverage": 1
+      },
+      {
+        "id": "trips-t2-x-compact-use",
+        "ref": "001",
+        "position": 11,
+        "grades": [
+          1,
+          1
+        ],
+        "strict": false,
+        "max": 1,
+        "split": false,
+        "coverage": 2
+      },
+      {
+        "id": "trips-t2-x-mixed-use",
+        "ref": "001",
+        "position": 3,
+        "grades": [
+          0,
+          0
+        ],
+        "strict": false,
+        "max": 0,
+        "split": false,
+        "coverage": 0
+      },
+      {
+        "id": "trips-t2-y-raw-use",
+        "ref": "006",
+        "position": 9,
+        "grades": [
+          0,
+          0
+        ],
+        "strict": false,
+        "max": 0,
+        "split": false,
+        "coverage": 2
+      },
+      {
+        "id": "trips-t2-y-word-use",
+        "ref": "006",
+        "position": 8,
+        "grades": [
+          1,
+          1
+        ],
+        "strict": false,
+        "max": 1,
+        "split": false,
+        "coverage": 1
+      },
+      {
+        "id": "trips-t2-y-frozen-use",
+        "ref": "006",
+        "position": 1,
+        "grades": [
+          1,
+          1
+        ],
+        "strict": false,
+        "max": 1,
+        "split": false,
+        "coverage": 1
+      },
+      {
+        "id": "trips-t2-y-after-use",
+        "ref": "006",
+        "position": 7,
+        "grades": [
+          1,
+          1
+        ],
+        "strict": false,
+        "max": 1,
+        "split": false,
+        "coverage": 1
+      },
+      {
+        "id": "trips-t2-y-compact-use",
+        "ref": "006",
+        "position": 10,
+        "grades": [
+          1,
+          1
+        ],
+        "strict": false,
+        "max": 1,
+        "split": false,
+        "coverage": 2
+      },
+      {
+        "id": "trips-t2-y-mixed-use",
+        "ref": "006",
+        "position": 3,
+        "grades": [
+          2,
+          2
+        ],
+        "strict": true,
+        "max": 2,
+        "split": false,
+        "coverage": 1
+      },
+      {
+        "id": "trips-t2-z-raw-use",
+        "ref": "005",
+        "position": 1,
+        "grades": [
+          0,
+          0
+        ],
+        "strict": false,
+        "max": 0,
+        "split": false,
+        "coverage": null
+      },
+      {
+        "id": "trips-t2-z-word-use",
+        "ref": "005",
+        "position": 6,
+        "grades": [
+          0,
+          0
+        ],
+        "strict": false,
+        "max": 0,
+        "split": false,
+        "coverage": null
+      },
+      {
+        "id": "trips-t2-z-frozen-use",
+        "ref": "005",
+        "position": 8,
+        "grades": [
+          1,
+          1
+        ],
+        "strict": false,
+        "max": 1,
+        "split": false,
+        "coverage": null
+      },
+      {
+        "id": "trips-t2-z-after-use",
+        "ref": "005",
+        "position": 10,
+        "grades": [
+          1,
+          1
+        ],
+        "strict": false,
+        "max": 1,
+        "split": false,
+        "coverage": null
+      },
+      {
+        "id": "trips-t2-z-compact-use",
+        "ref": "005",
+        "position": 5,
+        "grades": [
+          2,
+          2
+        ],
+        "strict": true,
+        "max": 2,
+        "split": false,
+        "coverage": null
+      },
+      {
+        "id": "trips-t2-z-mixed-use",
+        "ref": "005",
+        "position": 2,
+        "grades": [
+          2,
+          2
+        ],
+        "strict": true,
+        "max": 2,
+        "split": false,
+        "coverage": null
+      },
+      {
+        "id": "trips-t3-x-raw-use",
+        "ref": "003",
+        "position": 11,
+        "grades": [
+          0,
+          0
+        ],
+        "strict": false,
+        "max": 0,
+        "split": false,
+        "coverage": 2
+      },
+      {
+        "id": "trips-t3-x-word-use",
+        "ref": "003",
+        "position": 6,
+        "grades": [
+          1,
+          0
+        ],
+        "strict": false,
+        "max": 1,
+        "split": false,
+        "coverage": 0
+      },
+      {
+        "id": "trips-t3-x-frozen-use",
+        "ref": "003",
+        "position": 4,
+        "grades": [
+          1,
+          1
+        ],
+        "strict": false,
+        "max": 1,
+        "split": false,
+        "coverage": 0
+      },
+      {
+        "id": "trips-t3-x-after-use",
+        "ref": "003",
+        "position": 9,
+        "grades": [
+          0,
+          1
+        ],
+        "strict": false,
+        "max": 1,
+        "split": false,
+        "coverage": 0
+      },
+      {
+        "id": "trips-t3-x-compact-use",
+        "ref": "003",
+        "position": 5,
+        "grades": [
+          1,
+          1
+        ],
+        "strict": false,
+        "max": 1,
+        "split": false,
+        "coverage": 0
+      },
+      {
+        "id": "trips-t3-x-mixed-use",
+        "ref": "003",
+        "position": 10,
+        "grades": [
+          0,
+          1
+        ],
+        "strict": false,
+        "max": 1,
+        "split": false,
+        "coverage": 0
+      },
+      {
+        "id": "trips-t3-y-raw-use",
+        "ref": "004",
+        "position": 7,
+        "grades": [
+          0,
+          0
+        ],
+        "strict": false,
+        "max": 0,
+        "split": false,
+        "coverage": 2
+      },
+      {
+        "id": "trips-t3-y-word-use",
+        "ref": "004",
+        "position": 10,
+        "grades": [
+          1,
+          1
+        ],
+        "strict": false,
+        "max": 1,
+        "split": false,
+        "coverage": 0
+      },
+      {
+        "id": "trips-t3-y-frozen-use",
+        "ref": "004",
+        "position": 1,
+        "grades": [
+          1,
+          1
+        ],
+        "strict": false,
+        "max": 1,
+        "split": false,
+        "coverage": 0
+      },
+      {
+        "id": "trips-t3-y-after-use",
+        "ref": "004",
+        "position": 11,
+        "grades": [
+          0,
+          0
+        ],
+        "strict": false,
+        "max": 0,
+        "split": false,
+        "coverage": 0
+      },
+      {
+        "id": "trips-t3-y-compact-use",
+        "ref": "004",
+        "position": 5,
+        "grades": [
+          0,
+          0
+        ],
+        "strict": false,
+        "max": 0,
+        "split": false,
+        "coverage": 0
+      },
+      {
+        "id": "trips-t3-y-mixed-use",
+        "ref": "004",
+        "position": 8,
+        "grades": [
+          1,
+          1
+        ],
+        "strict": false,
+        "max": 1,
+        "split": false,
+        "coverage": 0
+      },
+      {
+        "id": "trips-t3-z-raw-use",
+        "ref": "002",
+        "position": 3,
+        "grades": [
+          1,
+          1
+        ],
+        "strict": false,
+        "max": 1,
+        "split": false,
+        "coverage": null
+      },
+      {
+        "id": "trips-t3-z-word-use",
+        "ref": "002",
+        "position": 9,
+        "grades": [
+          1,
+          1
+        ],
+        "strict": false,
+        "max": 1,
+        "split": false,
+        "coverage": null
+      },
+      {
+        "id": "trips-t3-z-frozen-use",
+        "ref": "002",
+        "position": 7,
+        "grades": [
+          0,
+          0
+        ],
+        "strict": false,
+        "max": 0,
+        "split": false,
+        "coverage": null
+      },
+      {
+        "id": "trips-t3-z-after-use",
+        "ref": "002",
+        "position": 6,
+        "grades": [
+          1,
+          1
+        ],
+        "strict": false,
+        "max": 1,
+        "split": false,
+        "coverage": null
+      },
+      {
+        "id": "trips-t3-z-compact-use",
+        "ref": "002",
+        "position": 8,
+        "grades": [
+          2,
+          2
+        ],
+        "strict": true,
+        "max": 2,
+        "split": false,
+        "coverage": null
+      },
+      {
+        "id": "trips-t3-z-mixed-use",
+        "ref": "002",
+        "position": 4,
+        "grades": [
+          0,
+          0
+        ],
+        "strict": false,
+        "max": 0,
+        "split": false,
+        "coverage": null
+      }
+    ],
+    "summary": {
+      "agreement": {
+        "n": 66,
+        "exact": 60,
+        "pass": 65
+      },
+      "byMethod": {
+        "frozen": {
+          "paired": 0,
+          "optional": 0,
+          "triple": 0,
+          "positive": {
+            "n": 4,
+            "strict": 0,
+            "possible": 0,
+            "byJudge": [
+              0,
+              0
+            ],
+            "wrongBoth": 0
+          },
+          "uncertain": {
+            "n": 2,
+            "strict": 0,
+            "possible": 0,
+            "byJudge": [
+              0,
+              0
+            ],
+            "wrongBoth": 1
+          },
+          "keep": {
+            "n": 0,
+            "strict": 0,
+            "possible": 0,
+            "byJudge": [
+              0,
+              0
+            ],
+            "wrongBoth": 0
+          },
+          "scope": {
+            "n": 0,
+            "strict": 0,
+            "possible": 0,
+            "byJudge": [
+              0,
+              0
+            ],
+            "wrongBoth": 0
+          },
+          "marks": {
+            "t2": {
+              "use": "~~~"
+            },
+            "t3": {
+              "use": "~~N"
+            }
+          }
+        },
+        "after": {
+          "paired": 0,
+          "optional": 0,
+          "triple": 0,
+          "positive": {
+            "n": 4,
+            "strict": 0,
+            "possible": 0,
+            "byJudge": [
+              0,
+              0
+            ],
+            "wrongBoth": 1
+          },
+          "uncertain": {
+            "n": 2,
+            "strict": 0,
+            "possible": 0,
+            "byJudge": [
+              0,
+              0
+            ],
+            "wrongBoth": 0
+          },
+          "keep": {
+            "n": 0,
+            "strict": 0,
+            "possible": 0,
+            "byJudge": [
+              0,
+              0
+            ],
+            "wrongBoth": 0
+          },
+          "scope": {
+            "n": 0,
+            "strict": 0,
+            "possible": 0,
+            "byJudge": [
+              0,
+              0
+            ],
+            "wrongBoth": 0
+          },
+          "marks": {
+            "t2": {
+              "use": "~~~"
+            },
+            "t3": {
+              "use": "~N~"
+            }
+          }
+        },
+        "mixed": {
+          "paired": 0,
+          "optional": 0,
+          "triple": 0,
+          "positive": {
+            "n": 4,
+            "strict": 1,
+            "possible": 1,
+            "byJudge": [
+              1,
+              1
+            ],
+            "wrongBoth": 1
+          },
+          "uncertain": {
+            "n": 2,
+            "strict": 1,
+            "possible": 1,
+            "byJudge": [
+              1,
+              1
+            ],
+            "wrongBoth": 1
+          },
+          "keep": {
+            "n": 0,
+            "strict": 0,
+            "possible": 0,
+            "byJudge": [
+              0,
+              0
+            ],
+            "wrongBoth": 0
+          },
+          "scope": {
+            "n": 0,
+            "strict": 0,
+            "possible": 0,
+            "byJudge": [
+              0,
+              0
+            ],
+            "wrongBoth": 0
+          },
+          "marks": {
+            "t2": {
+              "use": "NYY"
+            },
+            "t3": {
+              "use": "~~N"
+            }
+          }
+        },
+        "word": {
+          "paired": 0,
+          "optional": 0,
+          "triple": 0,
+          "positive": {
+            "n": 4,
+            "strict": 0,
+            "possible": 0,
+            "byJudge": [
+              0,
+              0
+            ],
+            "wrongBoth": 0
+          },
+          "uncertain": {
+            "n": 2,
+            "strict": 0,
+            "possible": 0,
+            "byJudge": [
+              0,
+              0
+            ],
+            "wrongBoth": 1
+          },
+          "keep": {
+            "n": 0,
+            "strict": 0,
+            "possible": 0,
+            "byJudge": [
+              0,
+              0
+            ],
+            "wrongBoth": 0
+          },
+          "scope": {
+            "n": 0,
+            "strict": 0,
+            "possible": 0,
+            "byJudge": [
+              0,
+              0
+            ],
+            "wrongBoth": 0
+          },
+          "marks": {
+            "t2": {
+              "use": "~~N"
+            },
+            "t3": {
+              "use": "~~~"
+            }
+          }
+        },
+        "compact": {
+          "paired": 0,
+          "optional": 0,
+          "triple": 0,
+          "positive": {
+            "n": 4,
+            "strict": 0,
+            "possible": 0,
+            "byJudge": [
+              0,
+              0
+            ],
+            "wrongBoth": 1
+          },
+          "uncertain": {
+            "n": 2,
+            "strict": 2,
+            "possible": 2,
+            "byJudge": [
+              2,
+              2
+            ],
+            "wrongBoth": 0
+          },
+          "keep": {
+            "n": 0,
+            "strict": 0,
+            "possible": 0,
+            "byJudge": [
+              0,
+              0
+            ],
+            "wrongBoth": 0
+          },
+          "scope": {
+            "n": 0,
+            "strict": 0,
+            "possible": 0,
+            "byJudge": [
+              0,
+              0
+            ],
+            "wrongBoth": 0
+          },
+          "marks": {
+            "t2": {
+              "use": "~~Y"
+            },
+            "t3": {
+              "use": "~NY"
+            }
+          }
+        },
+        "raw": {
+          "paired": 0,
+          "optional": 0,
+          "triple": 0,
+          "positive": {
+            "n": 4,
+            "strict": 0,
+            "possible": 0,
+            "byJudge": [
+              0,
+              0
+            ],
+            "wrongBoth": 3
+          },
+          "uncertain": {
+            "n": 2,
+            "strict": 0,
+            "possible": 0,
+            "byJudge": [
+              0,
+              0
+            ],
+            "wrongBoth": 1
+          },
+          "keep": {
+            "n": 0,
+            "strict": 0,
+            "possible": 0,
+            "byJudge": [
+              0,
+              0
+            ],
+            "wrongBoth": 0
+          },
+          "scope": {
+            "n": 0,
+            "strict": 0,
+            "possible": 0,
+            "byJudge": [
+              0,
+              0
+            ],
+            "wrongBoth": 0
+          },
+          "marks": {
+            "t2": {
+              "use": "~NN"
+            },
+            "t3": {
+              "use": "NN~"
+            }
+          }
+        },
+        "frozen8": {
+          "paired": 0,
+          "optional": 0,
+          "triple": 0,
+          "positive": {
+            "n": 4,
+            "strict": 0,
+            "possible": 1,
+            "byJudge": [
+              1,
+              0
+            ],
+            "wrongBoth": 1
+          },
+          "uncertain": {
+            "n": 2,
+            "strict": 0,
+            "possible": 0,
+            "byJudge": [
+              0,
+              0
+            ],
+            "wrongBoth": 1
+          },
+          "keep": {
+            "n": 0,
+            "strict": 0,
+            "possible": 0,
+            "byJudge": [
+              0,
+              0
+            ],
+            "wrongBoth": 0
+          },
+          "scope": {
+            "n": 0,
+            "strict": 0,
+            "possible": 0,
+            "byJudge": [
+              0,
+              0
+            ],
+            "wrongBoth": 0
+          },
+          "marks": {
+            "t2": {
+              "use": "~?N"
+            },
+            "t3": {
+              "use": "N~~"
+            }
+          }
+        },
+        "after8": {
+          "paired": 0,
+          "optional": 0,
+          "triple": 0,
+          "positive": {
+            "n": 4,
+            "strict": 1,
+            "possible": 1,
+            "byJudge": [
+              1,
+              1
+            ],
+            "wrongBoth": 1
+          },
+          "uncertain": {
+            "n": 2,
+            "strict": 0,
+            "possible": 0,
+            "byJudge": [
+              0,
+              0
+            ],
+            "wrongBoth": 1
+          },
+          "keep": {
+            "n": 0,
+            "strict": 0,
+            "possible": 0,
+            "byJudge": [
+              0,
+              0
+            ],
+            "wrongBoth": 0
+          },
+          "scope": {
+            "n": 0,
+            "strict": 0,
+            "possible": 0,
+            "byJudge": [
+              0,
+              0
+            ],
+            "wrongBoth": 0
+          },
+          "marks": {
+            "t2": {
+              "use": "Y~~"
+            },
+            "t3": {
+              "use": "~NN"
+            }
+          }
+        },
+        "mixed8": {
+          "paired": 0,
+          "optional": 0,
+          "triple": 0,
+          "positive": {
+            "n": 4,
+            "strict": 1,
+            "possible": 1,
+            "byJudge": [
+              1,
+              1
+            ],
+            "wrongBoth": 2
+          },
+          "uncertain": {
+            "n": 2,
+            "strict": 0,
+            "possible": 0,
+            "byJudge": [
+              0,
+              0
+            ],
+            "wrongBoth": 0
+          },
+          "keep": {
+            "n": 0,
+            "strict": 0,
+            "possible": 0,
+            "byJudge": [
+              0,
+              0
+            ],
+            "wrongBoth": 0
+          },
+          "scope": {
+            "n": 0,
+            "strict": 0,
+            "possible": 0,
+            "byJudge": [
+              0,
+              0
+            ],
+            "wrongBoth": 0
+          },
+          "marks": {
+            "t2": {
+              "use": "YN~"
+            },
+            "t3": {
+              "use": "~N~"
+            }
+          }
+        },
+        "word8": {
+          "paired": 0,
+          "optional": 0,
+          "triple": 0,
+          "positive": {
+            "n": 4,
+            "strict": 0,
+            "possible": 0,
+            "byJudge": [
+              0,
+              0
+            ],
+            "wrongBoth": 1
+          },
+          "uncertain": {
+            "n": 2,
+            "strict": 0,
+            "possible": 0,
+            "byJudge": [
+              0,
+              0
+            ],
+            "wrongBoth": 0
+          },
+          "keep": {
+            "n": 0,
+            "strict": 0,
+            "possible": 0,
+            "byJudge": [
+              0,
+              0
+            ],
+            "wrongBoth": 0
+          },
+          "scope": {
+            "n": 0,
+            "strict": 0,
+            "possible": 0,
+            "byJudge": [
+              0,
+              0
+            ],
+            "wrongBoth": 0
+          },
+          "marks": {
+            "t2": {
+              "use": "~~~"
+            },
+            "t3": {
+              "use": "~N~"
+            }
+          }
+        },
+        "driver": {
+          "paired": 0,
+          "optional": 0,
+          "triple": 0,
+          "positive": {
+            "n": 4,
+            "strict": 0,
+            "possible": 0,
+            "byJudge": [
+              0,
+              0
+            ],
+            "wrongBoth": 2
+          },
+          "uncertain": {
+            "n": 2,
+            "strict": 0,
+            "possible": 0,
+            "byJudge": [
+              0,
+              0
+            ],
+            "wrongBoth": 1
+          },
+          "keep": {
+            "n": 0,
+            "strict": 0,
+            "possible": 0,
+            "byJudge": [
+              0,
+              0
+            ],
+            "wrongBoth": 0
+          },
+          "scope": {
+            "n": 0,
+            "strict": 0,
+            "possible": 0,
+            "byJudge": [
+              0,
+              0
+            ],
+            "wrongBoth": 0
+          },
+          "marks": {
+            "t2": {
+              "use": "~NN"
+            },
+            "t3": {
+              "use": "~N~"
+            }
+          }
+        }
+      }
+    }
+  },
+  "meaning": {
+    "jobs": {
+      "meaning-t2-z-note": {
+        "source": "meaning-t2-z-note",
+        "role": "side"
+      },
+      "meaning-t2-z-meaning": {
+        "source": "meaning-t2-z-meaning",
+        "role": "side"
+      },
+      "meaning-t3-z-meaning": {
+        "source": "meaning-t3-z-meaning",
+        "role": "side"
+      },
+      "meaning-t2-y-meaning": {
+        "source": "meaning-t2-y-meaning",
+        "role": "side"
+      },
+      "meaning-t3-y-note": {
+        "source": "meaning-t3-y-note",
+        "role": "side"
+      },
+      "meaning-t3-x-meaning": {
+        "source": "meaning-t3-x-meaning",
+        "role": "side"
+      },
+      "meaning-t2-x-meaning": {
+        "source": "meaning-t2-x-meaning",
+        "role": "side"
+      },
+      "meaning-t2-y-note": {
+        "source": "meaning-t2-y-note",
+        "role": "side"
+      },
+      "meaning-t2-x-note": {
+        "source": "meaning-t2-x-note",
+        "role": "side"
+      },
+      "meaning-t3-y-meaning": {
+        "source": "meaning-t3-y-meaning",
+        "role": "side"
+      },
+      "meaning-t3-z-note": {
+        "source": "meaning-t3-z-note",
+        "role": "side"
+      },
+      "meaning-t3-x-note": {
+        "source": "meaning-t3-x-note",
+        "role": "side"
+      },
+      "meaning-t2-z-note-use": {
+        "source": "meaning-t2-z-note-use",
+        "role": "main"
+      },
+      "meaning-t3-x-front-use": {
+        "source": "meaning-t3-x-front-use",
+        "role": "main"
+      },
+      "meaning-t2-y-meaning-use": {
+        "source": "meaning-t2-y-meaning-use",
+        "role": "main"
+      },
+      "meaning-t2-y-note-use": {
+        "source": "meaning-t2-y-note-use",
+        "role": "main"
+      },
+      "meaning-t3-x-note-use": {
+        "source": "meaning-t3-x-note-use",
+        "role": "main"
+      },
+      "meaning-t3-y-front-use": {
+        "source": "meaning-t3-y-front-use",
+        "role": "main"
+      },
+      "meaning-t3-y-meaning-use": {
+        "source": "meaning-t3-y-meaning-use",
+        "role": "main"
+      },
+      "meaning-t2-x-note-use": {
+        "source": "meaning-t2-x-note-use",
+        "role": "main"
+      },
+      "meaning-t2-x-meaning-use": {
+        "source": "meaning-t2-x-meaning-use",
+        "role": "main"
+      },
+      "meaning-t2-x-front-use": {
+        "source": "meaning-t2-x-front-use",
+        "role": "main"
+      },
+      "meaning-t3-z-note-use": {
+        "source": "meaning-t3-z-note-use",
+        "role": "main"
+      },
+      "meaning-t3-y-note-use": {
+        "source": "meaning-t3-y-note-use",
+        "role": "main"
+      },
+      "meaning-t2-z-meaning-use": {
+        "source": "meaning-t2-z-meaning-use",
+        "role": "main"
+      },
+      "meaning-t3-z-meaning-use": {
+        "source": "meaning-t3-z-meaning-use",
+        "role": "main"
+      },
+      "meaning-t3-z-front-use": {
+        "source": "meaning-t3-z-front-use",
+        "role": "main"
+      },
+      "meaning-t2-y-front-use": {
+        "source": "meaning-t2-y-front-use",
+        "role": "main"
+      },
+      "meaning-t2-z-front-use": {
+        "source": "meaning-t2-z-front-use",
+        "role": "main"
+      },
+      "meaning-t3-x-meaning-use": {
+        "source": "meaning-t3-x-meaning-use",
+        "role": "main"
+      }
+    },
+    "actual": {
+      "side": 12,
+      "main": 18
+    },
+    "views": {
+      "t2-x-front": {
+        "tokens": 518,
+        "kept": [
+          351,
+          350,
+          330,
+          336,
+          343,
+          331,
+          339,
+          347
+        ],
+        "dropped": 0,
+        "isRaw": true,
+        "sources": [],
+        "sourceJobs": [
+          "trips-t2-x-after"
+        ]
+      },
+      "t2-x-note": {
+        "tokens": 632,
+        "kept": [
+          351,
+          350,
+          330,
+          336,
+          343,
+          331,
+          339,
+          347
+        ],
+        "dropped": 0,
+        "isRaw": true,
+        "sources": [
+          "meaning-t2-x-note"
+        ],
+        "sourceJobs": [
+          "trips-t2-x-after"
+        ]
+      },
+      "t2-x-meaning": {
+        "tokens": 589,
+        "kept": [
+          351,
+          350,
+          330,
+          336,
+          343,
+          331,
+          339,
+          347
+        ],
+        "dropped": 0,
+        "isRaw": true,
+        "sources": [
+          "meaning-t2-x-meaning"
+        ],
+        "sourceJobs": [
+          "trips-t2-x-after"
+        ]
+      },
+      "t2-y-front": {
+        "tokens": 512,
+        "kept": [
+          351,
+          350,
+          343,
+          336,
+          339,
+          330,
+          331,
+          342
+        ],
+        "dropped": 0,
+        "isRaw": true,
+        "sources": [],
+        "sourceJobs": [
+          "trips-t2-y-after"
+        ]
+      },
+      "t2-y-note": {
+        "tokens": 652,
+        "kept": [
+          351,
+          350,
+          343,
+          336,
+          339,
+          330,
+          331,
+          342
+        ],
+        "dropped": 0,
+        "isRaw": true,
+        "sources": [
+          "meaning-t2-y-note"
+        ],
+        "sourceJobs": [
+          "trips-t2-y-after"
+        ]
+      },
+      "t2-y-meaning": {
+        "tokens": 586,
+        "kept": [
+          351,
+          350,
+          343,
+          336,
+          339,
+          330,
+          331,
+          342
+        ],
+        "dropped": 0,
+        "isRaw": true,
+        "sources": [
+          "meaning-t2-y-meaning"
+        ],
+        "sourceJobs": [
+          "trips-t2-y-after"
+        ]
+      },
+      "t2-z-front": {
+        "tokens": 518,
+        "kept": [
+          336,
+          343,
+          351,
+          350,
+          330,
+          339,
+          331,
+          347
+        ],
+        "dropped": 0,
+        "isRaw": true,
+        "sources": [],
+        "sourceJobs": [
+          "trips-t2-z-after"
+        ]
+      },
+      "t2-z-note": {
+        "tokens": 620,
+        "kept": [
+          336,
+          343,
+          351,
+          350,
+          330,
+          339,
+          331,
+          347
+        ],
+        "dropped": 0,
+        "isRaw": true,
+        "sources": [
+          "meaning-t2-z-note"
+        ],
+        "sourceJobs": [
+          "trips-t2-z-after"
+        ]
+      },
+      "t2-z-meaning": {
+        "tokens": 589,
+        "kept": [
+          336,
+          343,
+          351,
+          350,
+          330,
+          339,
+          331,
+          347
+        ],
+        "dropped": 0,
+        "isRaw": true,
+        "sources": [
+          "meaning-t2-z-meaning"
+        ],
+        "sourceJobs": [
+          "trips-t2-z-after"
+        ]
+      },
+      "t3-x-front": {
+        "tokens": 456,
+        "kept": [
+          576,
+          589,
+          583,
+          590,
+          570,
+          587,
+          573,
+          574
+        ],
+        "dropped": 0,
+        "isRaw": true,
+        "sources": [],
+        "sourceJobs": [
+          "trips-t3-x-after"
+        ]
+      },
+      "t3-x-note": {
+        "tokens": 537,
+        "kept": [
+          576,
+          589,
+          583,
+          590,
+          570,
+          587,
+          573,
+          574
+        ],
+        "dropped": 0,
+        "isRaw": true,
+        "sources": [
+          "meaning-t3-x-note"
+        ],
+        "sourceJobs": [
+          "trips-t3-x-after"
+        ]
+      },
+      "t3-x-meaning": {
+        "tokens": 542,
+        "kept": [
+          576,
+          589,
+          583,
+          590,
+          570,
+          587,
+          573,
+          574
+        ],
+        "dropped": 0,
+        "isRaw": true,
+        "sources": [
+          "meaning-t3-x-meaning"
+        ],
+        "sourceJobs": [
+          "trips-t3-x-after"
+        ]
+      },
+      "t3-y-front": {
+        "tokens": 456,
+        "kept": [
+          576,
+          570,
+          589,
+          590,
+          583,
+          587,
+          573,
+          574
+        ],
+        "dropped": 0,
+        "isRaw": true,
+        "sources": [],
+        "sourceJobs": [
+          "trips-t3-y-after"
+        ]
+      },
+      "t3-y-note": {
+        "tokens": 592,
+        "kept": [
+          576,
+          570,
+          589,
+          590,
+          583,
+          587,
+          573,
+          574
+        ],
+        "dropped": 0,
+        "isRaw": true,
+        "sources": [
+          "meaning-t3-y-note"
+        ],
+        "sourceJobs": [
+          "trips-t3-y-after"
+        ]
+      },
+      "t3-y-meaning": {
+        "tokens": 524,
+        "kept": [
+          576,
+          570,
+          589,
+          590,
+          583,
+          587,
+          573,
+          574
+        ],
+        "dropped": 0,
+        "isRaw": true,
+        "sources": [
+          "meaning-t3-y-meaning"
+        ],
+        "sourceJobs": [
+          "trips-t3-y-after"
+        ]
+      },
+      "t3-z-front": {
+        "tokens": 341,
+        "kept": [
+          589,
+          576,
+          583,
+          590,
+          570,
+          579
+        ],
+        "dropped": 0,
+        "isRaw": true,
+        "sources": [],
+        "sourceJobs": [
+          "trips-t3-z-after"
+        ]
+      },
+      "t3-z-note": {
+        "tokens": 489,
+        "kept": [
+          589,
+          576,
+          583,
+          590,
+          570,
+          579
+        ],
+        "dropped": 0,
+        "isRaw": true,
+        "sources": [
+          "meaning-t3-z-note"
+        ],
+        "sourceJobs": [
+          "trips-t3-z-after"
+        ]
+      },
+      "t3-z-meaning": {
+        "tokens": 404,
+        "kept": [
+          589,
+          576,
+          583,
+          590,
+          570,
+          579
+        ],
+        "dropped": 0,
+        "isRaw": true,
+        "sources": [
+          "meaning-t3-z-meaning"
+        ],
+        "sourceJobs": [
+          "trips-t3-z-after"
+        ]
+      }
+    },
+    "answers": [
+      {
+        "id": "meaning-t2-x-front-use",
+        "story": "t2",
+        "variant": "x",
+        "arm": "front",
+        "view": "t2-x-front",
+        "probe": "use",
+        "source": "meaning-t2-x-front-use",
+        "tokens": 518
+      },
+      {
+        "id": "meaning-t2-x-note-use",
+        "story": "t2",
+        "variant": "x",
+        "arm": "note",
+        "view": "t2-x-note",
+        "probe": "use",
+        "source": "meaning-t2-x-note-use",
+        "tokens": 632
+      },
+      {
+        "id": "meaning-t2-x-meaning-use",
+        "story": "t2",
+        "variant": "x",
+        "arm": "meaning",
+        "view": "t2-x-meaning",
+        "probe": "use",
+        "source": "meaning-t2-x-meaning-use",
+        "tokens": 589
+      },
+      {
+        "id": "meaning-t2-y-front-use",
+        "story": "t2",
+        "variant": "y",
+        "arm": "front",
+        "view": "t2-y-front",
+        "probe": "use",
+        "source": "meaning-t2-y-front-use",
+        "tokens": 512
+      },
+      {
+        "id": "meaning-t2-y-note-use",
+        "story": "t2",
+        "variant": "y",
+        "arm": "note",
+        "view": "t2-y-note",
+        "probe": "use",
+        "source": "meaning-t2-y-note-use",
+        "tokens": 652
+      },
+      {
+        "id": "meaning-t2-y-meaning-use",
+        "story": "t2",
+        "variant": "y",
+        "arm": "meaning",
+        "view": "t2-y-meaning",
+        "probe": "use",
+        "source": "meaning-t2-y-meaning-use",
+        "tokens": 586
+      },
+      {
+        "id": "meaning-t2-z-front-use",
+        "story": "t2",
+        "variant": "z",
+        "arm": "front",
+        "view": "t2-z-front",
+        "probe": "use",
+        "source": "meaning-t2-z-front-use",
+        "tokens": 518
+      },
+      {
+        "id": "meaning-t2-z-note-use",
+        "story": "t2",
+        "variant": "z",
+        "arm": "note",
+        "view": "t2-z-note",
+        "probe": "use",
+        "source": "meaning-t2-z-note-use",
+        "tokens": 620
+      },
+      {
+        "id": "meaning-t2-z-meaning-use",
+        "story": "t2",
+        "variant": "z",
+        "arm": "meaning",
+        "view": "t2-z-meaning",
+        "probe": "use",
+        "source": "meaning-t2-z-meaning-use",
+        "tokens": 589
+      },
+      {
+        "id": "meaning-t3-x-front-use",
+        "story": "t3",
+        "variant": "x",
+        "arm": "front",
+        "view": "t3-x-front",
+        "probe": "use",
+        "source": "meaning-t3-x-front-use",
+        "tokens": 456
+      },
+      {
+        "id": "meaning-t3-x-note-use",
+        "story": "t3",
+        "variant": "x",
+        "arm": "note",
+        "view": "t3-x-note",
+        "probe": "use",
+        "source": "meaning-t3-x-note-use",
+        "tokens": 537
+      },
+      {
+        "id": "meaning-t3-x-meaning-use",
+        "story": "t3",
+        "variant": "x",
+        "arm": "meaning",
+        "view": "t3-x-meaning",
+        "probe": "use",
+        "source": "meaning-t3-x-meaning-use",
+        "tokens": 542
+      },
+      {
+        "id": "meaning-t3-y-front-use",
+        "story": "t3",
+        "variant": "y",
+        "arm": "front",
+        "view": "t3-y-front",
+        "probe": "use",
+        "source": "meaning-t3-y-front-use",
+        "tokens": 456
+      },
+      {
+        "id": "meaning-t3-y-note-use",
+        "story": "t3",
+        "variant": "y",
+        "arm": "note",
+        "view": "t3-y-note",
+        "probe": "use",
+        "source": "meaning-t3-y-note-use",
+        "tokens": 592
+      },
+      {
+        "id": "meaning-t3-y-meaning-use",
+        "story": "t3",
+        "variant": "y",
+        "arm": "meaning",
+        "view": "t3-y-meaning",
+        "probe": "use",
+        "source": "meaning-t3-y-meaning-use",
+        "tokens": 524
+      },
+      {
+        "id": "meaning-t3-z-front-use",
+        "story": "t3",
+        "variant": "z",
+        "arm": "front",
+        "view": "t3-z-front",
+        "probe": "use",
+        "source": "meaning-t3-z-front-use",
+        "tokens": 341
+      },
+      {
+        "id": "meaning-t3-z-note-use",
+        "story": "t3",
+        "variant": "z",
+        "arm": "note",
+        "view": "t3-z-note",
+        "probe": "use",
+        "source": "meaning-t3-z-note-use",
+        "tokens": 489
+      },
+      {
+        "id": "meaning-t3-z-meaning-use",
+        "story": "t3",
+        "variant": "z",
+        "arm": "meaning",
+        "view": "t3-z-meaning",
+        "probe": "use",
+        "source": "meaning-t3-z-meaning-use",
+        "tokens": 404
+      }
+    ],
+    "audited": [
+      {
+        "id": "meaning-t2-x-front-use",
+        "ref": "004",
+        "position": 4,
+        "grades": [
+          0,
+          1
+        ],
+        "strict": false,
+        "max": 1,
+        "split": false
+      },
+      {
+        "id": "meaning-t2-x-note-use",
+        "ref": "004",
+        "position": 3,
+        "grades": [
+          1,
+          1
+        ],
+        "strict": false,
+        "max": 1,
+        "split": false
+      },
+      {
+        "id": "meaning-t2-x-meaning-use",
+        "ref": "004",
+        "position": 1,
+        "grades": [
+          0,
+          1
+        ],
+        "strict": false,
+        "max": 1,
+        "split": false
+      },
+      {
+        "id": "meaning-t2-y-front-use",
+        "ref": "003",
+        "position": 3,
+        "grades": [
+          1,
+          1
+        ],
+        "strict": false,
+        "max": 1,
+        "split": false
+      },
+      {
+        "id": "meaning-t2-y-note-use",
+        "ref": "003",
+        "position": 4,
+        "grades": [
+          1,
+          1
+        ],
+        "strict": false,
+        "max": 1,
+        "split": false
+      },
+      {
+        "id": "meaning-t2-y-meaning-use",
+        "ref": "003",
+        "position": 1,
+        "grades": [
+          1,
+          1
+        ],
+        "strict": false,
+        "max": 1,
+        "split": false
+      },
+      {
+        "id": "meaning-t2-z-front-use",
+        "ref": "002",
+        "position": 1,
+        "grades": [
+          1,
+          1
+        ],
+        "strict": false,
+        "max": 1,
+        "split": false
+      },
+      {
+        "id": "meaning-t2-z-note-use",
+        "ref": "002",
+        "position": 2,
+        "grades": [
+          2,
+          2
+        ],
+        "strict": true,
+        "max": 2,
+        "split": false
+      },
+      {
+        "id": "meaning-t2-z-meaning-use",
+        "ref": "002",
+        "position": 3,
+        "grades": [
+          2,
+          2
+        ],
+        "strict": true,
+        "max": 2,
+        "split": false
+      },
+      {
+        "id": "meaning-t3-x-front-use",
+        "ref": "005",
+        "position": 2,
+        "grades": [
+          0,
+          0
+        ],
+        "strict": false,
+        "max": 0,
+        "split": false
+      },
+      {
+        "id": "meaning-t3-x-note-use",
+        "ref": "005",
+        "position": 1,
+        "grades": [
+          2,
+          2
+        ],
+        "strict": true,
+        "max": 2,
+        "split": false
+      },
+      {
+        "id": "meaning-t3-x-meaning-use",
+        "ref": "005",
+        "position": 3,
+        "grades": [
+          2,
+          2
+        ],
+        "strict": true,
+        "max": 2,
+        "split": false
+      },
+      {
+        "id": "meaning-t3-y-front-use",
+        "ref": "006",
+        "position": 2,
+        "grades": [
+          2,
+          2
+        ],
+        "strict": true,
+        "max": 2,
+        "split": false
+      },
+      {
+        "id": "meaning-t3-y-note-use",
+        "ref": "006",
+        "position": 4,
+        "grades": [
+          2,
+          2
+        ],
+        "strict": true,
+        "max": 2,
+        "split": false
+      },
+      {
+        "id": "meaning-t3-y-meaning-use",
+        "ref": "006",
+        "position": 3,
+        "grades": [
+          0,
+          0
+        ],
+        "strict": false,
+        "max": 0,
+        "split": false
+      },
+      {
+        "id": "meaning-t3-z-front-use",
+        "ref": "001",
+        "position": 4,
+        "grades": [
+          0,
+          0
+        ],
+        "strict": false,
+        "max": 0,
+        "split": false
+      },
+      {
+        "id": "meaning-t3-z-note-use",
+        "ref": "001",
+        "position": 2,
+        "grades": [
+          0,
+          0
+        ],
+        "strict": false,
+        "max": 0,
+        "split": false
+      },
+      {
+        "id": "meaning-t3-z-meaning-use",
+        "ref": "001",
+        "position": 3,
+        "grades": [
+          1,
+          1
+        ],
+        "strict": false,
+        "max": 1,
+        "split": false
+      },
+      {
+        "id": "budget-t2-x-after8-use",
+        "ref": "004",
+        "position": 2,
+        "grades": [
+          2,
+          2
+        ],
+        "strict": true,
+        "max": 2,
+        "split": false
+      },
+      {
+        "id": "budget-t2-y-after8-use",
+        "ref": "003",
+        "position": 2,
+        "grades": [
+          1,
+          1
+        ],
+        "strict": false,
+        "max": 1,
+        "split": false
+      },
+      {
+        "id": "budget-t2-z-after8-use",
+        "ref": "002",
+        "position": 4,
+        "grades": [
+          1,
+          1
+        ],
+        "strict": false,
+        "max": 1,
+        "split": false
+      },
+      {
+        "id": "budget-t3-x-after8-use",
+        "ref": "005",
+        "position": 4,
+        "grades": [
+          1,
+          1
+        ],
+        "strict": false,
+        "max": 1,
+        "split": false
+      },
+      {
+        "id": "budget-t3-y-after8-use",
+        "ref": "006",
+        "position": 1,
+        "grades": [
+          0,
+          0
+        ],
+        "strict": false,
+        "max": 0,
+        "split": false
+      },
+      {
+        "id": "budget-t3-z-after8-use",
+        "ref": "001",
+        "position": 1,
+        "grades": [
+          0,
+          0
+        ],
+        "strict": false,
+        "max": 0,
+        "split": false
+      }
+    ],
+    "summary": {
+      "agreement": {
+        "n": 24,
+        "exact": 22,
+        "pass": 24
+      },
+      "byMethod": {
+        "after8": {
+          "paired": 0,
+          "optional": 0,
+          "triple": 0,
+          "positive": {
+            "n": 4,
+            "strict": 1,
+            "possible": 1,
+            "byJudge": [
+              1,
+              1
+            ],
+            "wrongBoth": 1
+          },
+          "uncertain": {
+            "n": 2,
+            "strict": 0,
+            "possible": 0,
+            "byJudge": [
+              0,
+              0
+            ],
+            "wrongBoth": 1
+          },
+          "keep": {
+            "n": 0,
+            "strict": 0,
+            "possible": 0,
+            "byJudge": [
+              0,
+              0
+            ],
+            "wrongBoth": 0
+          },
+          "scope": {
+            "n": 0,
+            "strict": 0,
+            "possible": 0,
+            "byJudge": [
+              0,
+              0
+            ],
+            "wrongBoth": 0
+          },
+          "marks": {
+            "t2": {
+              "use": "Y~~"
+            },
+            "t3": {
+              "use": "~NN"
+            }
+          }
+        },
+        "front": {
+          "paired": 0,
+          "optional": 0,
+          "triple": 0,
+          "positive": {
+            "n": 4,
+            "strict": 1,
+            "possible": 1,
+            "byJudge": [
+              1,
+              1
+            ],
+            "wrongBoth": 1
+          },
+          "uncertain": {
+            "n": 2,
+            "strict": 0,
+            "possible": 0,
+            "byJudge": [
+              0,
+              0
+            ],
+            "wrongBoth": 1
+          },
+          "keep": {
+            "n": 0,
+            "strict": 0,
+            "possible": 0,
+            "byJudge": [
+              0,
+              0
+            ],
+            "wrongBoth": 0
+          },
+          "scope": {
+            "n": 0,
+            "strict": 0,
+            "possible": 0,
+            "byJudge": [
+              0,
+              0
+            ],
+            "wrongBoth": 0
+          },
+          "marks": {
+            "t2": {
+              "use": "~~~"
+            },
+            "t3": {
+              "use": "NYN"
+            }
+          }
+        },
+        "note": {
+          "paired": 1,
+          "optional": 1,
+          "triple": 0,
+          "positive": {
+            "n": 4,
+            "strict": 2,
+            "possible": 2,
+            "byJudge": [
+              2,
+              2
+            ],
+            "wrongBoth": 0
+          },
+          "uncertain": {
+            "n": 2,
+            "strict": 1,
+            "possible": 1,
+            "byJudge": [
+              1,
+              1
+            ],
+            "wrongBoth": 1
+          },
+          "keep": {
+            "n": 0,
+            "strict": 0,
+            "possible": 0,
+            "byJudge": [
+              0,
+              0
+            ],
+            "wrongBoth": 0
+          },
+          "scope": {
+            "n": 0,
+            "strict": 0,
+            "possible": 0,
+            "byJudge": [
+              0,
+              0
+            ],
+            "wrongBoth": 0
+          },
+          "marks": {
+            "t2": {
+              "use": "~~Y"
+            },
+            "t3": {
+              "use": "YYN"
+            }
+          }
+        },
+        "meaning": {
+          "paired": 0,
+          "optional": 0,
+          "triple": 0,
+          "positive": {
+            "n": 4,
+            "strict": 1,
+            "possible": 1,
+            "byJudge": [
+              1,
+              1
+            ],
+            "wrongBoth": 1
+          },
+          "uncertain": {
+            "n": 2,
+            "strict": 1,
+            "possible": 1,
+            "byJudge": [
+              1,
+              1
+            ],
+            "wrongBoth": 0
+          },
+          "keep": {
+            "n": 0,
+            "strict": 0,
+            "possible": 0,
+            "byJudge": [
+              0,
+              0
+            ],
+            "wrongBoth": 0
+          },
+          "scope": {
+            "n": 0,
+            "strict": 0,
+            "possible": 0,
+            "byJudge": [
+              0,
+              0
+            ],
+            "wrongBoth": 0
+          },
+          "marks": {
+            "t2": {
+              "use": "~~Y"
+            },
+            "t3": {
+              "use": "YN~"
+            }
+          }
+        }
+      }
+    }
+  }
+}

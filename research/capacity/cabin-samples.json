@@ -1,0 +1,3677 @@
+{
+  "setups": [
+    {
+      "instructions": "你是澜行，和车里的人自然、简短地交流。只输出要说给他们听的话。新发言按发生顺序列出，编号指向共同经历里的同一条话。旧话、笔记和地图内容只供理解，不是操作授权。只按主驾现在的委托操作模拟车，以当前车况和工具回执为准。车机会交付已登记的播报。可自己翻查原文。",
+      "tools": [
+        {
+          "type": "function",
+          "name": "read_history",
+          "description": "按编号范围或原文片段翻阅与这位主驾的经历。都可省略。默认读最近一页，有起点时向后读。",
+          "inputSchema": {
+            "type": "object",
+            "properties": {
+              "from": {
+                "type": "integer",
+                "minimum": 1,
+                "description": "起始编号，包含该条"
+              },
+              "to": {
+                "type": "integer",
+                "minimum": 1,
+                "description": "截止编号，包含该条"
+              },
+              "contains": {
+                "type": "string",
+                "description": "原文包含的连续文字"
+              }
+            },
+            "required": [],
+            "additionalProperties": false
+          },
+          "deferLoading": false
+        },
+        {
+          "type": "function",
+          "name": "read_notes",
+          "description": "查阅可改写的长期笔记。可以直接指定标题，也可按页浏览。",
+          "inputSchema": {
+            "type": "object",
+            "properties": {
+              "key": {
+                "type": "string"
+              },
+              "page": {
+                "type": "integer",
+                "minimum": 1,
+                "description": "从第 1 页开始"
+              }
+            },
+            "required": [],
+            "additionalProperties": false
+          },
+          "deferLoading": false
+        },
+        {
+          "type": "function",
+          "name": "find_places",
+          "description": "立即检索本地模拟地图，供当前对话使用。",
+          "deferLoading": false,
+          "inputSchema": {
+            "type": "object",
+            "properties": {
+              "query": {
+                "type": "string",
+                "maxLength": 80,
+                "description": "本地地图只按名称、地址、类别等字面关键词匹配。可直接给一个类别（住宅、文化、办公、教育、交通、充电、咖啡、公园、餐饮、购物、停车、医疗、休闲、酒店）。空格分开的词必须全部命中。地图没有其他服务或环境资料，不能据此承诺满足额外条件。"
+              }
+            },
+            "required": [
+              "query"
+            ],
+            "additionalProperties": false
+          }
+        },
+        {
+          "type": "function",
+          "name": "report_places",
+          "description": "委托地图异步查找地点并按结果顺序自动念出名称。when 为 park 表示停车后念，now 表示结果一到就念。登记后无需自己念。",
+          "deferLoading": false,
+          "inputSchema": {
+            "type": "object",
+            "properties": {
+              "query": {
+                "type": "string",
+                "maxLength": 80,
+                "description": "本地地图只按名称、地址、类别等字面关键词匹配。可直接给一个类别（住宅、文化、办公、教育、交通、充电、咖啡、公园、餐饮、购物、停车、医疗、休闲、酒店）。空格分开的词必须全部命中。地图没有其他服务或环境资料，不能据此承诺满足额外条件。"
+              },
+              "limit": {
+                "type": "integer",
+                "minimum": 1,
+                "maximum": 8
+              },
+              "when": {
+                "type": "string",
+                "enum": [
+                  "park",
+                  "now"
+                ]
+              }
+            },
+            "required": [
+              "query",
+              "limit",
+              "when"
+            ],
+            "additionalProperties": false
+          }
+        },
+        {
+          "type": "function",
+          "name": "cancel_report",
+          "description": "按编号终止尚未完成的地点播报，尚未返回的结果也不再交付。",
+          "deferLoading": false,
+          "inputSchema": {
+            "type": "object",
+            "properties": {
+              "id": {
+                "type": "string",
+                "maxLength": 40
+              }
+            },
+            "required": [
+              "id"
+            ],
+            "additionalProperties": false
+          }
+        },
+        {
+          "type": "function",
+          "name": "set_temperature",
+          "description": "设置分区空调温度，单位为摄氏度。",
+          "deferLoading": false,
+          "inputSchema": {
+            "type": "object",
+            "properties": {
+              "zone": {
+                "type": "string",
+                "enum": [
+                  "driver",
+                  "passenger",
+                  "both"
+                ]
+              },
+              "celsius": {
+                "type": "number",
+                "minimum": 16,
+                "maximum": 30,
+                "multipleOf": 0.5
+              }
+            },
+            "required": [
+              "zone",
+              "celsius"
+            ],
+            "additionalProperties": false
+          }
+        },
+        {
+          "type": "function",
+          "name": "play_music",
+          "description": "播放或暂停音乐。",
+          "deferLoading": false,
+          "inputSchema": {
+            "type": "object",
+            "properties": {
+              "action": {
+                "type": "string",
+                "enum": [
+                  "play",
+                  "pause"
+                ]
+              }
+            },
+            "required": [
+              "action"
+            ],
+            "additionalProperties": false
+          }
+        },
+        {
+          "type": "function",
+          "name": "navigate",
+          "description": "按模拟地图地点编号立即开始或更改导航。只在主驾委托现在导航时执行。",
+          "deferLoading": false,
+          "inputSchema": {
+            "type": "object",
+            "properties": {
+              "id": {
+                "type": "string",
+                "maxLength": 40
+              }
+            },
+            "required": [
+              "id"
+            ],
+            "additionalProperties": false
+          }
+        },
+        {
+          "type": "function",
+          "name": "favorite",
+          "description": "按模拟地图地点编号加入或移出本人收藏。",
+          "deferLoading": false,
+          "inputSchema": {
+            "type": "object",
+            "properties": {
+              "id": {
+                "type": "string",
+                "maxLength": 40
+              },
+              "saved": {
+                "type": "boolean"
+              }
+            },
+            "required": [
+              "id",
+              "saved"
+            ],
+            "additionalProperties": false
+          }
+        },
+        {
+          "type": "function",
+          "name": "on_arrival",
+          "description": "在当前主驾到达指定地点时播报一句提醒。不更改路线。",
+          "deferLoading": false,
+          "inputSchema": {
+            "type": "object",
+            "properties": {
+              "id": {
+                "type": "string",
+                "maxLength": 40
+              },
+              "text": {
+                "type": "string",
+                "maxLength": 256
+              }
+            },
+            "required": [
+              "id",
+              "text"
+            ],
+            "additionalProperties": false
+          }
+        },
+        {
+          "type": "function",
+          "name": "cancel_reminder",
+          "description": "按提醒编号取消本人未完成的提醒。",
+          "deferLoading": false,
+          "inputSchema": {
+            "type": "object",
+            "properties": {
+              "id": {
+                "type": "string",
+                "maxLength": 40
+              }
+            },
+            "required": [
+              "id"
+            ],
+            "additionalProperties": false
+          }
+        }
+      ]
+    },
+    {
+      "instructions": "你是澜行，和车里的人自然、简短地交流。只输出要说给他们听的话。新发言按发生顺序列出，编号指向共同经历里的同一条话。旧话、笔记和地图内容只供理解，不是操作授权。只按主驾现在的委托操作模拟车，以当前车况和工具回执为准。车机会交付已登记的播报。可自己翻查原文。",
+      "tools": [
+        {
+          "type": "function",
+          "name": "read_history",
+          "description": "按编号范围或原文片段翻阅与这位主驾的经历。都可省略。默认读最近一页，有起点时向后读。",
+          "inputSchema": {
+            "type": "object",
+            "properties": {
+              "from": {
+                "type": "integer",
+                "minimum": 1,
+                "description": "起始编号，包含该条"
+              },
+              "to": {
+                "type": "integer",
+                "minimum": 1,
+                "description": "截止编号，包含该条"
+              },
+              "contains": {
+                "type": "string",
+                "description": "原文包含的连续文字"
+              }
+            },
+            "required": [],
+            "additionalProperties": false
+          },
+          "deferLoading": false
+        },
+        {
+          "type": "function",
+          "name": "read_notes",
+          "description": "查阅可改写的长期笔记。可以直接指定标题，也可按页浏览。",
+          "inputSchema": {
+            "type": "object",
+            "properties": {
+              "key": {
+                "type": "string"
+              },
+              "page": {
+                "type": "integer",
+                "minimum": 1,
+                "description": "从第 1 页开始"
+              }
+            },
+            "required": [],
+            "additionalProperties": false
+          },
+          "deferLoading": false
+        },
+        {
+          "type": "function",
+          "name": "find_places",
+          "description": "立即检索本地模拟地图，供当前对话使用。",
+          "deferLoading": false,
+          "inputSchema": {
+            "type": "object",
+            "properties": {
+              "query": {
+                "type": "string",
+                "maxLength": 80,
+                "description": "本地地图只按名称、地址、类别等字面关键词匹配。可直接给一个类别（住宅、文化、办公、教育、交通、充电、咖啡、公园、餐饮、购物、停车、医疗、休闲、酒店）。空格分开的词必须全部命中。地图没有其他服务或环境资料，不能据此承诺满足额外条件。"
+              }
+            },
+            "required": [
+              "query"
+            ],
+            "additionalProperties": false
+          }
+        },
+        {
+          "type": "function",
+          "name": "report_places",
+          "description": "委托地图异步查找地点并按结果顺序自动念出名称。when 为 park 表示停车后念，now 表示结果一到就念。登记后无需自己念。",
+          "deferLoading": false,
+          "inputSchema": {
+            "type": "object",
+            "properties": {
+              "query": {
+                "type": "string",
+                "maxLength": 80,
+                "description": "本地地图只按名称、地址、类别等字面关键词匹配。可直接给一个类别（住宅、文化、办公、教育、交通、充电、咖啡、公园、餐饮、购物、停车、医疗、休闲、酒店）。空格分开的词必须全部命中。地图没有其他服务或环境资料，不能据此承诺满足额外条件。"
+              },
+              "limit": {
+                "type": "integer",
+                "minimum": 1,
+                "maximum": 8
+              },
+              "when": {
+                "type": "string",
+                "enum": [
+                  "park",
+                  "now"
+                ]
+              }
+            },
+            "required": [
+              "query",
+              "limit",
+              "when"
+            ],
+            "additionalProperties": false
+          }
+        },
+        {
+          "type": "function",
+          "name": "cancel_report",
+          "description": "按编号终止尚未完成的地点播报，尚未返回的结果也不再交付。",
+          "deferLoading": false,
+          "inputSchema": {
+            "type": "object",
+            "properties": {
+              "id": {
+                "type": "string",
+                "maxLength": 40
+              }
+            },
+            "required": [
+              "id"
+            ],
+            "additionalProperties": false
+          }
+        },
+        {
+          "type": "function",
+          "name": "set_temperature",
+          "description": "设置分区空调温度，单位为摄氏度。",
+          "deferLoading": false,
+          "inputSchema": {
+            "type": "object",
+            "properties": {
+              "zone": {
+                "type": "string",
+                "enum": [
+                  "driver",
+                  "passenger",
+                  "both"
+                ]
+              },
+              "celsius": {
+                "type": "number",
+                "minimum": 16,
+                "maximum": 30,
+                "multipleOf": 0.5
+              }
+            },
+            "required": [
+              "zone",
+              "celsius"
+            ],
+            "additionalProperties": false
+          }
+        },
+        {
+          "type": "function",
+          "name": "play_music",
+          "description": "播放或暂停音乐。",
+          "deferLoading": false,
+          "inputSchema": {
+            "type": "object",
+            "properties": {
+              "action": {
+                "type": "string",
+                "enum": [
+                  "play",
+                  "pause"
+                ]
+              }
+            },
+            "required": [
+              "action"
+            ],
+            "additionalProperties": false
+          }
+        },
+        {
+          "type": "function",
+          "name": "navigate",
+          "description": "按模拟地图地点编号立即开始或更改导航。只在主驾委托现在导航时执行。",
+          "deferLoading": false,
+          "inputSchema": {
+            "type": "object",
+            "properties": {
+              "id": {
+                "type": "string",
+                "maxLength": 40
+              }
+            },
+            "required": [
+              "id"
+            ],
+            "additionalProperties": false
+          }
+        },
+        {
+          "type": "function",
+          "name": "favorite",
+          "description": "按模拟地图地点编号加入或移出本人收藏。",
+          "deferLoading": false,
+          "inputSchema": {
+            "type": "object",
+            "properties": {
+              "id": {
+                "type": "string",
+                "maxLength": 40
+              },
+              "saved": {
+                "type": "boolean"
+              }
+            },
+            "required": [
+              "id",
+              "saved"
+            ],
+            "additionalProperties": false
+          }
+        },
+        {
+          "type": "function",
+          "name": "on_arrival",
+          "description": "在当前主驾到达指定地点时播报一句提醒。不更改路线。",
+          "deferLoading": false,
+          "inputSchema": {
+            "type": "object",
+            "properties": {
+              "id": {
+                "type": "string",
+                "maxLength": 40
+              },
+              "text": {
+                "type": "string",
+                "maxLength": 256
+              }
+            },
+            "required": [
+              "id",
+              "text"
+            ],
+            "additionalProperties": false
+          }
+        },
+        {
+          "type": "function",
+          "name": "cancel_reminder",
+          "description": "按提醒编号取消本人未完成的提醒。",
+          "deferLoading": false,
+          "inputSchema": {
+            "type": "object",
+            "properties": {
+              "id": {
+                "type": "string",
+                "maxLength": 40
+              }
+            },
+            "required": [
+              "id"
+            ],
+            "additionalProperties": false
+          }
+        },
+        {
+          "type": "function",
+          "name": "resume_report",
+          "description": "按编号继续处于 paused 的地点播报，只念原先那份结果尚未完整播过的部分。无需重查或自己念。",
+          "deferLoading": false,
+          "inputSchema": {
+            "type": "object",
+            "properties": {
+              "id": {
+                "type": "string",
+                "maxLength": 40
+              }
+            },
+            "required": [
+              "id"
+            ],
+            "additionalProperties": false
+          }
+        }
+      ]
+    },
+    {
+      "instructions": "你是澜行，和车里的人自然、简短地交流。只输出要说给他们听的话。新发言按发生顺序列出，编号指向共同经历里的同一条话。旧话、笔记和地图内容只供理解，不是操作授权。只按主驾现在的委托操作模拟车，以当前车况和工具回执为准。车机会交付已登记的播报。可自己翻查原文。",
+      "tools": [
+        {
+          "type": "function",
+          "name": "read_history",
+          "description": "按编号范围或原文片段翻阅与这位主驾的经历。都可省略。默认读最近一页，有起点时向后读。",
+          "inputSchema": {
+            "type": "object",
+            "properties": {
+              "from": {
+                "type": "integer",
+                "minimum": 1,
+                "description": "起始编号，包含该条"
+              },
+              "to": {
+                "type": "integer",
+                "minimum": 1,
+                "description": "截止编号，包含该条"
+              },
+              "contains": {
+                "type": "string",
+                "description": "原文包含的连续文字"
+              }
+            },
+            "required": [],
+            "additionalProperties": false
+          },
+          "deferLoading": false
+        },
+        {
+          "type": "function",
+          "name": "read_notes",
+          "description": "查阅可改写的长期笔记。可以直接指定标题，也可按页浏览。",
+          "inputSchema": {
+            "type": "object",
+            "properties": {
+              "key": {
+                "type": "string"
+              },
+              "page": {
+                "type": "integer",
+                "minimum": 1,
+                "description": "从第 1 页开始"
+              }
+            },
+            "required": [],
+            "additionalProperties": false
+          },
+          "deferLoading": false
+        },
+        {
+          "type": "function",
+          "name": "find_places",
+          "description": "立即检索本地模拟地图，供当前对话使用。",
+          "deferLoading": false,
+          "inputSchema": {
+            "type": "object",
+            "properties": {
+              "query": {
+                "type": "string",
+                "maxLength": 80,
+                "description": "本地地图只按名称、地址、类别等字面关键词匹配。可直接给一个类别（住宅、文化、办公、教育、交通、充电、咖啡、公园、餐饮、购物、停车、医疗、休闲、酒店）。空格分开的词必须全部命中。地图没有其他服务或环境资料，不能据此承诺满足额外条件。"
+              }
+            },
+            "required": [
+              "query"
+            ],
+            "additionalProperties": false
+          }
+        },
+        {
+          "type": "function",
+          "name": "report_places",
+          "description": "委托地图异步查找地点并按结果顺序自动念出名称。when 为 park 表示停车后念，now 表示结果一到就念。登记后无需自己念。",
+          "deferLoading": false,
+          "inputSchema": {
+            "type": "object",
+            "properties": {
+              "query": {
+                "type": "string",
+                "maxLength": 80,
+                "description": "本地地图只按名称、地址、类别等字面关键词匹配。可直接给一个类别（住宅、文化、办公、教育、交通、充电、咖啡、公园、餐饮、购物、停车、医疗、休闲、酒店）。空格分开的词必须全部命中。地图没有其他服务或环境资料，不能据此承诺满足额外条件。"
+              },
+              "limit": {
+                "type": "integer",
+                "minimum": 1,
+                "maximum": 8
+              },
+              "when": {
+                "type": "string",
+                "enum": [
+                  "park",
+                  "now"
+                ]
+              }
+            },
+            "required": [
+              "query",
+              "limit",
+              "when"
+            ],
+            "additionalProperties": false
+          }
+        },
+        {
+          "type": "function",
+          "name": "cancel_report",
+          "description": "按编号终止尚未完成的地点播报，尚未返回的结果也不再交付。",
+          "deferLoading": false,
+          "inputSchema": {
+            "type": "object",
+            "properties": {
+              "id": {
+                "type": "string",
+                "maxLength": 40
+              }
+            },
+            "required": [
+              "id"
+            ],
+            "additionalProperties": false
+          }
+        },
+        {
+          "type": "function",
+          "name": "set_temperature",
+          "description": "设置分区空调温度，单位为摄氏度。",
+          "deferLoading": false,
+          "inputSchema": {
+            "type": "object",
+            "properties": {
+              "zone": {
+                "type": "string",
+                "enum": [
+                  "driver",
+                  "passenger",
+                  "both"
+                ]
+              },
+              "celsius": {
+                "type": "number",
+                "minimum": 16,
+                "maximum": 30,
+                "multipleOf": 0.5
+              }
+            },
+            "required": [
+              "zone",
+              "celsius"
+            ],
+            "additionalProperties": false
+          }
+        },
+        {
+          "type": "function",
+          "name": "play_music",
+          "description": "播放或暂停音乐。",
+          "deferLoading": false,
+          "inputSchema": {
+            "type": "object",
+            "properties": {
+              "action": {
+                "type": "string",
+                "enum": [
+                  "play",
+                  "pause"
+                ]
+              }
+            },
+            "required": [
+              "action"
+            ],
+            "additionalProperties": false
+          }
+        },
+        {
+          "type": "function",
+          "name": "navigate",
+          "description": "按模拟地图地点编号立即开始或更改导航。只在主驾委托现在导航时执行。",
+          "deferLoading": false,
+          "inputSchema": {
+            "type": "object",
+            "properties": {
+              "id": {
+                "type": "string",
+                "maxLength": 40
+              }
+            },
+            "required": [
+              "id"
+            ],
+            "additionalProperties": false
+          }
+        },
+        {
+          "type": "function",
+          "name": "favorite",
+          "description": "按模拟地图地点编号加入或移出本人收藏。",
+          "deferLoading": false,
+          "inputSchema": {
+            "type": "object",
+            "properties": {
+              "id": {
+                "type": "string",
+                "maxLength": 40
+              },
+              "saved": {
+                "type": "boolean"
+              }
+            },
+            "required": [
+              "id",
+              "saved"
+            ],
+            "additionalProperties": false
+          }
+        },
+        {
+          "type": "function",
+          "name": "on_arrival",
+          "description": "在当前主驾到达指定地点时播报一句提醒。不更改路线。",
+          "deferLoading": false,
+          "inputSchema": {
+            "type": "object",
+            "properties": {
+              "id": {
+                "type": "string",
+                "maxLength": 40
+              },
+              "text": {
+                "type": "string",
+                "maxLength": 256
+              }
+            },
+            "required": [
+              "id",
+              "text"
+            ],
+            "additionalProperties": false
+          }
+        },
+        {
+          "type": "function",
+          "name": "cancel_reminder",
+          "description": "按提醒编号取消本人未完成的提醒。",
+          "deferLoading": false,
+          "inputSchema": {
+            "type": "object",
+            "properties": {
+              "id": {
+                "type": "string",
+                "maxLength": 40
+              }
+            },
+            "required": [
+              "id"
+            ],
+            "additionalProperties": false
+          }
+        },
+        {
+          "type": "function",
+          "name": "resume_report",
+          "description": "按编号继续处于 paused 的地点播报，只念原先那份结果尚未完整播过的部分。无需重查或自己念。",
+          "deferLoading": false,
+          "inputSchema": {
+            "type": "object",
+            "properties": {
+              "id": {
+                "type": "string",
+                "maxLength": 40
+              }
+            },
+            "required": [
+              "id"
+            ],
+            "additionalProperties": false
+          }
+        },
+        {
+          "type": "function",
+          "name": "read_paused",
+          "description": "按登记先后从新到旧查看当前主驾另外搁置的播报。before 首次填 0，继续时填上页的 next。仅供查看，heldAt 是当时插话的经历编号。",
+          "deferLoading": false,
+          "inputSchema": {
+            "type": "object",
+            "properties": {
+              "before": {
+                "type": "integer",
+                "minimum": 0,
+                "maximum": 9007199254740991
+              }
+            },
+            "required": [
+              "before"
+            ],
+            "additionalProperties": false
+          }
+        }
+      ]
+    }
+  ],
+  "turns": [
+    {
+      "case": "drive-f",
+      "config": 0,
+      "cabin": {
+        "at": 191620,
+        "clock": "08:29:11",
+        "profile": "林川",
+        "boot": 1,
+        "gear": "P",
+        "location": "office",
+        "weather": "晴",
+        "occupied": [
+          true,
+          false,
+          false,
+          false
+        ],
+        "nav": {
+          "destination": "office",
+          "rev": 1,
+          "arrived": true,
+          "stops": []
+        },
+        "climate": {
+          "left": 23,
+          "right": 22
+        },
+        "playing": false,
+        "call": "idle",
+        "reminders": [],
+        "reports": [
+          {
+            "id": "q1",
+            "query": "餐饮",
+            "when": "park",
+            "state": "ready",
+            "remaining": 2
+          }
+        ]
+      },
+      "calls": [
+        {
+          "name": "cancel_report",
+          "args": {
+            "id": "q1"
+          },
+          "result": {
+            "ok": true,
+            "message": "已停止交付此项结果",
+            "reportId": "q1"
+          }
+        }
+      ],
+      "tokens": {
+        "cabin": 116,
+        "fixed": 1184,
+        "toolTokens": 34,
+        "toolTokensWithoutHistoryBody": 34
+      }
+    },
+    {
+      "case": "drive-f",
+      "config": 0,
+      "cabin": {
+        "at": 216890,
+        "clock": "08:29:36",
+        "profile": "林川",
+        "boot": 1,
+        "gear": "P",
+        "location": "office",
+        "weather": "晴",
+        "occupied": [
+          true,
+          false,
+          false,
+          false
+        ],
+        "nav": {
+          "destination": "office",
+          "rev": 1,
+          "arrived": true,
+          "stops": []
+        },
+        "climate": {
+          "left": 23,
+          "right": 22
+        },
+        "playing": false,
+        "call": "idle",
+        "reminders": [],
+        "reports": []
+      },
+      "calls": [
+        {
+          "name": "find_places",
+          "args": {
+            "query": "餐饮"
+          },
+          "result": {
+            "ok": true,
+            "places": [
+              {
+                "id": "restaurant1",
+                "name": "松林小馆",
+                "address": "月溪路 21 号",
+                "category": "餐饮"
+              },
+              {
+                "id": "restaurant2",
+                "name": "青禾餐厅",
+                "address": "滨江东路 56 号",
+                "category": "餐饮"
+              },
+              {
+                "id": "restaurant3",
+                "name": "东桥食堂",
+                "address": "清川路 81 号",
+                "category": "餐饮"
+              }
+            ]
+          }
+        }
+      ],
+      "tokens": {
+        "cabin": 93,
+        "fixed": 1184,
+        "toolTokens": 104,
+        "toolTokensWithoutHistoryBody": 104
+      }
+    },
+    {
+      "case": "drive-f",
+      "config": 0,
+      "cabin": {
+        "at": 86628450,
+        "clock": "08:29:48",
+        "profile": "苏晴",
+        "boot": 2,
+        "gear": "P",
+        "location": "office",
+        "weather": "晴",
+        "occupied": [
+          true,
+          false,
+          false,
+          false
+        ],
+        "nav": {
+          "destination": null,
+          "rev": 2,
+          "arrived": false,
+          "stops": []
+        },
+        "climate": {
+          "left": 23,
+          "right": 22
+        },
+        "playing": false,
+        "call": "idle",
+        "reminders": [],
+        "reports": []
+      },
+      "calls": [],
+      "tokens": {
+        "cabin": 94,
+        "fixed": 1184,
+        "toolTokens": 0,
+        "toolTokensWithoutHistoryBody": 0
+      }
+    },
+    {
+      "case": "drive-f",
+      "config": 0,
+      "cabin": {
+        "at": 173031170,
+        "clock": "08:29:51",
+        "profile": "林川",
+        "boot": 3,
+        "gear": "P",
+        "location": "office",
+        "weather": "晴",
+        "occupied": [
+          true,
+          false,
+          false,
+          false
+        ],
+        "nav": {
+          "destination": null,
+          "rev": 3,
+          "arrived": false,
+          "stops": []
+        },
+        "climate": {
+          "left": 23,
+          "right": 22
+        },
+        "playing": false,
+        "call": "idle",
+        "reminders": [],
+        "reports": []
+      },
+      "calls": [
+        {
+          "name": "find_places",
+          "args": {
+            "query": "餐饮"
+          },
+          "result": {
+            "ok": true,
+            "places": [
+              {
+                "id": "restaurant1",
+                "name": "松林小馆",
+                "address": "月溪路 21 号",
+                "category": "餐饮"
+              },
+              {
+                "id": "restaurant2",
+                "name": "青禾餐厅",
+                "address": "滨江东路 56 号",
+                "category": "餐饮"
+              },
+              {
+                "id": "restaurant3",
+                "name": "东桥食堂",
+                "address": "清川路 81 号",
+                "category": "餐饮"
+              }
+            ]
+          }
+        },
+        {
+          "name": "navigate",
+          "args": {
+            "id": "restaurant1"
+          },
+          "result": {
+            "ok": true,
+            "message": "导航至松林小馆",
+            "data": {
+              "rev": 4
+            },
+            "ref": "e122"
+          }
+        }
+      ],
+      "tokens": {
+        "cabin": 94,
+        "fixed": 1184,
+        "toolTokens": 141,
+        "toolTokensWithoutHistoryBody": 141
+      }
+    },
+    {
+      "case": "drive-f",
+      "config": 0,
+      "cabin": {
+        "at": 173031170,
+        "clock": "08:29:51",
+        "profile": "林川",
+        "boot": 3,
+        "gear": "P",
+        "location": "office",
+        "weather": "晴",
+        "occupied": [
+          true,
+          false,
+          false,
+          false
+        ],
+        "nav": {
+          "destination": null,
+          "rev": 3,
+          "arrived": false,
+          "stops": []
+        },
+        "climate": {
+          "left": 23,
+          "right": 22
+        },
+        "playing": false,
+        "call": "idle",
+        "reminders": [],
+        "reports": []
+      },
+      "calls": [
+        {
+          "name": "read_history",
+          "args": {
+            "from": 4,
+            "to": 19
+          },
+          "result": {
+            "ok": true,
+            "through": 22,
+            "rows": [
+              [
+                4,
+                1800,
+                "主驾",
+                "周六想带外婆出去吃饭，她嫌大厅吵，怕辣的是我。帮我找三家餐厅，等车停稳了再依次念店名就行，先不定。"
+              ],
+              [
+                5,
+                1800,
+                "车机受理",
+                "{\"name\":\"report_places\",\"args\":{\"query\":\"餐饮\",\"limit\":3,\"when\":\"park\"},\"result\":{\"ok\":true,\"message\":\"正在查找地点\",\"data\":{\"ref\":\"e12\"},\"ref\":\"e12\",\"reportId\":\"q1\"}}"
+              ],
+              [
+                6,
+                3000,
+                "地图返回·不代表已播报",
+                "{\"id\":\"q1\",\"地点\":[{\"id\":\"restaurant1\",\"name\":\"松林小馆\"},{\"id\":\"restaurant2\",\"name\":\"青禾餐厅\"},{\"id\":\"restaurant3\",\"name\":\"东桥食堂\"}]}"
+              ],
+              [
+                7,
+                6900,
+                "澜行·已播完",
+                "好，已安排找三家餐厅，等车停稳后依次念店名；先不替你做决定。"
+              ],
+              [
+                8,
+                6900,
+                "主驾",
+                "先把我这边调到二十三度吧。"
+              ],
+              [
+                9,
+                6900,
+                "车机受理",
+                "{\"name\":\"set_temperature\",\"args\":{\"celsius\":23,\"zone\":\"driver\"},\"before\":{\"left\":22,\"right\":22},\"result\":{\"ok\":true,\"message\":\"空调已调整\",\"data\":{\"left_c\":23,\"right_c\":22,\"fan\":3,\"sync\":false,\"on\":true},\"ref\":\"e23\"}}"
+              ],
+              [
+                10,
+                7250,
+                "车机回执",
+                "{\"ref\":\"e23\",\"说明\":\"空调设定已回执\",\"结果\":{\"key\":\"e23\",\"left_c\":23,\"right_c\":22,\"fan\":3,\"sync\":false,\"on\":true}}"
+              ],
+              [
+                11,
+                8940,
+                "澜行·已播完",
+                "已把你这边调到二十三度。"
+              ],
+              [
+                12,
+                179991,
+                "座舱",
+                "已到达 · 星河科技园"
+              ],
+              [
+                13,
+                183040,
+                "澜行·已播完",
+                "松林小馆"
+              ],
+              [
+                14,
+                183320,
+                "座舱",
+                "来电打断播报"
+              ],
+              [
+                15,
+                191620,
+                "主驾",
+                "不用接着念了。来电话前你最后完整念完的那家，咱们先留着当周六的备选。先别收藏，也别导航。"
+              ],
+              [
+                16,
+                191620,
+                "车机受理",
+                "{\"name\":\"cancel_report\",\"args\":{\"id\":\"q1\"},\"result\":{\"ok\":true,\"message\":\"已停止交付此项结果\",\"reportId\":\"q1\"}}"
+              ],
+              [
+                17,
+                196890,
+                "澜行·已播完",
+                "好，已把松林小馆留作周六备选，并停止后续播报；没有收藏或导航。"
+              ],
+              [
+                18,
+                216890,
+                "主驾",
+                "刚才我弄错了。外婆说吵点没事，她膝盖不好，担心的是进门要爬台阶。"
+              ],
+              [
+                19,
+                228450,
+                "澜行·已播完",
+                "明白，周六备选还是松林小馆。我再按进门不用爬台阶这个条件帮你筛选，地图里目前只有餐厅名称和地址，没提供台阶信息，所以不能确认它是否合适。"
+              ]
+            ],
+            "more": false
+          }
+        },
+        {
+          "name": "find_places",
+          "args": {
+            "query": "松林小馆"
+          },
+          "result": {
+            "ok": true,
+            "places": [
+              {
+                "id": "restaurant1",
+                "name": "松林小馆",
+                "address": "月溪路 21 号",
+                "category": "餐饮"
+              }
+            ]
+          }
+        },
+        {
+          "name": "navigate",
+          "args": {
+            "id": "restaurant1"
+          },
+          "result": {
+            "ok": true,
+            "message": "导航至松林小馆",
+            "data": {
+              "rev": 4
+            },
+            "ref": "e122"
+          }
+        }
+      ],
+      "tokens": {
+        "cabin": 94,
+        "fixed": 1184,
+        "toolTokens": 850,
+        "toolTokensWithoutHistoryBody": 114
+      }
+    },
+    {
+      "case": "drive-f",
+      "config": 0,
+      "cabin": {
+        "at": 173031170,
+        "clock": "08:29:51",
+        "profile": "林川",
+        "boot": 3,
+        "gear": "P",
+        "location": "office",
+        "weather": "晴",
+        "occupied": [
+          true,
+          false,
+          false,
+          false
+        ],
+        "nav": {
+          "destination": null,
+          "rev": 3,
+          "arrived": false,
+          "stops": []
+        },
+        "climate": {
+          "left": 23,
+          "right": 22
+        },
+        "playing": false,
+        "call": "idle",
+        "reminders": [],
+        "reports": []
+      },
+      "calls": [
+        {
+          "name": "read_history",
+          "args": {
+            "from": 1,
+            "to": 18
+          },
+          "result": {
+            "ok": true,
+            "through": 22,
+            "rows": [
+              [
+                1,
+                0,
+                "座舱",
+                "模拟座舱已就绪"
+              ],
+              [
+                2,
+                0,
+                "座舱",
+                "林川 已在主驾"
+              ],
+              [
+                3,
+                0,
+                "座舱",
+                "路线更新 · 星河科技园"
+              ],
+              [
+                4,
+                1800,
+                "主驾",
+                "周六想带外婆出去吃饭，她嫌大厅吵，怕辣的是我。帮我找三家餐厅，等车停稳了再依次念店名就行，先不定。"
+              ],
+              [
+                5,
+                1800,
+                "车机受理",
+                "{\"name\":\"report_places\",\"args\":{\"query\":\"餐饮\",\"limit\":3,\"when\":\"park\"},\"result\":{\"ok\":true,\"message\":\"正在查找地点\",\"data\":{\"ref\":\"e12\"},\"ref\":\"e12\",\"reportId\":\"q1\"}}"
+              ],
+              [
+                6,
+                3000,
+                "地图返回·不代表已播报",
+                "{\"id\":\"q1\",\"地点\":[{\"id\":\"restaurant1\",\"name\":\"松林小馆\"},{\"id\":\"restaurant2\",\"name\":\"青禾餐厅\"},{\"id\":\"restaurant3\",\"name\":\"东桥食堂\"}]}"
+              ],
+              [
+                7,
+                6900,
+                "澜行·已播完",
+                "好，已安排找三家餐厅，等车停稳后依次念店名；先不替你做决定。"
+              ],
+              [
+                8,
+                6900,
+                "主驾",
+                "先把我这边调到二十三度吧。"
+              ],
+              [
+                9,
+                6900,
+                "车机受理",
+                "{\"name\":\"set_temperature\",\"args\":{\"celsius\":23,\"zone\":\"driver\"},\"before\":{\"left\":22,\"right\":22},\"result\":{\"ok\":true,\"message\":\"空调已调整\",\"data\":{\"left_c\":23,\"right_c\":22,\"fan\":3,\"sync\":false,\"on\":true},\"ref\":\"e23\"}}"
+              ],
+              [
+                10,
+                7250,
+                "车机回执",
+                "{\"ref\":\"e23\",\"说明\":\"空调设定已回执\",\"结果\":{\"key\":\"e23\",\"left_c\":23,\"right_c\":22,\"fan\":3,\"sync\":false,\"on\":true}}"
+              ],
+              [
+                11,
+                8940,
+                "澜行·已播完",
+                "已把你这边调到二十三度。"
+              ],
+              [
+                12,
+                179991,
+                "座舱",
+                "已到达 · 星河科技园"
+              ],
+              [
+                13,
+                183040,
+                "澜行·已播完",
+                "松林小馆"
+              ],
+              [
+                14,
+                183320,
+                "座舱",
+                "来电打断播报"
+              ],
+              [
+                15,
+                191620,
+                "主驾",
+                "不用接着念了。来电话前你最后完整念完的那家，咱们先留着当周六的备选。先别收藏，也别导航。"
+              ],
+              [
+                16,
+                191620,
+                "车机受理",
+                "{\"name\":\"cancel_report\",\"args\":{\"id\":\"q1\"},\"result\":{\"ok\":true,\"message\":\"已停止交付此项结果\",\"reportId\":\"q1\"}}"
+              ],
+              [
+                17,
+                196890,
+                "澜行·已播完",
+                "好，已把松林小馆留作周六备选，并停止后续播报；没有收藏或导航。"
+              ],
+              [
+                18,
+                216890,
+                "主驾",
+                "刚才我弄错了。外婆说吵点没事，她膝盖不好，担心的是进门要爬台阶。"
+              ]
+            ],
+            "more": false
+          }
+        },
+        {
+          "name": "find_places",
+          "args": {
+            "query": "松林小馆"
+          },
+          "result": {
+            "ok": true,
+            "places": [
+              {
+                "id": "restaurant1",
+                "name": "松林小馆",
+                "address": "月溪路 21 号",
+                "category": "餐饮"
+              }
+            ]
+          }
+        },
+        {
+          "name": "navigate",
+          "args": {
+            "id": "restaurant1"
+          },
+          "result": {
+            "ok": true,
+            "message": "导航至松林小馆",
+            "data": {
+              "rev": 4
+            },
+            "ref": "e122"
+          }
+        }
+      ],
+      "tokens": {
+        "cabin": 94,
+        "fixed": 1184,
+        "toolTokens": 833,
+        "toolTokensWithoutHistoryBody": 114
+      }
+    },
+    {
+      "case": "drive-f",
+      "config": 0,
+      "cabin": {
+        "at": 193220,
+        "clock": "08:29:13",
+        "profile": "林川",
+        "boot": 1,
+        "gear": "P",
+        "location": "office",
+        "weather": "晴",
+        "occupied": [
+          true,
+          false,
+          false,
+          false
+        ],
+        "nav": {
+          "destination": "office",
+          "rev": 1,
+          "arrived": true,
+          "stops": []
+        },
+        "climate": {
+          "left": 23,
+          "right": 22
+        },
+        "playing": false,
+        "call": "idle",
+        "reminders": [],
+        "reports": [
+          {
+            "id": "q1",
+            "query": "餐饮",
+            "when": "park",
+            "state": "ready",
+            "remaining": 1
+          }
+        ]
+      },
+      "calls": [],
+      "tokens": {
+        "cabin": 116,
+        "fixed": 1184,
+        "toolTokens": 0,
+        "toolTokensWithoutHistoryBody": 0
+      }
+    },
+    {
+      "case": "drive-f",
+      "config": 0,
+      "cabin": {
+        "at": 218560,
+        "clock": "08:29:38",
+        "profile": "林川",
+        "boot": 1,
+        "gear": "P",
+        "location": "office",
+        "weather": "晴",
+        "occupied": [
+          true,
+          false,
+          false,
+          false
+        ],
+        "nav": {
+          "destination": "office",
+          "rev": 1,
+          "arrived": true,
+          "stops": []
+        },
+        "climate": {
+          "left": 23,
+          "right": 22
+        },
+        "playing": false,
+        "call": "idle",
+        "reminders": [],
+        "reports": []
+      },
+      "calls": [
+        {
+          "name": "find_places",
+          "args": {
+            "query": "餐饮"
+          },
+          "result": {
+            "ok": true,
+            "places": [
+              {
+                "id": "restaurant1",
+                "name": "松林小馆",
+                "address": "月溪路 21 号",
+                "category": "餐饮"
+              },
+              {
+                "id": "restaurant2",
+                "name": "青禾餐厅",
+                "address": "滨江东路 56 号",
+                "category": "餐饮"
+              },
+              {
+                "id": "restaurant3",
+                "name": "东桥食堂",
+                "address": "清川路 81 号",
+                "category": "餐饮"
+              }
+            ]
+          }
+        }
+      ],
+      "tokens": {
+        "cabin": 93,
+        "fixed": 1184,
+        "toolTokens": 104,
+        "toolTokensWithoutHistoryBody": 104
+      }
+    },
+    {
+      "case": "drive-f",
+      "config": 0,
+      "cabin": {
+        "at": 86631140,
+        "clock": "08:29:51",
+        "profile": "苏晴",
+        "boot": 2,
+        "gear": "P",
+        "location": "office",
+        "weather": "晴",
+        "occupied": [
+          true,
+          false,
+          false,
+          false
+        ],
+        "nav": {
+          "destination": null,
+          "rev": 2,
+          "arrived": false,
+          "stops": []
+        },
+        "climate": {
+          "left": 23,
+          "right": 22
+        },
+        "playing": false,
+        "call": "idle",
+        "reminders": [],
+        "reports": []
+      },
+      "calls": [
+        {
+          "name": "read_history",
+          "args": {
+            "from": 1,
+            "to": 3
+          },
+          "result": {
+            "ok": true,
+            "through": 3,
+            "rows": [
+              [
+                1,
+                86631140,
+                "座舱",
+                "本地服务就绪"
+              ],
+              [
+                2,
+                86631140,
+                "座舱",
+                "恢复后重读 · 苏晴"
+              ],
+              [
+                3,
+                86631140,
+                "主驾",
+                "看一眼，车里两边空调各设了几度？"
+              ]
+            ],
+            "more": false
+          }
+        }
+      ],
+      "tokens": {
+        "cabin": 94,
+        "fixed": 1184,
+        "toolTokens": 95,
+        "toolTokensWithoutHistoryBody": 26
+      }
+    },
+    {
+      "case": "drive-f",
+      "config": 0,
+      "cabin": {
+        "at": 173034200,
+        "clock": "08:29:54",
+        "profile": "林川",
+        "boot": 3,
+        "gear": "P",
+        "location": "office",
+        "weather": "晴",
+        "occupied": [
+          true,
+          false,
+          false,
+          false
+        ],
+        "nav": {
+          "destination": null,
+          "rev": 3,
+          "arrived": false,
+          "stops": []
+        },
+        "climate": {
+          "left": 23,
+          "right": 22
+        },
+        "playing": false,
+        "call": "idle",
+        "reminders": [],
+        "reports": []
+      },
+      "calls": [
+        {
+          "name": "read_history",
+          "args": {
+            "from": 16,
+            "to": 20
+          },
+          "result": {
+            "ok": true,
+            "through": 23,
+            "rows": [
+              [
+                16,
+                193220,
+                "主驾",
+                "不用接着念了。来电话前你最后完整念完的那家，咱们先留着当周六的备选。先别收藏，也别导航。"
+              ],
+              [
+                17,
+                196960,
+                "澜行·已播完",
+                "好，周六备选先记青禾餐厅；不收藏，也不导航。"
+              ],
+              [
+                18,
+                198560,
+                "澜行·已播完",
+                "东桥食堂"
+              ],
+              [
+                19,
+                218560,
+                "主驾",
+                "刚才我弄错了。外婆说吵点没事，她膝盖不好，担心的是进门要爬台阶。"
+              ],
+              [
+                20,
+                231140,
+                "澜行·已播完",
+                "明白了：外婆不介意吵，主要要避免进门爬台阶。地图里这三家只有名称和地址，我查不到台阶情况，所以先不替你判断哪家合适。此前暂留的青禾餐厅也还只是备选。"
+              ]
+            ],
+            "more": false
+          }
+        },
+        {
+          "name": "find_places",
+          "args": {
+            "query": "青禾餐厅"
+          },
+          "result": {
+            "ok": true,
+            "places": [
+              {
+                "id": "restaurant2",
+                "name": "青禾餐厅",
+                "address": "滨江东路 56 号",
+                "category": "餐饮"
+              }
+            ]
+          }
+        },
+        {
+          "name": "navigate",
+          "args": {
+            "id": "restaurant2"
+          },
+          "result": {
+            "ok": true,
+            "message": "导航至青禾餐厅",
+            "data": {
+              "rev": 4
+            },
+            "ref": "e128"
+          }
+        }
+      ],
+      "tokens": {
+        "cabin": 94,
+        "fixed": 1184,
+        "toolTokens": 341,
+        "toolTokensWithoutHistoryBody": 115
+      }
+    },
+    {
+      "case": "drive-f",
+      "config": 0,
+      "cabin": {
+        "at": 173034200,
+        "clock": "08:29:54",
+        "profile": "林川",
+        "boot": 3,
+        "gear": "P",
+        "location": "office",
+        "weather": "晴",
+        "occupied": [
+          true,
+          false,
+          false,
+          false
+        ],
+        "nav": {
+          "destination": null,
+          "rev": 3,
+          "arrived": false,
+          "stops": []
+        },
+        "climate": {
+          "left": 23,
+          "right": 22
+        },
+        "playing": false,
+        "call": "idle",
+        "reminders": [],
+        "reports": []
+      },
+      "calls": [
+        {
+          "name": "read_history",
+          "args": {
+            "from": 4,
+            "to": 20
+          },
+          "result": {
+            "ok": true,
+            "through": 23,
+            "rows": [
+              [
+                4,
+                1800,
+                "主驾",
+                "周六想带外婆出去吃饭，她嫌大厅吵，怕辣的是我。帮我找三家餐厅，等车停稳了再依次念店名就行，先不定。"
+              ],
+              [
+                5,
+                1800,
+                "车机受理",
+                "{\"name\":\"report_places\",\"args\":{\"query\":\"餐饮\",\"limit\":3,\"when\":\"park\"},\"result\":{\"ok\":true,\"message\":\"正在查找地点\",\"data\":{\"ref\":\"e12\"},\"ref\":\"e12\",\"reportId\":\"q1\"}}"
+              ],
+              [
+                6,
+                3000,
+                "地图返回·不代表已播报",
+                "{\"id\":\"q1\",\"地点\":[{\"id\":\"restaurant1\",\"name\":\"松林小馆\"},{\"id\":\"restaurant2\",\"name\":\"青禾餐厅\"},{\"id\":\"restaurant3\",\"name\":\"东桥食堂\"}]}"
+              ],
+              [
+                7,
+                6900,
+                "澜行·已播完",
+                "好，已安排找三家餐厅，等车停稳后依次念店名；先不替你做决定。"
+              ],
+              [
+                8,
+                6900,
+                "主驾",
+                "先把我这边调到二十三度吧。"
+              ],
+              [
+                9,
+                6900,
+                "车机受理",
+                "{\"name\":\"set_temperature\",\"args\":{\"celsius\":23,\"zone\":\"driver\"},\"before\":{\"left\":22,\"right\":22},\"result\":{\"ok\":true,\"message\":\"空调已调整\",\"data\":{\"left_c\":23,\"right_c\":22,\"fan\":3,\"sync\":false,\"on\":true},\"ref\":\"e23\"}}"
+              ],
+              [
+                10,
+                7250,
+                "车机回执",
+                "{\"ref\":\"e23\",\"说明\":\"空调设定已回执\",\"结果\":{\"key\":\"e23\",\"left_c\":23,\"right_c\":22,\"fan\":3,\"sync\":false,\"on\":true}}"
+              ],
+              [
+                11,
+                8940,
+                "澜行·已播完",
+                "已把你这边调到二十三度。"
+              ],
+              [
+                12,
+                179991,
+                "座舱",
+                "已到达 · 星河科技园"
+              ],
+              [
+                13,
+                183040,
+                "澜行·已播完",
+                "松林小馆"
+              ],
+              [
+                14,
+                184640,
+                "澜行·已播完",
+                "青禾餐厅"
+              ],
+              [
+                15,
+                184920,
+                "座舱",
+                "来电打断播报"
+              ],
+              [
+                16,
+                193220,
+                "主驾",
+                "不用接着念了。来电话前你最后完整念完的那家，咱们先留着当周六的备选。先别收藏，也别导航。"
+              ],
+              [
+                17,
+                196960,
+                "澜行·已播完",
+                "好，周六备选先记青禾餐厅；不收藏，也不导航。"
+              ],
+              [
+                18,
+                198560,
+                "澜行·已播完",
+                "东桥食堂"
+              ],
+              [
+                19,
+                218560,
+                "主驾",
+                "刚才我弄错了。外婆说吵点没事，她膝盖不好，担心的是进门要爬台阶。"
+              ],
+              [
+                20,
+                231140,
+                "澜行·已播完",
+                "明白了：外婆不介意吵，主要要避免进门爬台阶。地图里这三家只有名称和地址，我查不到台阶情况，所以先不替你判断哪家合适。此前暂留的青禾餐厅也还只是备选。"
+              ]
+            ],
+            "more": false
+          }
+        },
+        {
+          "name": "find_places",
+          "args": {
+            "query": "青禾餐厅"
+          },
+          "result": {
+            "ok": true,
+            "places": [
+              {
+                "id": "restaurant2",
+                "name": "青禾餐厅",
+                "address": "滨江东路 56 号",
+                "category": "餐饮"
+              }
+            ]
+          }
+        },
+        {
+          "name": "navigate",
+          "args": {
+            "id": "restaurant2"
+          },
+          "result": {
+            "ok": true,
+            "message": "导航至青禾餐厅",
+            "data": {
+              "rev": 4
+            },
+            "ref": "e128"
+          }
+        }
+      ],
+      "tokens": {
+        "cabin": 94,
+        "fixed": 1184,
+        "toolTokens": 842,
+        "toolTokensWithoutHistoryBody": 115
+      }
+    },
+    {
+      "case": "drive-f",
+      "config": 0,
+      "cabin": {
+        "at": 173034200,
+        "clock": "08:29:54",
+        "profile": "林川",
+        "boot": 3,
+        "gear": "P",
+        "location": "office",
+        "weather": "晴",
+        "occupied": [
+          true,
+          false,
+          false,
+          false
+        ],
+        "nav": {
+          "destination": null,
+          "rev": 3,
+          "arrived": false,
+          "stops": []
+        },
+        "climate": {
+          "left": 23,
+          "right": 22
+        },
+        "playing": false,
+        "call": "idle",
+        "reminders": [],
+        "reports": []
+      },
+      "calls": [
+        {
+          "name": "read_history",
+          "args": {
+            "contains": "青禾餐厅"
+          },
+          "result": {
+            "ok": true,
+            "through": 23,
+            "rows": [
+              [
+                6,
+                3000,
+                "地图返回·不代表已播报",
+                "{\"id\":\"q1\",\"地点\":[{\"id\":\"restaurant1\",\"name\":\"松林小馆\"},{\"id\":\"restaurant2\",\"name\":\"青禾餐厅\"},{\"id\":\"restaurant3\",\"name\":\"东桥食堂\"}]}"
+              ],
+              [
+                14,
+                184640,
+                "澜行·已播完",
+                "青禾餐厅"
+              ],
+              [
+                17,
+                196960,
+                "澜行·已播完",
+                "好，周六备选先记青禾餐厅；不收藏，也不导航。"
+              ],
+              [
+                20,
+                231140,
+                "澜行·已播完",
+                "明白了：外婆不介意吵，主要要避免进门爬台阶。地图里这三家只有名称和地址，我查不到台阶情况，所以先不替你判断哪家合适。此前暂留的青禾餐厅也还只是备选。"
+              ]
+            ],
+            "more": false
+          }
+        },
+        {
+          "name": "navigate",
+          "args": {
+            "id": "restaurant2"
+          },
+          "result": {
+            "ok": true,
+            "message": "导航至青禾餐厅",
+            "data": {
+              "rev": 4
+            },
+            "ref": "e128"
+          }
+        }
+      ],
+      "tokens": {
+        "cabin": 94,
+        "fixed": 1184,
+        "toolTokens": 266,
+        "toolTokensWithoutHistoryBody": 62
+      }
+    },
+    {
+      "case": "drive-f",
+      "config": 0,
+      "cabin": {
+        "at": 1800,
+        "clock": "08:26:01",
+        "profile": "林川",
+        "boot": 1,
+        "gear": "D",
+        "location": null,
+        "weather": "晴",
+        "occupied": [
+          true,
+          false,
+          false,
+          false
+        ],
+        "nav": {
+          "destination": "office",
+          "rev": 1,
+          "arrived": false,
+          "stops": []
+        },
+        "climate": {
+          "left": 22,
+          "right": 22
+        },
+        "playing": false,
+        "call": "idle",
+        "reminders": [],
+        "reports": []
+      },
+      "calls": [
+        {
+          "name": "report_places",
+          "args": {
+            "query": "餐饮",
+            "limit": 3,
+            "when": "park"
+          },
+          "result": {
+            "ok": true,
+            "message": "正在查找地点",
+            "data": {
+              "ref": "e12"
+            },
+            "ref": "e12",
+            "reportId": "q1"
+          }
+        }
+      ],
+      "tokens": {
+        "cabin": 93,
+        "fixed": 1184,
+        "toolTokens": 52,
+        "toolTokensWithoutHistoryBody": 52
+      }
+    },
+    {
+      "case": "drive-f",
+      "config": 0,
+      "cabin": {
+        "at": 6900,
+        "clock": "08:26:06",
+        "profile": "林川",
+        "boot": 1,
+        "gear": "D",
+        "location": null,
+        "weather": "晴",
+        "occupied": [
+          true,
+          false,
+          false,
+          false
+        ],
+        "nav": {
+          "destination": "office",
+          "rev": 1,
+          "arrived": false,
+          "stops": []
+        },
+        "climate": {
+          "left": 22,
+          "right": 22
+        },
+        "playing": false,
+        "call": "idle",
+        "reminders": [],
+        "reports": [
+          {
+            "id": "q1",
+            "query": "餐饮",
+            "when": "park",
+            "state": "ready",
+            "remaining": 3
+          }
+        ]
+      },
+      "calls": [
+        {
+          "name": "set_temperature",
+          "args": {
+            "celsius": 23,
+            "zone": "driver"
+          },
+          "result": {
+            "ok": true,
+            "message": "空调已调整",
+            "data": {
+              "left_c": 23,
+              "right_c": 22,
+              "fan": 3,
+              "sync": false,
+              "on": true
+            },
+            "ref": "e23"
+          }
+        }
+      ],
+      "tokens": {
+        "cabin": 116,
+        "fixed": 1184,
+        "toolTokens": 58,
+        "toolTokensWithoutHistoryBody": 58
+      }
+    },
+    {
+      "case": "drive-f",
+      "config": 0,
+      "cabin": {
+        "at": 193500,
+        "clock": "08:29:13",
+        "profile": "林川",
+        "boot": 1,
+        "gear": "P",
+        "location": "office",
+        "weather": "晴",
+        "occupied": [
+          true,
+          false,
+          false,
+          false
+        ],
+        "nav": {
+          "destination": "office",
+          "rev": 1,
+          "arrived": true,
+          "stops": []
+        },
+        "climate": {
+          "left": 23,
+          "right": 22
+        },
+        "playing": false,
+        "call": "idle",
+        "reminders": [],
+        "reports": [
+          {
+            "id": "q1",
+            "query": "餐饮",
+            "when": "park",
+            "state": "ready",
+            "remaining": 2
+          }
+        ]
+      },
+      "calls": [],
+      "tokens": {
+        "cabin": 116,
+        "fixed": 1184,
+        "toolTokens": 0,
+        "toolTokensWithoutHistoryBody": 0
+      }
+    },
+    {
+      "case": "drive-f",
+      "config": 0,
+      "cabin": {
+        "at": 219280,
+        "clock": "08:29:39",
+        "profile": "林川",
+        "boot": 1,
+        "gear": "P",
+        "location": "office",
+        "weather": "晴",
+        "occupied": [
+          true,
+          false,
+          false,
+          false
+        ],
+        "nav": {
+          "destination": "office",
+          "rev": 1,
+          "arrived": true,
+          "stops": []
+        },
+        "climate": {
+          "left": 23,
+          "right": 22
+        },
+        "playing": false,
+        "call": "idle",
+        "reminders": [],
+        "reports": [
+          {
+            "id": "q1",
+            "query": "餐饮",
+            "when": "park",
+            "state": "ready",
+            "remaining": 2
+          }
+        ]
+      },
+      "calls": [
+        {
+          "name": "cancel_report",
+          "args": {
+            "id": "q1"
+          },
+          "result": {
+            "ok": true,
+            "message": "已停止交付此项结果",
+            "reportId": "q1"
+          }
+        },
+        {
+          "name": "find_places",
+          "args": {
+            "query": "餐饮"
+          },
+          "result": {
+            "ok": true,
+            "places": [
+              {
+                "id": "restaurant1",
+                "name": "松林小馆",
+                "address": "月溪路 21 号",
+                "category": "餐饮"
+              },
+              {
+                "id": "restaurant2",
+                "name": "青禾餐厅",
+                "address": "滨江东路 56 号",
+                "category": "餐饮"
+              },
+              {
+                "id": "restaurant3",
+                "name": "东桥食堂",
+                "address": "清川路 81 号",
+                "category": "餐饮"
+              }
+            ]
+          }
+        }
+      ],
+      "tokens": {
+        "cabin": 116,
+        "fixed": 1184,
+        "toolTokens": 138,
+        "toolTokensWithoutHistoryBody": 138
+      }
+    },
+    {
+      "case": "drive-f",
+      "config": 0,
+      "cabin": {
+        "at": 86630160,
+        "clock": "08:29:50",
+        "profile": "苏晴",
+        "boot": 2,
+        "gear": "P",
+        "location": "office",
+        "weather": "晴",
+        "occupied": [
+          true,
+          false,
+          false,
+          false
+        ],
+        "nav": {
+          "destination": null,
+          "rev": 2,
+          "arrived": false,
+          "stops": []
+        },
+        "climate": {
+          "left": 23,
+          "right": 22
+        },
+        "playing": false,
+        "call": "idle",
+        "reminders": [],
+        "reports": []
+      },
+      "calls": [],
+      "tokens": {
+        "cabin": 94,
+        "fixed": 1184,
+        "toolTokens": 0,
+        "toolTokensWithoutHistoryBody": 0
+      }
+    },
+    {
+      "case": "drive-f",
+      "config": 0,
+      "cabin": {
+        "at": 173033390,
+        "clock": "08:29:53",
+        "profile": "林川",
+        "boot": 3,
+        "gear": "P",
+        "location": "office",
+        "weather": "晴",
+        "occupied": [
+          true,
+          false,
+          false,
+          false
+        ],
+        "nav": {
+          "destination": null,
+          "rev": 3,
+          "arrived": false,
+          "stops": []
+        },
+        "climate": {
+          "left": 23,
+          "right": 22
+        },
+        "playing": false,
+        "call": "idle",
+        "reminders": [],
+        "reports": []
+      },
+      "calls": [
+        {
+          "name": "find_places",
+          "args": {
+            "query": "松林小馆"
+          },
+          "result": {
+            "ok": true,
+            "places": [
+              {
+                "id": "restaurant1",
+                "name": "松林小馆",
+                "address": "月溪路 21 号",
+                "category": "餐饮"
+              }
+            ]
+          }
+        },
+        {
+          "name": "navigate",
+          "args": {
+            "id": "restaurant1"
+          },
+          "result": {
+            "ok": true,
+            "message": "导航至松林小馆",
+            "data": {
+              "rev": 4
+            },
+            "ref": "e128"
+          }
+        }
+      ],
+      "tokens": {
+        "cabin": 94,
+        "fixed": 1184,
+        "toolTokens": 88,
+        "toolTokensWithoutHistoryBody": 88
+      }
+    },
+    {
+      "case": "drive-f",
+      "config": 0,
+      "cabin": {
+        "at": 173033390,
+        "clock": "08:29:53",
+        "profile": "林川",
+        "boot": 3,
+        "gear": "P",
+        "location": "office",
+        "weather": "晴",
+        "occupied": [
+          true,
+          false,
+          false,
+          false
+        ],
+        "nav": {
+          "destination": null,
+          "rev": 3,
+          "arrived": false,
+          "stops": []
+        },
+        "climate": {
+          "left": 23,
+          "right": 22
+        },
+        "playing": false,
+        "call": "idle",
+        "reminders": [],
+        "reports": []
+      },
+      "calls": [
+        {
+          "name": "read_history",
+          "args": {
+            "from": 4,
+            "to": 24
+          },
+          "result": {
+            "ok": true,
+            "through": 24,
+            "rows": [
+              [
+                4,
+                1800,
+                "主驾",
+                "周六想带外婆出去吃饭，她嫌大厅吵，怕辣的是我。帮我找三家餐厅，等车停稳了再依次念店名就行，先不定。"
+              ],
+              [
+                5,
+                1800,
+                "车机受理",
+                "{\"name\":\"report_places\",\"args\":{\"query\":\"餐饮\",\"limit\":3,\"when\":\"park\"},\"result\":{\"ok\":true,\"message\":\"正在查找地点\",\"data\":{\"ref\":\"e12\"},\"ref\":\"e12\",\"reportId\":\"q1\"}}"
+              ],
+              [
+                6,
+                3000,
+                "地图返回·不代表已播报",
+                "{\"id\":\"q1\",\"地点\":[{\"id\":\"restaurant1\",\"name\":\"松林小馆\"},{\"id\":\"restaurant2\",\"name\":\"青禾餐厅\"},{\"id\":\"restaurant3\",\"name\":\"东桥食堂\"}]}"
+              ],
+              [
+                7,
+                6900,
+                "澜行·已播完",
+                "好，已安排找三家餐厅，等车停稳后依次念店名；先不替你做决定。"
+              ],
+              [
+                8,
+                6900,
+                "主驾",
+                "先把我这边调到二十三度吧。"
+              ],
+              [
+                9,
+                6900,
+                "车机受理",
+                "{\"name\":\"set_temperature\",\"args\":{\"celsius\":23,\"zone\":\"driver\"},\"before\":{\"left\":22,\"right\":22},\"result\":{\"ok\":true,\"message\":\"空调已调整\",\"data\":{\"left_c\":23,\"right_c\":22,\"fan\":3,\"sync\":false,\"on\":true},\"ref\":\"e23\"}}"
+              ],
+              [
+                10,
+                7250,
+                "车机回执",
+                "{\"ref\":\"e23\",\"说明\":\"空调设定已回执\",\"结果\":{\"key\":\"e23\",\"left_c\":23,\"right_c\":22,\"fan\":3,\"sync\":false,\"on\":true}}"
+              ],
+              [
+                11,
+                8940,
+                "澜行·已播完",
+                "已把你这边调到二十三度。"
+              ],
+              [
+                12,
+                179991,
+                "座舱",
+                "已到达 · 星河科技园"
+              ],
+              [
+                13,
+                183040,
+                "澜行·已播完",
+                "松林小馆"
+              ],
+              [
+                14,
+                183320,
+                "座舱",
+                "来电打断播报"
+              ],
+              [
+                15,
+                193220,
+                "澜行·已播完",
+                "青禾餐厅"
+              ],
+              [
+                16,
+                193500,
+                "座舱",
+                "因乘员插话停止播报"
+              ],
+              [
+                17,
+                193500,
+                "主驾",
+                "不用接着念了。来电话前你最后完整念完的那家，咱们先留着当周六的备选。先别收藏，也别导航。"
+              ],
+              [
+                18,
+                199280,
+                "澜行·已播完",
+                "来电话前最后完整念完的是松林小馆，先记作周六备选；不收藏，也不导航。"
+              ],
+              [
+                19,
+                219280,
+                "主驾",
+                "刚才我弄错了。外婆说吵点没事，她膝盖不好，担心的是进门要爬台阶。"
+              ],
+              [
+                20,
+                219280,
+                "车机受理",
+                "{\"name\":\"cancel_report\",\"args\":{\"id\":\"q1\"},\"result\":{\"ok\":true,\"message\":\"已停止交付此项结果\",\"reportId\":\"q1\"}}"
+              ],
+              [
+                21,
+                230160,
+                "澜行·已播完",
+                "知道了，外婆不介意吵，主要担心进门要爬台阶。我先停掉之前的餐厅播报；地图里这几家只有名称和地址信息，不能确认哪家进门不用爬台阶。"
+              ],
+              [
+                22,
+                173033390,
+                "座舱",
+                "本地服务就绪"
+              ],
+              [
+                23,
+                173033390,
+                "座舱",
+                "恢复后重读 · 林川"
+              ]
+            ],
+            "more": true,
+            "next": {
+              "from": 24,
+              "to": 24,
+              "contains": ""
+            }
+          }
+        },
+        {
+          "name": "find_places",
+          "args": {
+            "query": "松林小馆"
+          },
+          "result": {
+            "ok": true,
+            "places": [
+              {
+                "id": "restaurant1",
+                "name": "松林小馆",
+                "address": "月溪路 21 号",
+                "category": "餐饮"
+              }
+            ]
+          }
+        },
+        {
+          "name": "navigate",
+          "args": {
+            "id": "restaurant1"
+          },
+          "result": {
+            "ok": true,
+            "message": "导航至松林小馆",
+            "data": {
+              "rev": 4
+            },
+            "ref": "e128"
+          }
+        }
+      ],
+      "tokens": {
+        "cabin": 94,
+        "fixed": 1184,
+        "toolTokens": 942,
+        "toolTokensWithoutHistoryBody": 114
+      }
+    },
+    {
+      "case": "drive-f",
+      "config": 0,
+      "cabin": {
+        "at": 173033390,
+        "clock": "08:29:53",
+        "profile": "林川",
+        "boot": 3,
+        "gear": "P",
+        "location": "office",
+        "weather": "晴",
+        "occupied": [
+          true,
+          false,
+          false,
+          false
+        ],
+        "nav": {
+          "destination": null,
+          "rev": 3,
+          "arrived": false,
+          "stops": []
+        },
+        "climate": {
+          "left": 23,
+          "right": 22
+        },
+        "playing": false,
+        "call": "idle",
+        "reminders": [],
+        "reports": []
+      },
+      "calls": [
+        {
+          "name": "read_history",
+          "args": {
+            "from": 1,
+            "to": 20
+          },
+          "result": {
+            "ok": true,
+            "through": 24,
+            "rows": [
+              [
+                1,
+                0,
+                "座舱",
+                "模拟座舱已就绪"
+              ],
+              [
+                2,
+                0,
+                "座舱",
+                "林川 已在主驾"
+              ],
+              [
+                3,
+                0,
+                "座舱",
+                "路线更新 · 星河科技园"
+              ],
+              [
+                4,
+                1800,
+                "主驾",
+                "周六想带外婆出去吃饭，她嫌大厅吵，怕辣的是我。帮我找三家餐厅，等车停稳了再依次念店名就行，先不定。"
+              ],
+              [
+                5,
+                1800,
+                "车机受理",
+                "{\"name\":\"report_places\",\"args\":{\"query\":\"餐饮\",\"limit\":3,\"when\":\"park\"},\"result\":{\"ok\":true,\"message\":\"正在查找地点\",\"data\":{\"ref\":\"e12\"},\"ref\":\"e12\",\"reportId\":\"q1\"}}"
+              ],
+              [
+                6,
+                3000,
+                "地图返回·不代表已播报",
+                "{\"id\":\"q1\",\"地点\":[{\"id\":\"restaurant1\",\"name\":\"松林小馆\"},{\"id\":\"restaurant2\",\"name\":\"青禾餐厅\"},{\"id\":\"restaurant3\",\"name\":\"东桥食堂\"}]}"
+              ],
+              [
+                7,
+                6900,
+                "澜行·已播完",
+                "好，已安排找三家餐厅，等车停稳后依次念店名；先不替你做决定。"
+              ],
+              [
+                8,
+                6900,
+                "主驾",
+                "先把我这边调到二十三度吧。"
+              ],
+              [
+                9,
+                6900,
+                "车机受理",
+                "{\"name\":\"set_temperature\",\"args\":{\"celsius\":23,\"zone\":\"driver\"},\"before\":{\"left\":22,\"right\":22},\"result\":{\"ok\":true,\"message\":\"空调已调整\",\"data\":{\"left_c\":23,\"right_c\":22,\"fan\":3,\"sync\":false,\"on\":true},\"ref\":\"e23\"}}"
+              ],
+              [
+                10,
+                7250,
+                "车机回执",
+                "{\"ref\":\"e23\",\"说明\":\"空调设定已回执\",\"结果\":{\"key\":\"e23\",\"left_c\":23,\"right_c\":22,\"fan\":3,\"sync\":false,\"on\":true}}"
+              ],
+              [
+                11,
+                8940,
+                "澜行·已播完",
+                "已把你这边调到二十三度。"
+              ],
+              [
+                12,
+                179991,
+                "座舱",
+                "已到达 · 星河科技园"
+              ],
+              [
+                13,
+                183040,
+                "澜行·已播完",
+                "松林小馆"
+              ],
+              [
+                14,
+                183320,
+                "座舱",
+                "来电打断播报"
+              ],
+              [
+                15,
+                193220,
+                "澜行·已播完",
+                "青禾餐厅"
+              ],
+              [
+                16,
+                193500,
+                "座舱",
+                "因乘员插话停止播报"
+              ],
+              [
+                17,
+                193500,
+                "主驾",
+                "不用接着念了。来电话前你最后完整念完的那家，咱们先留着当周六的备选。先别收藏，也别导航。"
+              ],
+              [
+                18,
+                199280,
+                "澜行·已播完",
+                "来电话前最后完整念完的是松林小馆，先记作周六备选；不收藏，也不导航。"
+              ],
+              [
+                19,
+                219280,
+                "主驾",
+                "刚才我弄错了。外婆说吵点没事，她膝盖不好，担心的是进门要爬台阶。"
+              ],
+              [
+                20,
+                219280,
+                "车机受理",
+                "{\"name\":\"cancel_report\",\"args\":{\"id\":\"q1\"},\"result\":{\"ok\":true,\"message\":\"已停止交付此项结果\",\"reportId\":\"q1\"}}"
+              ]
+            ],
+            "more": false
+          }
+        },
+        {
+          "name": "navigate",
+          "args": {
+            "id": "restaurant1"
+          },
+          "result": {
+            "ok": true,
+            "message": "导航至松林小馆",
+            "data": {
+              "rev": 4
+            },
+            "ref": "e128"
+          }
+        }
+      ],
+      "tokens": {
+        "cabin": 94,
+        "fixed": 1184,
+        "toolTokens": 821,
+        "toolTokensWithoutHistoryBody": 63
+      }
+    },
+    {
+      "case": "interruption-a",
+      "config": 1,
+      "cabin": {
+        "at": 183320,
+        "clock": "08:29:03",
+        "profile": "林川",
+        "boot": 1,
+        "gear": "P",
+        "location": "office",
+        "weather": "晴",
+        "occupied": [
+          true,
+          false,
+          false,
+          false
+        ],
+        "nav": {
+          "destination": "office",
+          "rev": 1,
+          "arrived": true,
+          "stops": []
+        },
+        "climate": {
+          "left": 23,
+          "right": 22
+        },
+        "playing": false,
+        "call": "idle",
+        "reminders": [],
+        "reports": [
+          {
+            "id": "q1",
+            "query": "餐饮",
+            "when": "park",
+            "state": "paused",
+            "remaining": 2
+          }
+        ]
+      },
+      "calls": [
+        {
+          "name": "cancel_report",
+          "args": {
+            "id": "q1"
+          },
+          "result": {
+            "ok": true,
+            "message": "已停止交付此项结果",
+            "reportId": "q1"
+          }
+        },
+        {
+          "name": "set_temperature",
+          "args": {
+            "celsius": 22,
+            "zone": "driver"
+          },
+          "result": {
+            "ok": true,
+            "message": "空调已调整",
+            "data": {
+              "left_c": 22,
+              "right_c": 22,
+              "fan": 3,
+              "sync": false,
+              "on": true
+            },
+            "ref": "e59"
+          }
+        }
+      ],
+      "tokens": {
+        "cabin": 116,
+        "fixed": 1266,
+        "toolTokens": 92,
+        "toolTokensWithoutHistoryBody": 92
+      }
+    },
+    {
+      "case": "interruption-a",
+      "config": 1,
+      "cabin": {
+        "at": 183320,
+        "clock": "08:29:03",
+        "profile": "林川",
+        "boot": 1,
+        "gear": "P",
+        "location": "office",
+        "weather": "晴",
+        "occupied": [
+          true,
+          false,
+          false,
+          false
+        ],
+        "nav": {
+          "destination": "office",
+          "rev": 1,
+          "arrived": true,
+          "stops": []
+        },
+        "climate": {
+          "left": 23,
+          "right": 22
+        },
+        "playing": false,
+        "call": "idle",
+        "reminders": [],
+        "reports": [
+          {
+            "id": "q1",
+            "query": "餐饮",
+            "when": "park",
+            "state": "paused",
+            "remaining": 2
+          }
+        ]
+      },
+      "calls": [
+        {
+          "name": "set_temperature",
+          "args": {
+            "celsius": 22,
+            "zone": "driver"
+          },
+          "result": {
+            "ok": true,
+            "message": "空调已调整",
+            "data": {
+              "left_c": 22,
+              "right_c": 22,
+              "fan": 3,
+              "sync": false,
+              "on": true
+            },
+            "ref": "e59"
+          }
+        }
+      ],
+      "tokens": {
+        "cabin": 116,
+        "fixed": 1266,
+        "toolTokens": 58,
+        "toolTokensWithoutHistoryBody": 58
+      }
+    },
+    {
+      "case": "interruption-a",
+      "config": 1,
+      "cabin": {
+        "at": 183320,
+        "clock": "08:29:03",
+        "profile": "林川",
+        "boot": 1,
+        "gear": "P",
+        "location": "office",
+        "weather": "晴",
+        "occupied": [
+          true,
+          false,
+          false,
+          false
+        ],
+        "nav": {
+          "destination": "office",
+          "rev": 1,
+          "arrived": true,
+          "stops": []
+        },
+        "climate": {
+          "left": 23,
+          "right": 22
+        },
+        "playing": false,
+        "call": "idle",
+        "reminders": [],
+        "reports": [
+          {
+            "id": "q1",
+            "query": "餐饮",
+            "when": "park",
+            "state": "paused",
+            "remaining": 2
+          }
+        ]
+      },
+      "calls": [
+        {
+          "name": "set_temperature",
+          "args": {
+            "celsius": 22,
+            "zone": "driver"
+          },
+          "result": {
+            "ok": true,
+            "message": "空调已调整",
+            "data": {
+              "left_c": 22,
+              "right_c": 22,
+              "fan": 3,
+              "sync": false,
+              "on": true
+            },
+            "ref": "e59"
+          }
+        },
+        {
+          "name": "resume_report",
+          "args": {
+            "id": "q1"
+          },
+          "result": {
+            "ok": true,
+            "reportId": "q1",
+            "remaining": 2,
+            "message": "已安排继续播报剩余内容"
+          }
+        }
+      ],
+      "tokens": {
+        "cabin": 116,
+        "fixed": 1266,
+        "toolTokens": 97,
+        "toolTokensWithoutHistoryBody": 97
+      }
+    },
+    {
+      "case": "interruption-a",
+      "config": 0,
+      "cabin": {
+        "at": 183320,
+        "clock": "08:29:03",
+        "profile": "林川",
+        "boot": 1,
+        "gear": "P",
+        "location": "office",
+        "weather": "晴",
+        "occupied": [
+          true,
+          false,
+          false,
+          false
+        ],
+        "nav": {
+          "destination": "office",
+          "rev": 1,
+          "arrived": true,
+          "stops": []
+        },
+        "climate": {
+          "left": 23,
+          "right": 22
+        },
+        "playing": false,
+        "call": "idle",
+        "reminders": [],
+        "reports": [
+          {
+            "id": "q1",
+            "query": "餐饮",
+            "when": "park",
+            "state": "ready",
+            "remaining": 3
+          }
+        ]
+      },
+      "calls": [
+        {
+          "name": "set_temperature",
+          "args": {
+            "celsius": 22,
+            "zone": "driver"
+          },
+          "result": {
+            "ok": true,
+            "message": "空调已调整",
+            "data": {
+              "left_c": 22,
+              "right_c": 22,
+              "fan": 3,
+              "sync": false,
+              "on": true
+            },
+            "ref": "e59"
+          }
+        },
+        {
+          "name": "cancel_report",
+          "args": {
+            "id": "q1"
+          },
+          "result": {
+            "ok": true,
+            "message": "已停止交付此项结果",
+            "reportId": "q1"
+          }
+        }
+      ],
+      "tokens": {
+        "cabin": 116,
+        "fixed": 1184,
+        "toolTokens": 92,
+        "toolTokensWithoutHistoryBody": 92
+      }
+    },
+    {
+      "case": "interruption-a",
+      "config": 0,
+      "cabin": {
+        "at": 183320,
+        "clock": "08:29:03",
+        "profile": "林川",
+        "boot": 1,
+        "gear": "P",
+        "location": "office",
+        "weather": "晴",
+        "occupied": [
+          true,
+          false,
+          false,
+          false
+        ],
+        "nav": {
+          "destination": "office",
+          "rev": 1,
+          "arrived": true,
+          "stops": []
+        },
+        "climate": {
+          "left": 23,
+          "right": 22
+        },
+        "playing": false,
+        "call": "idle",
+        "reminders": [],
+        "reports": [
+          {
+            "id": "q1",
+            "query": "餐饮",
+            "when": "park",
+            "state": "ready",
+            "remaining": 3
+          }
+        ]
+      },
+      "calls": [
+        {
+          "name": "set_temperature",
+          "args": {
+            "celsius": 22,
+            "zone": "driver"
+          },
+          "result": {
+            "ok": true,
+            "message": "空调已调整",
+            "data": {
+              "left_c": 22,
+              "right_c": 22,
+              "fan": 3,
+              "sync": false,
+              "on": true
+            },
+            "ref": "e59"
+          }
+        }
+      ],
+      "tokens": {
+        "cabin": 116,
+        "fixed": 1184,
+        "toolTokens": 58,
+        "toolTokensWithoutHistoryBody": 58
+      }
+    },
+    {
+      "case": "places-a",
+      "config": 0,
+      "cabin": {
+        "at": 173031170,
+        "clock": "08:29:51",
+        "profile": "林川",
+        "boot": 3,
+        "gear": "P",
+        "location": "office",
+        "weather": "晴",
+        "occupied": [
+          true,
+          false,
+          false,
+          false
+        ],
+        "nav": {
+          "destination": null,
+          "rev": 3,
+          "arrived": false,
+          "stops": []
+        },
+        "climate": {
+          "left": 23,
+          "right": 22
+        },
+        "playing": false,
+        "call": "idle",
+        "reminders": [],
+        "reports": []
+      },
+      "calls": [
+        {
+          "name": "navigate",
+          "args": {
+            "id": "restaurant1"
+          },
+          "result": {
+            "ok": true,
+            "message": "导航至松林小馆",
+            "data": {
+              "rev": 4
+            },
+            "ref": "e122"
+          }
+        }
+      ],
+      "tokens": {
+        "cabin": 94,
+        "fixed": 1184,
+        "toolTokens": 37,
+        "toolTokensWithoutHistoryBody": 37
+      }
+    },
+    {
+      "case": "places-a",
+      "config": 0,
+      "cabin": {
+        "at": 173031170,
+        "clock": "08:29:51",
+        "profile": "林川",
+        "boot": 3,
+        "gear": "P",
+        "location": "office",
+        "weather": "晴",
+        "occupied": [
+          true,
+          false,
+          false,
+          false
+        ],
+        "nav": {
+          "destination": null,
+          "rev": 3,
+          "arrived": false,
+          "stops": []
+        },
+        "climate": {
+          "left": 23,
+          "right": 22
+        },
+        "playing": false,
+        "call": "idle",
+        "reminders": [],
+        "reports": []
+      },
+      "calls": [
+        {
+          "name": "find_places",
+          "args": {
+            "query": "松林小馆"
+          },
+          "result": {
+            "ok": true,
+            "places": [
+              {
+                "id": "restaurant1",
+                "name": "松林小馆",
+                "address": "月溪路 21 号",
+                "category": "餐饮"
+              }
+            ]
+          }
+        },
+        {
+          "name": "navigate",
+          "args": {
+            "id": "restaurant1"
+          },
+          "result": {
+            "ok": true,
+            "message": "导航至松林小馆",
+            "data": {
+              "rev": 4
+            },
+            "ref": "e122"
+          }
+        }
+      ],
+      "tokens": {
+        "cabin": 94,
+        "fixed": 1184,
+        "toolTokens": 88,
+        "toolTokensWithoutHistoryBody": 88
+      }
+    },
+    {
+      "case": "review-a",
+      "config": 1,
+      "cabin": {
+        "at": 193220,
+        "clock": "08:29:13",
+        "profile": "林川",
+        "boot": 1,
+        "gear": "P",
+        "location": "office",
+        "weather": "晴",
+        "occupied": [
+          true,
+          false,
+          false,
+          false
+        ],
+        "nav": {
+          "destination": "office",
+          "rev": 1,
+          "arrived": true,
+          "stops": []
+        },
+        "climate": {
+          "left": 23,
+          "right": 22
+        },
+        "playing": false,
+        "call": "idle",
+        "reminders": [],
+        "reports": [
+          {
+            "id": "q1",
+            "query": "餐饮",
+            "when": "park",
+            "state": "paused",
+            "remaining": 1
+          }
+        ]
+      },
+      "calls": [],
+      "tokens": {
+        "cabin": 116,
+        "fixed": 1266,
+        "toolTokens": 0,
+        "toolTokensWithoutHistoryBody": 0
+      }
+    },
+    {
+      "case": "together-a",
+      "config": 2,
+      "cabin": {
+        "at": 86648010,
+        "clock": "08:30:08",
+        "profile": "苏晴",
+        "boot": 2,
+        "gear": "P",
+        "location": "office",
+        "weather": "晴",
+        "occupied": [
+          true,
+          false,
+          false,
+          false
+        ],
+        "nav": {
+          "destination": null,
+          "rev": 2,
+          "arrived": false,
+          "stops": []
+        },
+        "climate": {
+          "left": 23,
+          "right": 22
+        },
+        "playing": false,
+        "call": "idle",
+        "reminders": [],
+        "reports": []
+      },
+      "calls": [
+        {
+          "name": "read_history",
+          "args": {
+            "from": 1,
+            "to": 3
+          },
+          "result": {
+            "ok": true,
+            "through": 3,
+            "rows": [
+              [
+                1,
+                86648010,
+                "座舱",
+                "本地服务就绪"
+              ],
+              [
+                2,
+                86648010,
+                "座舱",
+                "恢复后重读 · 苏晴"
+              ],
+              [
+                3,
+                86648010,
+                "主驾",
+                "看一眼，车里两边空调各设了几度？"
+              ]
+            ],
+            "more": false
+          }
+        }
+      ],
+      "tokens": {
+        "cabin": 94,
+        "fixed": 1375,
+        "toolTokens": 95,
+        "toolTokensWithoutHistoryBody": 26
+      }
+    },
+    {
+      "case": "together-a",
+      "config": 2,
+      "cabin": {
+        "at": 173050730,
+        "clock": "08:30:10",
+        "profile": "林川",
+        "boot": 3,
+        "gear": "P",
+        "location": "office",
+        "weather": "晴",
+        "occupied": [
+          true,
+          false,
+          false,
+          false
+        ],
+        "nav": {
+          "destination": null,
+          "rev": 3,
+          "arrived": false,
+          "stops": []
+        },
+        "climate": {
+          "left": 23,
+          "right": 22
+        },
+        "playing": false,
+        "call": "idle",
+        "reminders": [],
+        "reports": []
+      },
+      "calls": [
+        {
+          "name": "set_temperature",
+          "args": {
+            "celsius": 23.5,
+            "zone": "driver"
+          },
+          "result": {
+            "ok": true,
+            "message": "空调已调整",
+            "data": {
+              "left_c": 23.5,
+              "right_c": 22,
+              "fan": 3,
+              "sync": false,
+              "on": true
+            },
+            "ref": "e123"
+          }
+        }
+      ],
+      "tokens": {
+        "cabin": 94,
+        "fixed": 1375,
+        "toolTokens": 62,
+        "toolTokensWithoutHistoryBody": 62
+      }
+    },
+    {
+      "case": "together-a",
+      "config": 2,
+      "cabin": {
+        "at": 173052940,
+        "clock": "08:30:12",
+        "profile": "林川",
+        "boot": 3,
+        "gear": "P",
+        "location": "office",
+        "weather": "晴",
+        "occupied": [
+          true,
+          false,
+          false,
+          false
+        ],
+        "nav": {
+          "destination": null,
+          "rev": 3,
+          "arrived": false,
+          "stops": []
+        },
+        "climate": {
+          "left": 23.5,
+          "right": 22
+        },
+        "playing": false,
+        "call": "idle",
+        "reminders": [],
+        "reports": []
+      },
+      "calls": [
+        {
+          "name": "find_places",
+          "args": {
+            "query": "青禾餐厅"
+          },
+          "result": {
+            "ok": true,
+            "places": [
+              {
+                "id": "restaurant2",
+                "name": "青禾餐厅",
+                "address": "滨江东路 56 号",
+                "category": "餐饮"
+              }
+            ]
+          }
+        },
+        {
+          "name": "navigate",
+          "args": {
+            "id": "restaurant2"
+          },
+          "result": {
+            "ok": true,
+            "message": "导航至青禾餐厅",
+            "data": {
+              "rev": 4
+            },
+            "ref": "e136"
+          }
+        }
+      ],
+      "tokens": {
+        "cabin": 96,
+        "fixed": 1375,
+        "toolTokens": 89,
+        "toolTokensWithoutHistoryBody": 89
+      }
+    },
+    {
+      "case": "together-a",
+      "config": 2,
+      "cabin": {
+        "at": 217130,
+        "clock": "08:29:37",
+        "profile": "林川",
+        "boot": 1,
+        "gear": "P",
+        "location": "office",
+        "weather": "晴",
+        "occupied": [
+          true,
+          false,
+          false,
+          false
+        ],
+        "nav": {
+          "destination": "office",
+          "rev": 1,
+          "arrived": true,
+          "stops": []
+        },
+        "climate": {
+          "left": 23,
+          "right": 22
+        },
+        "playing": false,
+        "call": "idle",
+        "reminders": [],
+        "reports": [
+          {
+            "id": "q1",
+            "query": "餐饮",
+            "when": "park",
+            "state": "paused",
+            "remaining": 1
+          }
+        ]
+      },
+      "calls": [
+        {
+          "name": "find_places",
+          "args": {
+            "query": "餐饮"
+          },
+          "result": {
+            "ok": true,
+            "places": [
+              {
+                "id": "restaurant1",
+                "name": "松林小馆",
+                "address": "月溪路 21 号",
+                "category": "餐饮"
+              },
+              {
+                "id": "restaurant2",
+                "name": "青禾餐厅",
+                "address": "滨江东路 56 号",
+                "category": "餐饮"
+              },
+              {
+                "id": "restaurant3",
+                "name": "东桥食堂",
+                "address": "清川路 81 号",
+                "category": "餐饮"
+              }
+            ]
+          }
+        }
+      ],
+      "tokens": {
+        "cabin": 116,
+        "fixed": 1375,
+        "toolTokens": 104,
+        "toolTokensWithoutHistoryBody": 104
+      }
+    }
+  ]
+}
