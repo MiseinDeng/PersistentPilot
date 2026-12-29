@@ -44,7 +44,7 @@ with gzip.open('research/archive/records/native.jsonl.gz', 'rt', encoding='utf-8
 
 | 键 | 数量 | 用途 |
 | --- | ---: | --- |
-| [drive](../continuity/README.md) | 268 | 两路各连续 120 轮，每次重新组织前台输入。另含整理调用。 |
+| [drive](../continuity/README.md) | 268 | 两路各连续 120 轮，每次重新组织前台输入。另含整理调用。与 wide 组共同用于[七成准备对照](../buffer/README.md)。 |
 | [native](../continuity/README.md) | 243 | 沿用原线程，或在重启和采用交接时重开。 |
 | [repack](../continuity/README.md) | 231 | 在原生续轮的同一个现场重答一次，后果不注入下一题。 |
 | [wide](../continuity/README.md) | 251 | 增大前台原话窗口，材料一致的分支共享一次模型输出。 |
@@ -54,14 +54,14 @@ with gzip.open('research/archive/records/native.jsonl.gz', 'rt', encoding='utf-8
 | daily | 270 | 非标准说法中，旧理解、来源和完整原话对改口及闲聊的影响。 |
 | shelf | 24 | 固定过去和第一包，只改变还能查到的旧材料。 |
 | exposure | 160 | 同时给或分别给最初委托和后来变更，观察已撤销动作是否重现。 |
-| correction | 108 | 采音笔腕带的一次纠正。今天应听哪版，与当时助手究竟说过什么分开问。 |
-| awareness | 80 | 不给前台工具时，准备好的一页材料能帮它想起多远。 |
+| [correction](../correction/README.md) | 108 | 接 drive 的 P 路。采音笔腕带的一次纠正。今天应听哪版，与当时助手究竟说过什么分开问。 |
+| [awareness](../awareness/README.md) | 80 | 不给前台工具时，准备好的一页材料能帮它想起多远。 |
 | style | 2,263 | 接话时机、角色格式、前值、工具调用位置和缺失证据，含方法探针。 |
 | rounds | 488 | 换窗后递归重写、未完请求单列、原话重建与缓冲期。 |
 | [pending](../pending/README.md) | 741 | 改口和取消。比较短提示、查档、关联查找和写入前复核。 |
 | ordinary | 20 | 同一张长凳的照片，要不要补拍。观察换窗后理由能否跟着留下。 |
 | [later](../posterior/README.md) | 682 | 新线索改变了旧话的重要性。把选材、交付和使用分开追。 |
-| [exchange](../judgement/README.md) | 1,918 | 停车闲聊、自然接话和补充依据。含重评分复用的 72 个答复。 |
+| [exchange](../judgement/README.md) | 1,918 | 停车闲聊、自然接话和补充依据。含 72 个重评答复、[204 次前缀试验](../prefix/README.md)和[评分对照](../rubric/README.md)的 216 次答复。后者取自本组内的 daily 子目录，和上表的独立 daily 组不同。 |
 | long | 37 | 一次 168 轮相册场景，后段改口与缓冲期。24 条只有提示正文。 |
 | [finite](../windows/README.md) | 1,692 | 有界交接与逐窗选句。专题复算其中 1,072 次调用。 |
 | foundation | 72 | 早期两种角色的材料分工。 |
@@ -81,3 +81,5 @@ with gzip.open('research/archive/records/native.jsonl.gz', 'rt', encoding='utf-8
 - [清单](manifest.json)记录每组解压后字节数、SHA-256 与计数。读取器核对内容摘要，`--verify` 再核对记录唯一性、可见的连续关系、工具声明与数量。这只证明文件与公开快照相符。要判断操作是否正确，请用对应的[专题重放](../README.md)。
 
 公开档案没有附带真实服务线程号、登录信息、宿主事件流、原始试驾数据库或失败请求的运行日志。旧试验有些阶段只保存成功返回，不能用这里的样本估计网络失败率。浏览、分析或修改时请继续使用虚构材料。
+
+`request` 中的项目提示和合成经历可供复查，`answer` 及相应工具请求含模型生成内容。记录没有逐句人工审定，可能出现虚构、错误或相似输出。复用范围见[材料来源与许可](../../THIRD_PARTY.md)。

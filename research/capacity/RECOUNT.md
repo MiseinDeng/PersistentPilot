@@ -2,6 +2,8 @@
 
 `recount.py` 从有权访问的本地 VehicleMemBench 快照重数 50 份历史，逐项对照 `token-counts.json` 的 2,431 个日计数。输入通过 `--data` 指定，支持包含 `history/` 的快照目录，也支持直接指定里面的 `history` 目录。快照版本为 `b59b39de02137ea73f8328b7f0ac9a3a7bb2ed81`。 [上游固定版本](https://huggingface.co/datasets/callalilya/VehicleMemBench/tree/b59b39de02137ea73f8328b7f0ac9a3a7bb2ed81)
 
+核查时未在该版本的元数据与文件清单中看到明确的许可标记或独立许可文件。原件未随包发布。请按自己取得的权限使用该数据集，详见[材料来源与许可](../../THIRD_PARTY.md)。只复算[容量推演](README.md)无需提供原件。
+
 准备好预先安装 `tiktoken 0.9.0` 的 Python 3.10 或更新环境，以及本地 [o200k_base 词表](https://openaipublic.blob.core.windows.net/encodings/o200k_base.tiktoken)。在仓库根目录运行以下命令。
 
 ```sh

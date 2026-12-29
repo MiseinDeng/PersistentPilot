@@ -65,13 +65,15 @@ offline(['tools/build.cjs','--check']);
 offline(['tools/probe.cjs','13','A']);
 offline(['examples/inspect.cjs']);
 offline(['research/archive/read.cjs','--verify']);
+offline(['research/notes/trace.cjs']);
 const experiments=['early','endurance','interrupt','handoff','windows','rewrite','pending','continuity','firstpage',
-  'paired','posterior','judgement','compaction','lookup'];
+  'paired','posterior','judgement','compaction','lookup','aside','buffer','awareness','prefix','rubric','correction'];
 for(const name of experiments)offline(['research/'+name+'/replay.cjs']);
+offline(['research/qwen/compare.mjs','--help']);
 checkLinks();
 if(args.includes('--all')){
   const python=process.env.PYTHON||(process.platform==='win32'?'python':'python3');
-  for(const cmd of [['capacity/replay.py'],['capacity/recount.py','--self-test'],['retention/replay.py']]){
+  for(const cmd of [['capacity/replay.py'],['capacity/recount.py','--self-test'],['retention/replay.py'],['awareness/recount.py','--help']]){
     const argv=['-B','research/'+cmd[0],...cmd.slice(1)];
     execute(python,argv,argv.join(' '));
   }

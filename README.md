@@ -1,6 +1,6 @@
 # PersistentPilot
 
-[English](README.en.md) · [实验与证据](research/README.md) · [接入自己的模型](docs/architecture.md) · [软硬件接口](interfaces/README.md)
+[English](README.en.md) · [研究思路](research/notes/README.md) · [实验与证据](research/README.md) · [接入自己的模型](docs/architecture.md) · [软硬件接口](interfaces/README.md)
 
 PersistentPilot 研究**车载永续智能体**。我们希望几年后再坐进车里，你依然觉得自己在和同一位助手说话。
 
@@ -23,6 +23,12 @@ PersistentPilot 研究**车载永续智能体**。我们希望几年后再坐进
 车每次熄火都有明确的时刻，一件事何时告一段落却很难说。乘员还会换座、改主意，或直接伸手改掉刚才的设置。助手得自己判断眼前这句话接的是哪件事，哪些理解仍然成立，哪些细节可以淡出。有些往事即使记得，也不必主动提起。
 
 我们在模拟座舱“澜行”里比较沿用原会话、滚动摘要、按需查原话和后台整理等做法。给助手多一份维护记忆的工作，能让乘员少解释一次、少等一会儿，还是会让一次误解跟得更久？
+
+有一次，助手真的回头查了记录，找到的却只有自己上次的错答。我们从[一对蓝灰腕带的误会](research/notes/README.md)讲起，解释为什么重新考虑了限制转写、保留原话和独立“副脑”这几个设想。
+
+[现有座舱怎样续聊](research/notes/cockpits.md) · [各家怎样做 compact](research/notes/compaction.md) · [相关论文](research/notes/literature.md) · [怎样测乘员的感受](research/notes/experience.md)
+
+> 本项目由作者提出研究问题并参与方案取舍，AI 协助编程、实验和文档起草。实验材料包含模型生成的回答与评审。下文的模拟行程均使用虚构资料。
 
 ## 复查一次模型失误
 
@@ -59,6 +65,8 @@ node research/handoff/replay.cjs
 | 窗口切换后，哪些当时看见但没说出口的事会消失？ | [车况与交接](research/handoff/README.md) |
 | 同一段过去经过多次整理，旧事是被改错、退出，还是需要时找不回来？ | [反复整理](research/compaction/README.md) |
 | 今天的新消息，能让后台重新发现昨天看似无关的细节吗？ | [后来才显得重要的事](research/posterior/README.md) |
+| 主对话不翻历史，提前整理能让它知道多远？ | [开口前的记忆](research/awareness/README.md) |
+| 七成开始准备，换窗只带最后三成原话够吗？减少重复输入能少等多久？ | [交接边界](research/buffer/README.md) · [前缀与等待](research/prefix/README.md) |
 | 记录每轮工具查询的代价有多大？ | [256k 容量推演](research/capacity/README.md) |
 | 后台整理怎样给乘员让路，谁可以发言和操作？ | [试验宿主与模型接口](docs/architecture.md) |
 
@@ -78,4 +86,6 @@ node tools/check.cjs --all
 
 车辆、路网、人物、电话与音频均为模拟。本项目不控制实车。请用虚构内容，保留在本机的存档可能含完整发言。
 
-[参与研究](CONTRIBUTING.md) · [MIT 许可证](LICENSE) · [外部项目与材料来源](THIRD_PARTY.md)
+原创部分采用 [MIT 许可证](LICENSE)。[材料来源与许可](THIRD_PARTY.md)说明实验记录、外部软件及数据的范围。
+
+[参与研究](CONTRIBUTING.md) · [实验索引](research/README.md)

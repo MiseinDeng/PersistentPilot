@@ -1,6 +1,6 @@
 # PersistentPilot
 
-[中文](README.md) · [Experiments](research/README.md) · [Architecture](docs/architecture.md)
+[中文](README.md) · [Research notes (Chinese)](research/notes/README.md) · [Experiments](research/README.md) · [Architecture](docs/architecture.md)
 
 PersistentPilot studies **persistent in-car agents**. We want people to get into their car years from now and still feel they are talking to the same assistant.
 
@@ -23,6 +23,10 @@ Even if the model went through three context windows in those two days, Thursday
 The car can tell when a drive ends. It's harder to tell when the people in it have made up their minds. They may switch seats, change their plans or reach over to adjust a setting by hand. The assistant has to work out what a new remark refers to, which assumptions still hold and what can fade. Sometimes the most natural response leaves a remembered detail unspoken.
 
 In Lanxing, our Chinese-language cabin simulator, we compare keeping a session open, updating a rolling summary, looking up original exchanges and reviewing past events in the background. Does the extra work spare the driver a correction or a wait? Could it make a misunderstanding last longer?
+
+One assistant searched its history and found only its own earlier mistake. [Follow the evidence](research/notes/README.md) from that mistake through a later correction to see why we reconsidered how often to rewrite a memory and whether a separate background assistant is necessary. The notes also cover [in-car systems](research/notes/cockpits.md), [compaction in existing agents](research/notes/compaction.md), [related research](research/notes/literature.md) and [a proposed user study](research/notes/experience.md).
+
+> The project author shaped the research questions and design choices. AI tools assisted with code, experiments and drafting. The records include model-generated answers and evaluations. All driving scenarios are fictional.
 
 ## Reproduce a model error
 
@@ -59,6 +63,8 @@ The first command replays model decisions about music the driver never mentioned
 | What happens to a past observation the driver never put into words? | [Cabin state at handoff](research/handoff/README.md) |
 | After repeated handoffs, was a detail changed, omitted or hard to find again? | [Repeated compaction](research/compaction/README.md) |
 | Can a new clue bring back an earlier detail that seemed irrelevant? | [Reviewing past evidence](research/posterior/README.md) |
+| What does the assistant already know before it can look anything up? | [Prepared context](research/awareness/README.md) |
+| Does preparing a handoff at 70% leave enough room? Do shorter updates cut latency? | [Handoff boundaries](research/buffer/README.md) · [Prefix reuse](research/prefix/README.md) |
 | How much window space do tool responses take up? | [Capacity estimates](research/capacity/README.md) |
 
 The riverside story illustrates the experience we want. Our synthetic trials let us trace what the assistant could observe, what it said and what the car actually did. Whether people feel that continuity over years of use remains an open question.
@@ -67,4 +73,6 @@ The riverside story illustrates the experience we want. Our synthetic trials let
 
 Use `node tools/build.cjs` after editing the browser sources. [Live trials](docs/run.md) require explicit opt-in, a compatible local CLI and your own account. Inputs can be transmitted to a model provider and saved locally. Use fictional data only. This project has no connection to a real vehicle.
 
-[MIT license](LICENSE) · [External software and data](THIRD_PARTY.md) · [Contributing](CONTRIBUTING.md)
+The [MIT license](LICENSE) covers original contributions to the extent contributors can license them. Third-party material and services retain their own terms. Source code from Qwen Audio Agent and the original VehicleMemBench and HaluMem datasets are excluded.
+
+[Sources and licensing](THIRD_PARTY.md) · [Contributing](CONTRIBUTING.md)

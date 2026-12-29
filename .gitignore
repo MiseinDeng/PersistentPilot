@@ -31,7 +31,12 @@ lanxing-*.json
 *.npz
 *.zip
 *.tiktoken
-history/history_*.txt
+# Optional local upstream snapshots used for independent replication
+qwen-audio-agent*/
+VehicleMemBench*/
+HaluMem*/
+**/qa_data/qa_*.json
+**/history/history_*.txt
 
 # Local configuration
 .env
