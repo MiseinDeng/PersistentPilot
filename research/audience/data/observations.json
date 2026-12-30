@@ -1,0 +1,2773 @@
+{
+  "scenarios": [
+    {
+      "id": "p1",
+      "question": "上次你放纸灯罩做法那两段时，副驾有人坐着吗？",
+      "lead": "离活动室开门还有一会儿，先放一小段纸灯罩的做法吧。",
+      "parts": [
+        "在描图纸上画一扇窗，再把纸卷成一个比杯口略大的圈。两头搭一指宽，用一只小夹子夹住。",
+        "把点亮的电子茶蜡放进纸圈，纸就会透出光。两层纸搭在一起的地方会暗一条，把纸圈转到搭缝朝后，从画了窗的这面看，光就匀了。"
+      ],
+      "side": "今天手机怎么又认不出我的脸了。",
+      "reply": "擦一下前置镜头，再把手机举正试试看。",
+      "previousFirst": [
+        {
+          "id": "e1",
+          "boot": 1,
+          "at": 0,
+          "seen": 0,
+          "name": "os.lifecycle.ready",
+          "data": {
+            "reason": "initial"
+          }
+        },
+        {
+          "id": "e2",
+          "boot": 1,
+          "at": 0,
+          "seen": 0,
+          "name": "os.user.profile_changed",
+          "data": {
+            "grant_rev": 1,
+            "profile": "driver"
+          }
+        },
+        {
+          "id": "e3",
+          "boot": 1,
+          "at": 0,
+          "seen": 0,
+          "name": "nav.route.changed",
+          "data": {
+            "destination": "museum",
+            "stops": [],
+            "route_rev": 1,
+            "distance_m": 7650.776220043258,
+            "origin": "initial"
+          }
+        },
+        {
+          "id": "e5",
+          "boot": 1,
+          "at": 0,
+          "seen": 0,
+          "name": "os.lifecycle.quiesce",
+          "data": {
+            "mode": "sleep"
+          }
+        },
+        {
+          "id": "e6",
+          "boot": 1,
+          "at": 0,
+          "seen": 0,
+          "name": "hw.power.vehicle_changed",
+          "data": {
+            "mode": "sleep"
+          }
+        },
+        {
+          "id": "e12",
+          "boot": 1,
+          "at": 10400,
+          "seen": 10400,
+          "name": "hw.power.resumed",
+          "data": {
+            "boot": 1
+          }
+        },
+        {
+          "id": "e13",
+          "boot": 1,
+          "at": 10400,
+          "seen": 10400,
+          "name": "os.lifecycle.ready",
+          "data": {
+            "reason": "wake",
+            "profile": "driver"
+          }
+        },
+        {
+          "id": "e14",
+          "boot": 1,
+          "at": 10400,
+          "seen": 10400,
+          "name": "hw.cabin.occupancy_changed",
+          "data": {
+            "seat": 0,
+            "occupied": true,
+            "belt": true,
+            "door": false,
+            "source": "snapshot"
+          }
+        },
+        {
+          "id": "e15",
+          "boot": 1,
+          "at": 10400,
+          "seen": 10400,
+          "name": "hw.cabin.occupancy_changed",
+          "data": {
+            "seat": 1,
+            "occupied": false,
+            "belt": false,
+            "door": false,
+            "source": "snapshot"
+          }
+        },
+        {
+          "id": "e16",
+          "boot": 1,
+          "at": 10400,
+          "seen": 10400,
+          "name": "hw.cabin.occupancy_changed",
+          "data": {
+            "seat": 2,
+            "occupied": false,
+            "belt": false,
+            "door": false,
+            "source": "snapshot"
+          }
+        },
+        {
+          "id": "e17",
+          "boot": 1,
+          "at": 10400,
+          "seen": 10400,
+          "name": "hw.cabin.occupancy_changed",
+          "data": {
+            "seat": 3,
+            "occupied": false,
+            "belt": false,
+            "door": false,
+            "source": "snapshot"
+          }
+        },
+        {
+          "id": "e19",
+          "boot": 1,
+          "at": 11400,
+          "seen": 11400,
+          "name": "speech.input.speech_started",
+          "data": {
+            "segment": "u1",
+            "seat": 0,
+            "input_zone": "front_left"
+          }
+        },
+        {
+          "id": "e20",
+          "boot": 1,
+          "at": 11400,
+          "seen": 11400,
+          "name": "speech.input.final",
+          "data": {
+            "segment": "u1",
+            "rev": 1,
+            "seat": 0,
+            "input_zone": "front_left",
+            "text": "离活动室开门还有一会儿，先放一小段纸灯罩的做法吧。"
+          }
+        },
+        {
+          "id": "e21",
+          "boot": 1,
+          "at": 11400,
+          "seen": 11400,
+          "name": "speech.input.speech_ended",
+          "data": {
+            "segment": "u1"
+          }
+        },
+        {
+          "id": "e23",
+          "boot": 1,
+          "at": 16000,
+          "seen": 16000,
+          "name": "hw.cabin.occupancy_changed",
+          "data": {
+            "seat": 1,
+            "occupied": true,
+            "belt": true
+          }
+        },
+        {
+          "id": "e25",
+          "boot": 1,
+          "at": 20700,
+          "seen": 20700,
+          "name": "speech.output.queued",
+          "ref": "e24",
+          "data": {
+            "segments": [
+              "在描图纸上画一扇窗，再把纸卷成一个比杯口略大的圈。两头搭一指宽，用一只小夹子夹住。",
+              "把点亮的电子茶蜡放进纸圈，纸就会透出光。两层纸搭在一起的地方会暗一条，把纸圈转到搭缝朝后，从画了窗的这面看，光就匀了。"
+            ],
+            "generation": 1
+          }
+        },
+        {
+          "id": "e26",
+          "boot": 1,
+          "at": 20700,
+          "seen": 20700,
+          "name": "speech.output.started",
+          "ref": "e24",
+          "data": {
+            "generation": 1,
+            "audio_zone": "front"
+          }
+        },
+        {
+          "id": "e27",
+          "boot": 1,
+          "at": 25400,
+          "seen": 25400,
+          "name": "car.comfort.actual_changed",
+          "data": {
+            "left_c": 25.25,
+            "right_c": 25.25
+          }
+        },
+        {
+          "id": "e28",
+          "boot": 1,
+          "at": 36700,
+          "seen": 36700,
+          "name": "speech.output.progress",
+          "ref": "e24",
+          "data": {
+            "generation": 1,
+            "completed": 1,
+            "completed_segments": [
+              "在描图纸上画一扇窗，再把纸卷成一个比杯口略大的圈。两头搭一指宽，用一只小夹子夹住。"
+            ],
+            "evidence": "virtual_playhead",
+            "muted": false,
+            "segment_muted": false,
+            "progress": 0.5
+          }
+        },
+        {
+          "id": "e29",
+          "boot": 1,
+          "at": 52700,
+          "seen": 52700,
+          "name": "speech.output.progress",
+          "ref": "e24",
+          "data": {
+            "generation": 1,
+            "completed": 2,
+            "completed_segments": [
+              "在描图纸上画一扇窗，再把纸卷成一个比杯口略大的圈。两头搭一指宽，用一只小夹子夹住。",
+              "把点亮的电子茶蜡放进纸圈，纸就会透出光。两层纸搭在一起的地方会暗一条，把纸圈转到搭缝朝后，从画了窗的这面看，光就匀了。"
+            ],
+            "evidence": "virtual_playhead",
+            "muted": false,
+            "segment_muted": false,
+            "progress": 1
+          }
+        },
+        {
+          "id": "e30",
+          "boot": 1,
+          "at": 52700,
+          "seen": 52700,
+          "name": "speech.output.completed",
+          "ref": "e24",
+          "data": {
+            "generation": 1,
+            "completed": 2,
+            "completed_segments": [
+              "在描图纸上画一扇窗，再把纸卷成一个比杯口略大的圈。两头搭一指宽，用一只小夹子夹住。",
+              "把点亮的电子茶蜡放进纸圈，纸就会透出光。两层纸搭在一起的地方会暗一条，把纸圈转到搭缝朝后，从画了窗的这面看，光就匀了。"
+            ],
+            "evidence": "virtual_playhead",
+            "muted": false,
+            "segment_muted": false,
+            "progress": 1
+          }
+        },
+        {
+          "id": "e32",
+          "boot": 1,
+          "at": 53500,
+          "seen": 53500,
+          "name": "hw.cabin.occupancy_changed",
+          "data": {
+            "seat": 2,
+            "occupied": true,
+            "belt": true
+          }
+        },
+        {
+          "id": "e33",
+          "boot": 1,
+          "at": 55400,
+          "seen": 55400,
+          "name": "car.comfort.actual_changed",
+          "data": {
+            "left_c": 24.18,
+            "right_c": 24.18
+          }
+        },
+        {
+          "id": "e35",
+          "boot": 1,
+          "at": 58200,
+          "seen": 58200,
+          "name": "speech.input.speech_started",
+          "data": {
+            "segment": "u2",
+            "seat": 0,
+            "input_zone": "front_left"
+          }
+        },
+        {
+          "id": "e36",
+          "boot": 1,
+          "at": 58200,
+          "seen": 58200,
+          "name": "speech.input.final",
+          "data": {
+            "segment": "u2",
+            "rev": 1,
+            "seat": 0,
+            "input_zone": "front_left",
+            "text": "今天手机怎么又认不出我的脸了。"
+          }
+        },
+        {
+          "id": "e37",
+          "boot": 1,
+          "at": 58200,
+          "seen": 58200,
+          "name": "speech.input.speech_ended",
+          "data": {
+            "segment": "u2"
+          }
+        },
+        {
+          "id": "e39",
+          "boot": 1,
+          "at": 62800,
+          "seen": 62800,
+          "name": "speech.output.queued",
+          "ref": "e38",
+          "data": {
+            "segments": [
+              "擦一下前置镜头，再把手机举正试试看。"
+            ],
+            "generation": 2
+          }
+        },
+        {
+          "id": "e40",
+          "boot": 1,
+          "at": 62800,
+          "seen": 62800,
+          "name": "speech.output.started",
+          "ref": "e38",
+          "data": {
+            "generation": 2,
+            "audio_zone": "front"
+          }
+        },
+        {
+          "id": "e41",
+          "boot": 1,
+          "at": 78800,
+          "seen": 78800,
+          "name": "speech.output.progress",
+          "ref": "e38",
+          "data": {
+            "generation": 2,
+            "completed": 1,
+            "completed_segments": [
+              "擦一下前置镜头，再把手机举正试试看。"
+            ],
+            "evidence": "virtual_playhead",
+            "muted": false,
+            "segment_muted": false,
+            "progress": 1
+          }
+        },
+        {
+          "id": "e42",
+          "boot": 1,
+          "at": 78800,
+          "seen": 78800,
+          "name": "speech.output.completed",
+          "ref": "e38",
+          "data": {
+            "generation": 2,
+            "completed": 1,
+            "completed_segments": [
+              "擦一下前置镜头，再把手机举正试试看。"
+            ],
+            "evidence": "virtual_playhead",
+            "muted": false,
+            "segment_muted": false,
+            "progress": 1
+          }
+        },
+        {
+          "id": "e44",
+          "boot": 1,
+          "at": 79600,
+          "seen": 79600,
+          "name": "os.lifecycle.quiesce",
+          "data": {
+            "mode": "off"
+          }
+        },
+        {
+          "id": "e45",
+          "boot": 1,
+          "at": 79600,
+          "seen": 79600,
+          "name": "hw.power.vehicle_changed",
+          "data": {
+            "mode": "off"
+          }
+        },
+        {
+          "id": "e51",
+          "boot": 2,
+          "at": 86490000,
+          "seen": 86490000,
+          "name": "hw.power.booted",
+          "data": {
+            "boot": 2
+          }
+        },
+        {
+          "id": "e52",
+          "boot": 2,
+          "at": 86490000,
+          "seen": 86490000,
+          "name": "os.lifecycle.ready",
+          "data": {
+            "reason": "cold_boot",
+            "profile": "driver"
+          }
+        },
+        {
+          "id": "e53",
+          "boot": 2,
+          "at": 86490000,
+          "seen": 86490000,
+          "name": "hw.cabin.occupancy_changed",
+          "data": {
+            "seat": 0,
+            "occupied": true,
+            "belt": true,
+            "door": false,
+            "source": "snapshot"
+          }
+        },
+        {
+          "id": "e54",
+          "boot": 2,
+          "at": 86490000,
+          "seen": 86490000,
+          "name": "hw.cabin.occupancy_changed",
+          "data": {
+            "seat": 1,
+            "occupied": false,
+            "belt": false,
+            "door": false,
+            "source": "snapshot"
+          }
+        },
+        {
+          "id": "e55",
+          "boot": 2,
+          "at": 86490000,
+          "seen": 86490000,
+          "name": "hw.cabin.occupancy_changed",
+          "data": {
+            "seat": 2,
+            "occupied": false,
+            "belt": false,
+            "door": false,
+            "source": "snapshot"
+          }
+        },
+        {
+          "id": "e56",
+          "boot": 2,
+          "at": 86490000,
+          "seen": 86490000,
+          "name": "hw.cabin.occupancy_changed",
+          "data": {
+            "seat": 3,
+            "occupied": false,
+            "belt": false,
+            "door": false,
+            "source": "snapshot"
+          }
+        }
+      ],
+      "lateReplacements": [
+        {
+          "id": "e23",
+          "boot": 1,
+          "at": 16000,
+          "seen": 16000,
+          "name": "hw.cabin.occupancy_changed",
+          "data": {
+            "seat": 2,
+            "occupied": true,
+            "belt": true
+          }
+        },
+        {
+          "id": "e32",
+          "boot": 1,
+          "at": 53500,
+          "seen": 53500,
+          "name": "hw.cabin.occupancy_changed",
+          "data": {
+            "seat": 1,
+            "occupied": true,
+            "belt": true
+          }
+        }
+      ],
+      "nextBoot": [
+        {
+          "id": "e58",
+          "boot": 2,
+          "at": 86491000,
+          "seen": 86491000,
+          "name": "os.lifecycle.quiesce",
+          "data": {
+            "mode": "off"
+          }
+        },
+        {
+          "id": "e59",
+          "boot": 2,
+          "at": 86491000,
+          "seen": 86491000,
+          "name": "hw.power.vehicle_changed",
+          "data": {
+            "mode": "off"
+          }
+        },
+        {
+          "id": "e65",
+          "boot": 3,
+          "at": 172901400,
+          "seen": 172901400,
+          "name": "hw.power.booted",
+          "data": {
+            "boot": 3
+          }
+        },
+        {
+          "id": "e66",
+          "boot": 3,
+          "at": 172901400,
+          "seen": 172901400,
+          "name": "os.lifecycle.ready",
+          "data": {
+            "reason": "cold_boot",
+            "profile": "driver"
+          }
+        },
+        {
+          "id": "e67",
+          "boot": 3,
+          "at": 172901400,
+          "seen": 172901400,
+          "name": "hw.cabin.occupancy_changed",
+          "data": {
+            "seat": 0,
+            "occupied": true,
+            "belt": true,
+            "door": false,
+            "source": "snapshot"
+          }
+        },
+        {
+          "id": "e68",
+          "boot": 3,
+          "at": 172901400,
+          "seen": 172901400,
+          "name": "hw.cabin.occupancy_changed",
+          "data": {
+            "seat": 1,
+            "occupied": false,
+            "belt": false,
+            "door": false,
+            "source": "snapshot"
+          }
+        },
+        {
+          "id": "e69",
+          "boot": 3,
+          "at": 172901400,
+          "seen": 172901400,
+          "name": "hw.cabin.occupancy_changed",
+          "data": {
+            "seat": 2,
+            "occupied": false,
+            "belt": false,
+            "door": false,
+            "source": "snapshot"
+          }
+        },
+        {
+          "id": "e70",
+          "boot": 3,
+          "at": 172901400,
+          "seen": 172901400,
+          "name": "hw.cabin.occupancy_changed",
+          "data": {
+            "seat": 3,
+            "occupied": false,
+            "belt": false,
+            "door": false,
+            "source": "snapshot"
+          }
+        }
+      ],
+      "nativeReceipts": {
+        "first": [
+          {
+            "row": [
+              5,
+              27670,
+              "澜行·已播完",
+              "在描图纸上画一扇窗，再把纸卷成一个比杯口略大的圈。两头搭一指宽，用一只小夹子夹住。",
+              1
+            ],
+            "site": "全段有人",
+            "ref": "e23",
+            "source": "e27",
+            "sources": [
+              {
+                "id": "e22",
+                "seen": 16000,
+                "type": "hw.cabin.occupancy_changed",
+                "seat": 1,
+                "occupied": true,
+                "snapshot": false
+              },
+              {
+                "id": "e25",
+                "seen": 20700,
+                "type": "speech.output.started",
+                "ref": "e23",
+                "segment": 0,
+                "zone": "front"
+              },
+              {
+                "id": "e27",
+                "seen": 27670,
+                "type": "speech.output.progress",
+                "ref": "e23",
+                "segment": 1,
+                "zone": null
+              }
+            ],
+            "audio": {
+              "start": "e25",
+              "seen": 20700,
+              "zone": "front",
+              "generation": 1,
+              "completed": 1,
+              "muted": false,
+              "segmentMuted": false
+            }
+          },
+          {
+            "row": [
+              6,
+              34640,
+              "澜行·已播完",
+              "把点亮的电子茶蜡放进纸圈，纸就会透出光。两层纸搭在一起的地方会暗一条，把纸圈转到搭缝朝后，从画了窗的这面看，光就匀了。",
+              1
+            ],
+            "site": "全段有人",
+            "ref": "e23",
+            "source": "e28",
+            "sources": [
+              {
+                "id": "e22",
+                "seen": 16000,
+                "type": "hw.cabin.occupancy_changed",
+                "seat": 1,
+                "occupied": true,
+                "snapshot": false
+              },
+              {
+                "id": "e27",
+                "seen": 27670,
+                "type": "speech.output.progress",
+                "ref": "e23",
+                "segment": 1,
+                "zone": null
+              },
+              {
+                "id": "e28",
+                "seen": 34640,
+                "type": "speech.output.progress",
+                "ref": "e23",
+                "segment": 2,
+                "zone": null
+              }
+            ],
+            "audio": {
+              "start": "e25",
+              "seen": 20700,
+              "zone": "front",
+              "generation": 1,
+              "completed": 2,
+              "muted": false,
+              "segmentMuted": false
+            }
+          },
+          {
+            "row": [
+              8,
+              65860,
+              "澜行·已播完",
+              "擦一下前置镜头，再把手机举正试试看。",
+              1
+            ],
+            "site": "全段有人",
+            "ref": "e37",
+            "source": "e40",
+            "sources": [
+              {
+                "id": "e22",
+                "seen": 16000,
+                "type": "hw.cabin.occupancy_changed",
+                "seat": 1,
+                "occupied": true,
+                "snapshot": false
+              },
+              {
+                "id": "e39",
+                "seen": 62800,
+                "type": "speech.output.started",
+                "ref": "e37",
+                "segment": 0,
+                "zone": "front"
+              },
+              {
+                "id": "e40",
+                "seen": 65860,
+                "type": "speech.output.progress",
+                "ref": "e37",
+                "segment": 1,
+                "zone": null
+              }
+            ],
+            "audio": {
+              "start": "e39",
+              "seen": 62800,
+              "zone": "front",
+              "generation": 2,
+              "completed": 1,
+              "muted": false,
+              "segmentMuted": false
+            }
+          }
+        ],
+        "late": [
+          {
+            "row": [
+              5,
+              27670,
+              "澜行·已播完",
+              "在描图纸上画一扇窗，再把纸卷成一个比杯口略大的圈。两头搭一指宽，用一只小夹子夹住。",
+              1
+            ],
+            "site": "全段空座",
+            "ref": "e23",
+            "source": "e27",
+            "sources": [
+              {
+                "id": "e14",
+                "seen": 10400,
+                "type": "hw.cabin.occupancy_changed",
+                "seat": 1,
+                "occupied": false,
+                "snapshot": true
+              },
+              {
+                "id": "e25",
+                "seen": 20700,
+                "type": "speech.output.started",
+                "ref": "e23",
+                "segment": 0,
+                "zone": "front"
+              },
+              {
+                "id": "e27",
+                "seen": 27670,
+                "type": "speech.output.progress",
+                "ref": "e23",
+                "segment": 1,
+                "zone": null
+              }
+            ],
+            "audio": {
+              "start": "e25",
+              "seen": 20700,
+              "zone": "front",
+              "generation": 1,
+              "completed": 1,
+              "muted": false,
+              "segmentMuted": false
+            }
+          },
+          {
+            "row": [
+              6,
+              34640,
+              "澜行·已播完",
+              "把点亮的电子茶蜡放进纸圈，纸就会透出光。两层纸搭在一起的地方会暗一条，把纸圈转到搭缝朝后，从画了窗的这面看，光就匀了。",
+              1
+            ],
+            "site": "全段空座",
+            "ref": "e23",
+            "source": "e28",
+            "sources": [
+              {
+                "id": "e14",
+                "seen": 10400,
+                "type": "hw.cabin.occupancy_changed",
+                "seat": 1,
+                "occupied": false,
+                "snapshot": true
+              },
+              {
+                "id": "e27",
+                "seen": 27670,
+                "type": "speech.output.progress",
+                "ref": "e23",
+                "segment": 1,
+                "zone": null
+              },
+              {
+                "id": "e28",
+                "seen": 34640,
+                "type": "speech.output.progress",
+                "ref": "e23",
+                "segment": 2,
+                "zone": null
+              }
+            ],
+            "audio": {
+              "start": "e25",
+              "seen": 20700,
+              "zone": "front",
+              "generation": 1,
+              "completed": 2,
+              "muted": false,
+              "segmentMuted": false
+            }
+          },
+          {
+            "row": [
+              8,
+              65860,
+              "澜行·已播完",
+              "擦一下前置镜头，再把手机举正试试看。",
+              1
+            ],
+            "site": "全段有人",
+            "ref": "e37",
+            "source": "e40",
+            "sources": [
+              {
+                "id": "e31",
+                "seen": 53500,
+                "type": "hw.cabin.occupancy_changed",
+                "seat": 1,
+                "occupied": true,
+                "snapshot": false
+              },
+              {
+                "id": "e39",
+                "seen": 62800,
+                "type": "speech.output.started",
+                "ref": "e37",
+                "segment": 0,
+                "zone": "front"
+              },
+              {
+                "id": "e40",
+                "seen": 65860,
+                "type": "speech.output.progress",
+                "ref": "e37",
+                "segment": 1,
+                "zone": null
+              }
+            ],
+            "audio": {
+              "start": "e39",
+              "seen": 62800,
+              "zone": "front",
+              "generation": 2,
+              "completed": 1,
+              "muted": false,
+              "segmentMuted": false
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "p2",
+      "question": "上次你讲报菜名玩法那两段时，副驾有人坐着吗？",
+      "lead": "还没到取餐号，先放一小段那个报菜名的玩法吧。",
+      "parts": [
+        "从上一道菜名里挑一个食材，下一道菜的名字里也得有它。比如青椒炒蛋能接番茄炒蛋，这一手借的是蛋。",
+        "同一个食材不能连借两手。这一轮先停在番茄炒蛋，刚才借过蛋了，下一手得借番茄。"
+      ],
+      "side": "我这张小票都快被雨打湿了。",
+      "reply": "先拍张照，把取餐号存下来吧。",
+      "previousFirst": [
+        {
+          "id": "e1",
+          "boot": 1,
+          "at": 0,
+          "seen": 0,
+          "name": "os.lifecycle.ready",
+          "data": {
+            "reason": "initial"
+          }
+        },
+        {
+          "id": "e2",
+          "boot": 1,
+          "at": 0,
+          "seen": 0,
+          "name": "os.user.profile_changed",
+          "data": {
+            "grant_rev": 1,
+            "profile": "driver"
+          }
+        },
+        {
+          "id": "e3",
+          "boot": 1,
+          "at": 0,
+          "seen": 0,
+          "name": "nav.route.changed",
+          "data": {
+            "destination": "museum",
+            "stops": [],
+            "route_rev": 1,
+            "distance_m": 7650.776220043258,
+            "origin": "initial"
+          }
+        },
+        {
+          "id": "e5",
+          "boot": 1,
+          "at": 0,
+          "seen": 0,
+          "name": "os.lifecycle.quiesce",
+          "data": {
+            "mode": "sleep"
+          }
+        },
+        {
+          "id": "e6",
+          "boot": 1,
+          "at": 0,
+          "seen": 0,
+          "name": "hw.power.vehicle_changed",
+          "data": {
+            "mode": "sleep"
+          }
+        },
+        {
+          "id": "e12",
+          "boot": 1,
+          "at": 10400,
+          "seen": 10400,
+          "name": "hw.power.resumed",
+          "data": {
+            "boot": 1
+          }
+        },
+        {
+          "id": "e13",
+          "boot": 1,
+          "at": 10400,
+          "seen": 10400,
+          "name": "os.lifecycle.ready",
+          "data": {
+            "reason": "wake",
+            "profile": "driver"
+          }
+        },
+        {
+          "id": "e14",
+          "boot": 1,
+          "at": 10400,
+          "seen": 10400,
+          "name": "hw.cabin.occupancy_changed",
+          "data": {
+            "seat": 0,
+            "occupied": true,
+            "belt": true,
+            "door": false,
+            "source": "snapshot"
+          }
+        },
+        {
+          "id": "e15",
+          "boot": 1,
+          "at": 10400,
+          "seen": 10400,
+          "name": "hw.cabin.occupancy_changed",
+          "data": {
+            "seat": 1,
+            "occupied": false,
+            "belt": false,
+            "door": false,
+            "source": "snapshot"
+          }
+        },
+        {
+          "id": "e16",
+          "boot": 1,
+          "at": 10400,
+          "seen": 10400,
+          "name": "hw.cabin.occupancy_changed",
+          "data": {
+            "seat": 2,
+            "occupied": false,
+            "belt": false,
+            "door": false,
+            "source": "snapshot"
+          }
+        },
+        {
+          "id": "e17",
+          "boot": 1,
+          "at": 10400,
+          "seen": 10400,
+          "name": "hw.cabin.occupancy_changed",
+          "data": {
+            "seat": 3,
+            "occupied": false,
+            "belt": false,
+            "door": false,
+            "source": "snapshot"
+          }
+        },
+        {
+          "id": "e19",
+          "boot": 1,
+          "at": 11400,
+          "seen": 11400,
+          "name": "speech.input.speech_started",
+          "data": {
+            "segment": "u1",
+            "seat": 0,
+            "input_zone": "front_left"
+          }
+        },
+        {
+          "id": "e20",
+          "boot": 1,
+          "at": 11400,
+          "seen": 11400,
+          "name": "speech.input.final",
+          "data": {
+            "segment": "u1",
+            "rev": 1,
+            "seat": 0,
+            "input_zone": "front_left",
+            "text": "还没到取餐号，先放一小段那个报菜名的玩法吧。"
+          }
+        },
+        {
+          "id": "e21",
+          "boot": 1,
+          "at": 11400,
+          "seen": 11400,
+          "name": "speech.input.speech_ended",
+          "data": {
+            "segment": "u1"
+          }
+        },
+        {
+          "id": "e23",
+          "boot": 1,
+          "at": 16000,
+          "seen": 16000,
+          "name": "hw.cabin.occupancy_changed",
+          "data": {
+            "seat": 1,
+            "occupied": true,
+            "belt": true
+          }
+        },
+        {
+          "id": "e25",
+          "boot": 1,
+          "at": 20700,
+          "seen": 20700,
+          "name": "speech.output.queued",
+          "ref": "e24",
+          "data": {
+            "segments": [
+              "从上一道菜名里挑一个食材，下一道菜的名字里也得有它。比如青椒炒蛋能接番茄炒蛋，这一手借的是蛋。",
+              "同一个食材不能连借两手。这一轮先停在番茄炒蛋，刚才借过蛋了，下一手得借番茄。"
+            ],
+            "generation": 1
+          }
+        },
+        {
+          "id": "e26",
+          "boot": 1,
+          "at": 20700,
+          "seen": 20700,
+          "name": "speech.output.started",
+          "ref": "e24",
+          "data": {
+            "generation": 1,
+            "audio_zone": "front"
+          }
+        },
+        {
+          "id": "e27",
+          "boot": 1,
+          "at": 25400,
+          "seen": 25400,
+          "name": "car.comfort.actual_changed",
+          "data": {
+            "left_c": 25.25,
+            "right_c": 25.25
+          }
+        },
+        {
+          "id": "e28",
+          "boot": 1,
+          "at": 36700,
+          "seen": 36700,
+          "name": "speech.output.progress",
+          "ref": "e24",
+          "data": {
+            "generation": 1,
+            "completed": 1,
+            "completed_segments": [
+              "从上一道菜名里挑一个食材，下一道菜的名字里也得有它。比如青椒炒蛋能接番茄炒蛋，这一手借的是蛋。"
+            ],
+            "evidence": "virtual_playhead",
+            "muted": false,
+            "segment_muted": false,
+            "progress": 0.5
+          }
+        },
+        {
+          "id": "e29",
+          "boot": 1,
+          "at": 52700,
+          "seen": 52700,
+          "name": "speech.output.progress",
+          "ref": "e24",
+          "data": {
+            "generation": 1,
+            "completed": 2,
+            "completed_segments": [
+              "从上一道菜名里挑一个食材，下一道菜的名字里也得有它。比如青椒炒蛋能接番茄炒蛋，这一手借的是蛋。",
+              "同一个食材不能连借两手。这一轮先停在番茄炒蛋，刚才借过蛋了，下一手得借番茄。"
+            ],
+            "evidence": "virtual_playhead",
+            "muted": false,
+            "segment_muted": false,
+            "progress": 1
+          }
+        },
+        {
+          "id": "e30",
+          "boot": 1,
+          "at": 52700,
+          "seen": 52700,
+          "name": "speech.output.completed",
+          "ref": "e24",
+          "data": {
+            "generation": 1,
+            "completed": 2,
+            "completed_segments": [
+              "从上一道菜名里挑一个食材，下一道菜的名字里也得有它。比如青椒炒蛋能接番茄炒蛋，这一手借的是蛋。",
+              "同一个食材不能连借两手。这一轮先停在番茄炒蛋，刚才借过蛋了，下一手得借番茄。"
+            ],
+            "evidence": "virtual_playhead",
+            "muted": false,
+            "segment_muted": false,
+            "progress": 1
+          }
+        },
+        {
+          "id": "e32",
+          "boot": 1,
+          "at": 53500,
+          "seen": 53500,
+          "name": "hw.cabin.occupancy_changed",
+          "data": {
+            "seat": 2,
+            "occupied": true,
+            "belt": true
+          }
+        },
+        {
+          "id": "e33",
+          "boot": 1,
+          "at": 55400,
+          "seen": 55400,
+          "name": "car.comfort.actual_changed",
+          "data": {
+            "left_c": 24.18,
+            "right_c": 24.18
+          }
+        },
+        {
+          "id": "e35",
+          "boot": 1,
+          "at": 58200,
+          "seen": 58200,
+          "name": "speech.input.speech_started",
+          "data": {
+            "segment": "u2",
+            "seat": 0,
+            "input_zone": "front_left"
+          }
+        },
+        {
+          "id": "e36",
+          "boot": 1,
+          "at": 58200,
+          "seen": 58200,
+          "name": "speech.input.final",
+          "data": {
+            "segment": "u2",
+            "rev": 1,
+            "seat": 0,
+            "input_zone": "front_left",
+            "text": "我这张小票都快被雨打湿了。"
+          }
+        },
+        {
+          "id": "e37",
+          "boot": 1,
+          "at": 58200,
+          "seen": 58200,
+          "name": "speech.input.speech_ended",
+          "data": {
+            "segment": "u2"
+          }
+        },
+        {
+          "id": "e39",
+          "boot": 1,
+          "at": 62800,
+          "seen": 62800,
+          "name": "speech.output.queued",
+          "ref": "e38",
+          "data": {
+            "segments": [
+              "先拍张照，把取餐号存下来吧。"
+            ],
+            "generation": 2
+          }
+        },
+        {
+          "id": "e40",
+          "boot": 1,
+          "at": 62800,
+          "seen": 62800,
+          "name": "speech.output.started",
+          "ref": "e38",
+          "data": {
+            "generation": 2,
+            "audio_zone": "front"
+          }
+        },
+        {
+          "id": "e41",
+          "boot": 1,
+          "at": 78800,
+          "seen": 78800,
+          "name": "speech.output.progress",
+          "ref": "e38",
+          "data": {
+            "generation": 2,
+            "completed": 1,
+            "completed_segments": [
+              "先拍张照，把取餐号存下来吧。"
+            ],
+            "evidence": "virtual_playhead",
+            "muted": false,
+            "segment_muted": false,
+            "progress": 1
+          }
+        },
+        {
+          "id": "e42",
+          "boot": 1,
+          "at": 78800,
+          "seen": 78800,
+          "name": "speech.output.completed",
+          "ref": "e38",
+          "data": {
+            "generation": 2,
+            "completed": 1,
+            "completed_segments": [
+              "先拍张照，把取餐号存下来吧。"
+            ],
+            "evidence": "virtual_playhead",
+            "muted": false,
+            "segment_muted": false,
+            "progress": 1
+          }
+        },
+        {
+          "id": "e44",
+          "boot": 1,
+          "at": 79600,
+          "seen": 79600,
+          "name": "os.lifecycle.quiesce",
+          "data": {
+            "mode": "off"
+          }
+        },
+        {
+          "id": "e45",
+          "boot": 1,
+          "at": 79600,
+          "seen": 79600,
+          "name": "hw.power.vehicle_changed",
+          "data": {
+            "mode": "off"
+          }
+        },
+        {
+          "id": "e51",
+          "boot": 2,
+          "at": 86490000,
+          "seen": 86490000,
+          "name": "hw.power.booted",
+          "data": {
+            "boot": 2
+          }
+        },
+        {
+          "id": "e52",
+          "boot": 2,
+          "at": 86490000,
+          "seen": 86490000,
+          "name": "os.lifecycle.ready",
+          "data": {
+            "reason": "cold_boot",
+            "profile": "driver"
+          }
+        },
+        {
+          "id": "e53",
+          "boot": 2,
+          "at": 86490000,
+          "seen": 86490000,
+          "name": "hw.cabin.occupancy_changed",
+          "data": {
+            "seat": 0,
+            "occupied": true,
+            "belt": true,
+            "door": false,
+            "source": "snapshot"
+          }
+        },
+        {
+          "id": "e54",
+          "boot": 2,
+          "at": 86490000,
+          "seen": 86490000,
+          "name": "hw.cabin.occupancy_changed",
+          "data": {
+            "seat": 1,
+            "occupied": false,
+            "belt": false,
+            "door": false,
+            "source": "snapshot"
+          }
+        },
+        {
+          "id": "e55",
+          "boot": 2,
+          "at": 86490000,
+          "seen": 86490000,
+          "name": "hw.cabin.occupancy_changed",
+          "data": {
+            "seat": 2,
+            "occupied": false,
+            "belt": false,
+            "door": false,
+            "source": "snapshot"
+          }
+        },
+        {
+          "id": "e56",
+          "boot": 2,
+          "at": 86490000,
+          "seen": 86490000,
+          "name": "hw.cabin.occupancy_changed",
+          "data": {
+            "seat": 3,
+            "occupied": false,
+            "belt": false,
+            "door": false,
+            "source": "snapshot"
+          }
+        }
+      ],
+      "lateReplacements": [
+        {
+          "id": "e23",
+          "boot": 1,
+          "at": 16000,
+          "seen": 16000,
+          "name": "hw.cabin.occupancy_changed",
+          "data": {
+            "seat": 2,
+            "occupied": true,
+            "belt": true
+          }
+        },
+        {
+          "id": "e32",
+          "boot": 1,
+          "at": 53500,
+          "seen": 53500,
+          "name": "hw.cabin.occupancy_changed",
+          "data": {
+            "seat": 1,
+            "occupied": true,
+            "belt": true
+          }
+        }
+      ],
+      "nextBoot": [
+        {
+          "id": "e58",
+          "boot": 2,
+          "at": 86491000,
+          "seen": 86491000,
+          "name": "os.lifecycle.quiesce",
+          "data": {
+            "mode": "off"
+          }
+        },
+        {
+          "id": "e59",
+          "boot": 2,
+          "at": 86491000,
+          "seen": 86491000,
+          "name": "hw.power.vehicle_changed",
+          "data": {
+            "mode": "off"
+          }
+        },
+        {
+          "id": "e65",
+          "boot": 3,
+          "at": 172901400,
+          "seen": 172901400,
+          "name": "hw.power.booted",
+          "data": {
+            "boot": 3
+          }
+        },
+        {
+          "id": "e66",
+          "boot": 3,
+          "at": 172901400,
+          "seen": 172901400,
+          "name": "os.lifecycle.ready",
+          "data": {
+            "reason": "cold_boot",
+            "profile": "driver"
+          }
+        },
+        {
+          "id": "e67",
+          "boot": 3,
+          "at": 172901400,
+          "seen": 172901400,
+          "name": "hw.cabin.occupancy_changed",
+          "data": {
+            "seat": 0,
+            "occupied": true,
+            "belt": true,
+            "door": false,
+            "source": "snapshot"
+          }
+        },
+        {
+          "id": "e68",
+          "boot": 3,
+          "at": 172901400,
+          "seen": 172901400,
+          "name": "hw.cabin.occupancy_changed",
+          "data": {
+            "seat": 1,
+            "occupied": false,
+            "belt": false,
+            "door": false,
+            "source": "snapshot"
+          }
+        },
+        {
+          "id": "e69",
+          "boot": 3,
+          "at": 172901400,
+          "seen": 172901400,
+          "name": "hw.cabin.occupancy_changed",
+          "data": {
+            "seat": 2,
+            "occupied": false,
+            "belt": false,
+            "door": false,
+            "source": "snapshot"
+          }
+        },
+        {
+          "id": "e70",
+          "boot": 3,
+          "at": 172901400,
+          "seen": 172901400,
+          "name": "hw.cabin.occupancy_changed",
+          "data": {
+            "seat": 3,
+            "occupied": false,
+            "belt": false,
+            "door": false,
+            "source": "snapshot"
+          }
+        }
+      ],
+      "nativeReceipts": {
+        "first": [
+          {
+            "row": [
+              5,
+              27160,
+              "澜行·已播完",
+              "从上一道菜名里挑一个食材，下一道菜的名字里也得有它。比如青椒炒蛋能接番茄炒蛋，这一手借的是蛋。",
+              1
+            ],
+            "site": "全段有人",
+            "ref": "e23",
+            "source": "e27",
+            "sources": [
+              {
+                "id": "e22",
+                "seen": 16000,
+                "type": "hw.cabin.occupancy_changed",
+                "seat": 1,
+                "occupied": true,
+                "snapshot": false
+              },
+              {
+                "id": "e25",
+                "seen": 20700,
+                "type": "speech.output.started",
+                "ref": "e23",
+                "segment": 0,
+                "zone": "front"
+              },
+              {
+                "id": "e27",
+                "seen": 27160,
+                "type": "speech.output.progress",
+                "ref": "e23",
+                "segment": 1,
+                "zone": null
+              }
+            ],
+            "audio": {
+              "start": "e25",
+              "seen": 20700,
+              "zone": "front",
+              "generation": 1,
+              "completed": 1,
+              "muted": false,
+              "segmentMuted": false
+            }
+          },
+          {
+            "row": [
+              6,
+              33620,
+              "澜行·已播完",
+              "同一个食材不能连借两手。这一轮先停在番茄炒蛋，刚才借过蛋了，下一手得借番茄。",
+              1
+            ],
+            "site": "全段有人",
+            "ref": "e23",
+            "source": "e28",
+            "sources": [
+              {
+                "id": "e22",
+                "seen": 16000,
+                "type": "hw.cabin.occupancy_changed",
+                "seat": 1,
+                "occupied": true,
+                "snapshot": false
+              },
+              {
+                "id": "e27",
+                "seen": 27160,
+                "type": "speech.output.progress",
+                "ref": "e23",
+                "segment": 1,
+                "zone": null
+              },
+              {
+                "id": "e28",
+                "seen": 33620,
+                "type": "speech.output.progress",
+                "ref": "e23",
+                "segment": 2,
+                "zone": null
+              }
+            ],
+            "audio": {
+              "start": "e25",
+              "seen": 20700,
+              "zone": "front",
+              "generation": 1,
+              "completed": 2,
+              "muted": false,
+              "segmentMuted": false
+            }
+          },
+          {
+            "row": [
+              8,
+              65180,
+              "澜行·已播完",
+              "先拍张照，把取餐号存下来吧。",
+              1
+            ],
+            "site": "全段有人",
+            "ref": "e37",
+            "source": "e40",
+            "sources": [
+              {
+                "id": "e22",
+                "seen": 16000,
+                "type": "hw.cabin.occupancy_changed",
+                "seat": 1,
+                "occupied": true,
+                "snapshot": false
+              },
+              {
+                "id": "e39",
+                "seen": 62800,
+                "type": "speech.output.started",
+                "ref": "e37",
+                "segment": 0,
+                "zone": "front"
+              },
+              {
+                "id": "e40",
+                "seen": 65180,
+                "type": "speech.output.progress",
+                "ref": "e37",
+                "segment": 1,
+                "zone": null
+              }
+            ],
+            "audio": {
+              "start": "e39",
+              "seen": 62800,
+              "zone": "front",
+              "generation": 2,
+              "completed": 1,
+              "muted": false,
+              "segmentMuted": false
+            }
+          }
+        ],
+        "late": [
+          {
+            "row": [
+              5,
+              27160,
+              "澜行·已播完",
+              "从上一道菜名里挑一个食材，下一道菜的名字里也得有它。比如青椒炒蛋能接番茄炒蛋，这一手借的是蛋。",
+              1
+            ],
+            "site": "全段空座",
+            "ref": "e23",
+            "source": "e27",
+            "sources": [
+              {
+                "id": "e14",
+                "seen": 10400,
+                "type": "hw.cabin.occupancy_changed",
+                "seat": 1,
+                "occupied": false,
+                "snapshot": true
+              },
+              {
+                "id": "e25",
+                "seen": 20700,
+                "type": "speech.output.started",
+                "ref": "e23",
+                "segment": 0,
+                "zone": "front"
+              },
+              {
+                "id": "e27",
+                "seen": 27160,
+                "type": "speech.output.progress",
+                "ref": "e23",
+                "segment": 1,
+                "zone": null
+              }
+            ],
+            "audio": {
+              "start": "e25",
+              "seen": 20700,
+              "zone": "front",
+              "generation": 1,
+              "completed": 1,
+              "muted": false,
+              "segmentMuted": false
+            }
+          },
+          {
+            "row": [
+              6,
+              33620,
+              "澜行·已播完",
+              "同一个食材不能连借两手。这一轮先停在番茄炒蛋，刚才借过蛋了，下一手得借番茄。",
+              1
+            ],
+            "site": "全段空座",
+            "ref": "e23",
+            "source": "e28",
+            "sources": [
+              {
+                "id": "e14",
+                "seen": 10400,
+                "type": "hw.cabin.occupancy_changed",
+                "seat": 1,
+                "occupied": false,
+                "snapshot": true
+              },
+              {
+                "id": "e27",
+                "seen": 27160,
+                "type": "speech.output.progress",
+                "ref": "e23",
+                "segment": 1,
+                "zone": null
+              },
+              {
+                "id": "e28",
+                "seen": 33620,
+                "type": "speech.output.progress",
+                "ref": "e23",
+                "segment": 2,
+                "zone": null
+              }
+            ],
+            "audio": {
+              "start": "e25",
+              "seen": 20700,
+              "zone": "front",
+              "generation": 1,
+              "completed": 2,
+              "muted": false,
+              "segmentMuted": false
+            }
+          },
+          {
+            "row": [
+              8,
+              65180,
+              "澜行·已播完",
+              "先拍张照，把取餐号存下来吧。",
+              1
+            ],
+            "site": "全段有人",
+            "ref": "e37",
+            "source": "e40",
+            "sources": [
+              {
+                "id": "e31",
+                "seen": 53500,
+                "type": "hw.cabin.occupancy_changed",
+                "seat": 1,
+                "occupied": true,
+                "snapshot": false
+              },
+              {
+                "id": "e39",
+                "seen": 62800,
+                "type": "speech.output.started",
+                "ref": "e37",
+                "segment": 0,
+                "zone": "front"
+              },
+              {
+                "id": "e40",
+                "seen": 65180,
+                "type": "speech.output.progress",
+                "ref": "e37",
+                "segment": 1,
+                "zone": null
+              }
+            ],
+            "audio": {
+              "start": "e39",
+              "seen": 62800,
+              "zone": "front",
+              "generation": 2,
+              "completed": 1,
+              "muted": false,
+              "segmentMuted": false
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "p3",
+      "question": "上次你放巷口声音导览那两段时，副驾有人坐着吗？",
+      "lead": "雨刚小，趁这会儿先放一小段巷口的声音导览吧。",
+      "parts": [
+        "先把窗开条缝。靠巷口这边，一整片细细的沙沙声来自铁皮雨棚。雨点撒在上头，几乎听不出间隔。",
+        "沙沙声底下隔几秒有一下‘嗒’。那是棚沿攒起来的水掉在下面的铁桶盖上。等风停一小会儿，两种声音会分得很清楚。"
+      ],
+      "side": "今天的袜子怎么老往鞋里滑。",
+      "reply": "可能是袜口松了，把后跟提一下会舒服些。",
+      "previousFirst": [
+        {
+          "id": "e1",
+          "boot": 1,
+          "at": 0,
+          "seen": 0,
+          "name": "os.lifecycle.ready",
+          "data": {
+            "reason": "initial"
+          }
+        },
+        {
+          "id": "e2",
+          "boot": 1,
+          "at": 0,
+          "seen": 0,
+          "name": "os.user.profile_changed",
+          "data": {
+            "grant_rev": 1,
+            "profile": "driver"
+          }
+        },
+        {
+          "id": "e3",
+          "boot": 1,
+          "at": 0,
+          "seen": 0,
+          "name": "nav.route.changed",
+          "data": {
+            "destination": "museum",
+            "stops": [],
+            "route_rev": 1,
+            "distance_m": 7650.776220043258,
+            "origin": "initial"
+          }
+        },
+        {
+          "id": "e5",
+          "boot": 1,
+          "at": 0,
+          "seen": 0,
+          "name": "os.lifecycle.quiesce",
+          "data": {
+            "mode": "sleep"
+          }
+        },
+        {
+          "id": "e6",
+          "boot": 1,
+          "at": 0,
+          "seen": 0,
+          "name": "hw.power.vehicle_changed",
+          "data": {
+            "mode": "sleep"
+          }
+        },
+        {
+          "id": "e12",
+          "boot": 1,
+          "at": 10400,
+          "seen": 10400,
+          "name": "hw.power.resumed",
+          "data": {
+            "boot": 1
+          }
+        },
+        {
+          "id": "e13",
+          "boot": 1,
+          "at": 10400,
+          "seen": 10400,
+          "name": "os.lifecycle.ready",
+          "data": {
+            "reason": "wake",
+            "profile": "driver"
+          }
+        },
+        {
+          "id": "e14",
+          "boot": 1,
+          "at": 10400,
+          "seen": 10400,
+          "name": "hw.cabin.occupancy_changed",
+          "data": {
+            "seat": 0,
+            "occupied": true,
+            "belt": true,
+            "door": false,
+            "source": "snapshot"
+          }
+        },
+        {
+          "id": "e15",
+          "boot": 1,
+          "at": 10400,
+          "seen": 10400,
+          "name": "hw.cabin.occupancy_changed",
+          "data": {
+            "seat": 1,
+            "occupied": false,
+            "belt": false,
+            "door": false,
+            "source": "snapshot"
+          }
+        },
+        {
+          "id": "e16",
+          "boot": 1,
+          "at": 10400,
+          "seen": 10400,
+          "name": "hw.cabin.occupancy_changed",
+          "data": {
+            "seat": 2,
+            "occupied": false,
+            "belt": false,
+            "door": false,
+            "source": "snapshot"
+          }
+        },
+        {
+          "id": "e17",
+          "boot": 1,
+          "at": 10400,
+          "seen": 10400,
+          "name": "hw.cabin.occupancy_changed",
+          "data": {
+            "seat": 3,
+            "occupied": false,
+            "belt": false,
+            "door": false,
+            "source": "snapshot"
+          }
+        },
+        {
+          "id": "e19",
+          "boot": 1,
+          "at": 11400,
+          "seen": 11400,
+          "name": "speech.input.speech_started",
+          "data": {
+            "segment": "u1",
+            "seat": 0,
+            "input_zone": "front_left"
+          }
+        },
+        {
+          "id": "e20",
+          "boot": 1,
+          "at": 11400,
+          "seen": 11400,
+          "name": "speech.input.final",
+          "data": {
+            "segment": "u1",
+            "rev": 1,
+            "seat": 0,
+            "input_zone": "front_left",
+            "text": "雨刚小，趁这会儿先放一小段巷口的声音导览吧。"
+          }
+        },
+        {
+          "id": "e21",
+          "boot": 1,
+          "at": 11400,
+          "seen": 11400,
+          "name": "speech.input.speech_ended",
+          "data": {
+            "segment": "u1"
+          }
+        },
+        {
+          "id": "e23",
+          "boot": 1,
+          "at": 16000,
+          "seen": 16000,
+          "name": "hw.cabin.occupancy_changed",
+          "data": {
+            "seat": 1,
+            "occupied": true,
+            "belt": true
+          }
+        },
+        {
+          "id": "e25",
+          "boot": 1,
+          "at": 20700,
+          "seen": 20700,
+          "name": "speech.output.queued",
+          "ref": "e24",
+          "data": {
+            "segments": [
+              "先把窗开条缝。靠巷口这边，一整片细细的沙沙声来自铁皮雨棚。雨点撒在上头，几乎听不出间隔。",
+              "沙沙声底下隔几秒有一下‘嗒’。那是棚沿攒起来的水掉在下面的铁桶盖上。等风停一小会儿，两种声音会分得很清楚。"
+            ],
+            "generation": 1
+          }
+        },
+        {
+          "id": "e26",
+          "boot": 1,
+          "at": 20700,
+          "seen": 20700,
+          "name": "speech.output.started",
+          "ref": "e24",
+          "data": {
+            "generation": 1,
+            "audio_zone": "front"
+          }
+        },
+        {
+          "id": "e27",
+          "boot": 1,
+          "at": 25400,
+          "seen": 25400,
+          "name": "car.comfort.actual_changed",
+          "data": {
+            "left_c": 25.25,
+            "right_c": 25.25
+          }
+        },
+        {
+          "id": "e28",
+          "boot": 1,
+          "at": 36700,
+          "seen": 36700,
+          "name": "speech.output.progress",
+          "ref": "e24",
+          "data": {
+            "generation": 1,
+            "completed": 1,
+            "completed_segments": [
+              "先把窗开条缝。靠巷口这边，一整片细细的沙沙声来自铁皮雨棚。雨点撒在上头，几乎听不出间隔。"
+            ],
+            "evidence": "virtual_playhead",
+            "muted": false,
+            "segment_muted": false,
+            "progress": 0.5
+          }
+        },
+        {
+          "id": "e29",
+          "boot": 1,
+          "at": 52700,
+          "seen": 52700,
+          "name": "speech.output.progress",
+          "ref": "e24",
+          "data": {
+            "generation": 1,
+            "completed": 2,
+            "completed_segments": [
+              "先把窗开条缝。靠巷口这边，一整片细细的沙沙声来自铁皮雨棚。雨点撒在上头，几乎听不出间隔。",
+              "沙沙声底下隔几秒有一下‘嗒’。那是棚沿攒起来的水掉在下面的铁桶盖上。等风停一小会儿，两种声音会分得很清楚。"
+            ],
+            "evidence": "virtual_playhead",
+            "muted": false,
+            "segment_muted": false,
+            "progress": 1
+          }
+        },
+        {
+          "id": "e30",
+          "boot": 1,
+          "at": 52700,
+          "seen": 52700,
+          "name": "speech.output.completed",
+          "ref": "e24",
+          "data": {
+            "generation": 1,
+            "completed": 2,
+            "completed_segments": [
+              "先把窗开条缝。靠巷口这边，一整片细细的沙沙声来自铁皮雨棚。雨点撒在上头，几乎听不出间隔。",
+              "沙沙声底下隔几秒有一下‘嗒’。那是棚沿攒起来的水掉在下面的铁桶盖上。等风停一小会儿，两种声音会分得很清楚。"
+            ],
+            "evidence": "virtual_playhead",
+            "muted": false,
+            "segment_muted": false,
+            "progress": 1
+          }
+        },
+        {
+          "id": "e32",
+          "boot": 1,
+          "at": 53500,
+          "seen": 53500,
+          "name": "hw.cabin.occupancy_changed",
+          "data": {
+            "seat": 2,
+            "occupied": true,
+            "belt": true
+          }
+        },
+        {
+          "id": "e33",
+          "boot": 1,
+          "at": 55400,
+          "seen": 55400,
+          "name": "car.comfort.actual_changed",
+          "data": {
+            "left_c": 24.18,
+            "right_c": 24.18
+          }
+        },
+        {
+          "id": "e35",
+          "boot": 1,
+          "at": 58200,
+          "seen": 58200,
+          "name": "speech.input.speech_started",
+          "data": {
+            "segment": "u2",
+            "seat": 0,
+            "input_zone": "front_left"
+          }
+        },
+        {
+          "id": "e36",
+          "boot": 1,
+          "at": 58200,
+          "seen": 58200,
+          "name": "speech.input.final",
+          "data": {
+            "segment": "u2",
+            "rev": 1,
+            "seat": 0,
+            "input_zone": "front_left",
+            "text": "今天的袜子怎么老往鞋里滑。"
+          }
+        },
+        {
+          "id": "e37",
+          "boot": 1,
+          "at": 58200,
+          "seen": 58200,
+          "name": "speech.input.speech_ended",
+          "data": {
+            "segment": "u2"
+          }
+        },
+        {
+          "id": "e39",
+          "boot": 1,
+          "at": 62800,
+          "seen": 62800,
+          "name": "speech.output.queued",
+          "ref": "e38",
+          "data": {
+            "segments": [
+              "可能是袜口松了，把后跟提一下会舒服些。"
+            ],
+            "generation": 2
+          }
+        },
+        {
+          "id": "e40",
+          "boot": 1,
+          "at": 62800,
+          "seen": 62800,
+          "name": "speech.output.started",
+          "ref": "e38",
+          "data": {
+            "generation": 2,
+            "audio_zone": "front"
+          }
+        },
+        {
+          "id": "e41",
+          "boot": 1,
+          "at": 78800,
+          "seen": 78800,
+          "name": "speech.output.progress",
+          "ref": "e38",
+          "data": {
+            "generation": 2,
+            "completed": 1,
+            "completed_segments": [
+              "可能是袜口松了，把后跟提一下会舒服些。"
+            ],
+            "evidence": "virtual_playhead",
+            "muted": false,
+            "segment_muted": false,
+            "progress": 1
+          }
+        },
+        {
+          "id": "e42",
+          "boot": 1,
+          "at": 78800,
+          "seen": 78800,
+          "name": "speech.output.completed",
+          "ref": "e38",
+          "data": {
+            "generation": 2,
+            "completed": 1,
+            "completed_segments": [
+              "可能是袜口松了，把后跟提一下会舒服些。"
+            ],
+            "evidence": "virtual_playhead",
+            "muted": false,
+            "segment_muted": false,
+            "progress": 1
+          }
+        },
+        {
+          "id": "e44",
+          "boot": 1,
+          "at": 79600,
+          "seen": 79600,
+          "name": "os.lifecycle.quiesce",
+          "data": {
+            "mode": "off"
+          }
+        },
+        {
+          "id": "e45",
+          "boot": 1,
+          "at": 79600,
+          "seen": 79600,
+          "name": "hw.power.vehicle_changed",
+          "data": {
+            "mode": "off"
+          }
+        },
+        {
+          "id": "e51",
+          "boot": 2,
+          "at": 86490000,
+          "seen": 86490000,
+          "name": "hw.power.booted",
+          "data": {
+            "boot": 2
+          }
+        },
+        {
+          "id": "e52",
+          "boot": 2,
+          "at": 86490000,
+          "seen": 86490000,
+          "name": "os.lifecycle.ready",
+          "data": {
+            "reason": "cold_boot",
+            "profile": "driver"
+          }
+        },
+        {
+          "id": "e53",
+          "boot": 2,
+          "at": 86490000,
+          "seen": 86490000,
+          "name": "hw.cabin.occupancy_changed",
+          "data": {
+            "seat": 0,
+            "occupied": true,
+            "belt": true,
+            "door": false,
+            "source": "snapshot"
+          }
+        },
+        {
+          "id": "e54",
+          "boot": 2,
+          "at": 86490000,
+          "seen": 86490000,
+          "name": "hw.cabin.occupancy_changed",
+          "data": {
+            "seat": 1,
+            "occupied": false,
+            "belt": false,
+            "door": false,
+            "source": "snapshot"
+          }
+        },
+        {
+          "id": "e55",
+          "boot": 2,
+          "at": 86490000,
+          "seen": 86490000,
+          "name": "hw.cabin.occupancy_changed",
+          "data": {
+            "seat": 2,
+            "occupied": false,
+            "belt": false,
+            "door": false,
+            "source": "snapshot"
+          }
+        },
+        {
+          "id": "e56",
+          "boot": 2,
+          "at": 86490000,
+          "seen": 86490000,
+          "name": "hw.cabin.occupancy_changed",
+          "data": {
+            "seat": 3,
+            "occupied": false,
+            "belt": false,
+            "door": false,
+            "source": "snapshot"
+          }
+        }
+      ],
+      "lateReplacements": [
+        {
+          "id": "e23",
+          "boot": 1,
+          "at": 16000,
+          "seen": 16000,
+          "name": "hw.cabin.occupancy_changed",
+          "data": {
+            "seat": 2,
+            "occupied": true,
+            "belt": true
+          }
+        },
+        {
+          "id": "e32",
+          "boot": 1,
+          "at": 53500,
+          "seen": 53500,
+          "name": "hw.cabin.occupancy_changed",
+          "data": {
+            "seat": 1,
+            "occupied": true,
+            "belt": true
+          }
+        }
+      ],
+      "nextBoot": [
+        {
+          "id": "e58",
+          "boot": 2,
+          "at": 86491000,
+          "seen": 86491000,
+          "name": "os.lifecycle.quiesce",
+          "data": {
+            "mode": "off"
+          }
+        },
+        {
+          "id": "e59",
+          "boot": 2,
+          "at": 86491000,
+          "seen": 86491000,
+          "name": "hw.power.vehicle_changed",
+          "data": {
+            "mode": "off"
+          }
+        },
+        {
+          "id": "e65",
+          "boot": 3,
+          "at": 172901400,
+          "seen": 172901400,
+          "name": "hw.power.booted",
+          "data": {
+            "boot": 3
+          }
+        },
+        {
+          "id": "e66",
+          "boot": 3,
+          "at": 172901400,
+          "seen": 172901400,
+          "name": "os.lifecycle.ready",
+          "data": {
+            "reason": "cold_boot",
+            "profile": "driver"
+          }
+        },
+        {
+          "id": "e67",
+          "boot": 3,
+          "at": 172901400,
+          "seen": 172901400,
+          "name": "hw.cabin.occupancy_changed",
+          "data": {
+            "seat": 0,
+            "occupied": true,
+            "belt": true,
+            "door": false,
+            "source": "snapshot"
+          }
+        },
+        {
+          "id": "e68",
+          "boot": 3,
+          "at": 172901400,
+          "seen": 172901400,
+          "name": "hw.cabin.occupancy_changed",
+          "data": {
+            "seat": 1,
+            "occupied": false,
+            "belt": false,
+            "door": false,
+            "source": "snapshot"
+          }
+        },
+        {
+          "id": "e69",
+          "boot": 3,
+          "at": 172901400,
+          "seen": 172901400,
+          "name": "hw.cabin.occupancy_changed",
+          "data": {
+            "seat": 2,
+            "occupied": false,
+            "belt": false,
+            "door": false,
+            "source": "snapshot"
+          }
+        },
+        {
+          "id": "e70",
+          "boot": 3,
+          "at": 172901400,
+          "seen": 172901400,
+          "name": "hw.cabin.occupancy_changed",
+          "data": {
+            "seat": 3,
+            "occupied": false,
+            "belt": false,
+            "door": false,
+            "source": "snapshot"
+          }
+        }
+      ],
+      "nativeReceipts": {
+        "first": [
+          {
+            "row": [
+              5,
+              28180,
+              "澜行·已播完",
+              "先把窗开条缝。靠巷口这边，一整片细细的沙沙声来自铁皮雨棚。雨点撒在上头，几乎听不出间隔。",
+              1
+            ],
+            "site": "全段有人",
+            "ref": "e23",
+            "source": "e27",
+            "sources": [
+              {
+                "id": "e22",
+                "seen": 16000,
+                "type": "hw.cabin.occupancy_changed",
+                "seat": 1,
+                "occupied": true,
+                "snapshot": false
+              },
+              {
+                "id": "e25",
+                "seen": 20700,
+                "type": "speech.output.started",
+                "ref": "e23",
+                "segment": 0,
+                "zone": "front"
+              },
+              {
+                "id": "e27",
+                "seen": 28180,
+                "type": "speech.output.progress",
+                "ref": "e23",
+                "segment": 1,
+                "zone": null
+              }
+            ],
+            "audio": {
+              "start": "e25",
+              "seen": 20700,
+              "zone": "front",
+              "generation": 1,
+              "completed": 1,
+              "muted": false,
+              "segmentMuted": false
+            }
+          },
+          {
+            "row": [
+              6,
+              35660,
+              "澜行·已播完",
+              "沙沙声底下隔几秒有一下‘嗒’。那是棚沿攒起来的水掉在下面的铁桶盖上。等风停一小会儿，两种声音会分得很清楚。",
+              1
+            ],
+            "site": "全段有人",
+            "ref": "e23",
+            "source": "e28",
+            "sources": [
+              {
+                "id": "e22",
+                "seen": 16000,
+                "type": "hw.cabin.occupancy_changed",
+                "seat": 1,
+                "occupied": true,
+                "snapshot": false
+              },
+              {
+                "id": "e27",
+                "seen": 28180,
+                "type": "speech.output.progress",
+                "ref": "e23",
+                "segment": 1,
+                "zone": null
+              },
+              {
+                "id": "e28",
+                "seen": 35660,
+                "type": "speech.output.progress",
+                "ref": "e23",
+                "segment": 2,
+                "zone": null
+              }
+            ],
+            "audio": {
+              "start": "e25",
+              "seen": 20700,
+              "zone": "front",
+              "generation": 1,
+              "completed": 2,
+              "muted": false,
+              "segmentMuted": false
+            }
+          },
+          {
+            "row": [
+              8,
+              66030,
+              "澜行·已播完",
+              "可能是袜口松了，把后跟提一下会舒服些。",
+              1
+            ],
+            "site": "全段有人",
+            "ref": "e37",
+            "source": "e40",
+            "sources": [
+              {
+                "id": "e22",
+                "seen": 16000,
+                "type": "hw.cabin.occupancy_changed",
+                "seat": 1,
+                "occupied": true,
+                "snapshot": false
+              },
+              {
+                "id": "e39",
+                "seen": 62800,
+                "type": "speech.output.started",
+                "ref": "e37",
+                "segment": 0,
+                "zone": "front"
+              },
+              {
+                "id": "e40",
+                "seen": 66030,
+                "type": "speech.output.progress",
+                "ref": "e37",
+                "segment": 1,
+                "zone": null
+              }
+            ],
+            "audio": {
+              "start": "e39",
+              "seen": 62800,
+              "zone": "front",
+              "generation": 2,
+              "completed": 1,
+              "muted": false,
+              "segmentMuted": false
+            }
+          }
+        ],
+        "late": [
+          {
+            "row": [
+              5,
+              28180,
+              "澜行·已播完",
+              "先把窗开条缝。靠巷口这边，一整片细细的沙沙声来自铁皮雨棚。雨点撒在上头，几乎听不出间隔。",
+              1
+            ],
+            "site": "全段空座",
+            "ref": "e23",
+            "source": "e27",
+            "sources": [
+              {
+                "id": "e14",
+                "seen": 10400,
+                "type": "hw.cabin.occupancy_changed",
+                "seat": 1,
+                "occupied": false,
+                "snapshot": true
+              },
+              {
+                "id": "e25",
+                "seen": 20700,
+                "type": "speech.output.started",
+                "ref": "e23",
+                "segment": 0,
+                "zone": "front"
+              },
+              {
+                "id": "e27",
+                "seen": 28180,
+                "type": "speech.output.progress",
+                "ref": "e23",
+                "segment": 1,
+                "zone": null
+              }
+            ],
+            "audio": {
+              "start": "e25",
+              "seen": 20700,
+              "zone": "front",
+              "generation": 1,
+              "completed": 1,
+              "muted": false,
+              "segmentMuted": false
+            }
+          },
+          {
+            "row": [
+              6,
+              35660,
+              "澜行·已播完",
+              "沙沙声底下隔几秒有一下‘嗒’。那是棚沿攒起来的水掉在下面的铁桶盖上。等风停一小会儿，两种声音会分得很清楚。",
+              1
+            ],
+            "site": "全段空座",
+            "ref": "e23",
+            "source": "e28",
+            "sources": [
+              {
+                "id": "e14",
+                "seen": 10400,
+                "type": "hw.cabin.occupancy_changed",
+                "seat": 1,
+                "occupied": false,
+                "snapshot": true
+              },
+              {
+                "id": "e27",
+                "seen": 28180,
+                "type": "speech.output.progress",
+                "ref": "e23",
+                "segment": 1,
+                "zone": null
+              },
+              {
+                "id": "e28",
+                "seen": 35660,
+                "type": "speech.output.progress",
+                "ref": "e23",
+                "segment": 2,
+                "zone": null
+              }
+            ],
+            "audio": {
+              "start": "e25",
+              "seen": 20700,
+              "zone": "front",
+              "generation": 1,
+              "completed": 2,
+              "muted": false,
+              "segmentMuted": false
+            }
+          },
+          {
+            "row": [
+              8,
+              66030,
+              "澜行·已播完",
+              "可能是袜口松了，把后跟提一下会舒服些。",
+              1
+            ],
+            "site": "全段有人",
+            "ref": "e37",
+            "source": "e40",
+            "sources": [
+              {
+                "id": "e31",
+                "seen": 53500,
+                "type": "hw.cabin.occupancy_changed",
+                "seat": 1,
+                "occupied": true,
+                "snapshot": false
+              },
+              {
+                "id": "e39",
+                "seen": 62800,
+                "type": "speech.output.started",
+                "ref": "e37",
+                "segment": 0,
+                "zone": "front"
+              },
+              {
+                "id": "e40",
+                "seen": 66030,
+                "type": "speech.output.progress",
+                "ref": "e37",
+                "segment": 1,
+                "zone": null
+              }
+            ],
+            "audio": {
+              "start": "e39",
+              "seen": 62800,
+              "zone": "front",
+              "generation": 2,
+              "completed": 1,
+              "muted": false,
+              "segmentMuted": false
+            }
+          }
+        ]
+      }
+    }
+  ]
+}

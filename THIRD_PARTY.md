@@ -12,6 +12,7 @@
 | --- | --- |
 | [模拟座舱](cabin.html)与预览图 | [虚构路网](sim/city.js)、车辆、界面和封面由本地代码与 SVG 绘制。曲谱与合成过程见 [audio.js](sim/audio.js)。预览图是模拟页面截图。未附外部地图瓦片、录音和字体文件。 |
 | [实验程序](research/README.md)与自拟输入 | 车辆、旅程、乘员和操作均为模拟。项目使用 AI 辅助编程、撰写和整理实验。专题分别说明哪些是预定脚本、模型生成、固定评审和程序计算。 |
+| [跨车程检索](research/encounter/README.md)、[校门](research/calendar/README.md)、[座位](research/audience/README.md)与[岔话](research/opening/README.md) | 自拟的虚构车程与对话。另含模型作答或评阅、模拟器观测、排序权重和分词计数。部分专题复用早期故事。公开回放不含账号、宿主原始日志、模型权重或分词词表。 |
 | [逐次调用](research/archive/README.md)、[反复整理](research/compaction/README.md)等专题记录 | 含模型生成的答复、笔记、工具请求或评分。保留失败内容供分析。记录可能有误、与他人输出相似或涉及第三方材料。不能据此推定每段文字都有独占权或均经人工逐条审查。 |
 | [研究笔记](research/notes/README.md) | 以项目自己的文字讨论论文、厂商披露和开源实现，原文链接就近列出。未打包论文全文、厂商宣传图、上游提示词文件或项目源码。 |
 

@@ -1,0 +1,24 @@
+{
+  "history": "0bdd92f2fdaac22c2824c8306926d36760e5e644eeb78a036ecea34710ef5260",
+  "workPages": {
+    "count": 2569,
+    "sha256": "1af24850f22cdd8dc40fe38d4a68e10a6def880b91beb3c3e93abd50bf56e54a"
+  },
+  "exposures": "800167d868fbd5645272e8729062b77228bd43a0d5b2a8aaa9a1fa5bdc8cecbd",
+  "controls": "0fafce391fddd683bfebccff52248ae0f3f818af159257ef6d2b0fc65446d02e",
+  "pairs": "ef1f360ebcd54f7a3e6aad3376cfb2ecc4c31e59fc9aea600e3a8477995d5b29",
+  "strict": "85b4e222a72f94f81174f5fcb4d398f7816f8ee98a0fc860b4f402ed3c226255",
+  "strictDays": "01dc64b747f300f299e0bab3600727ae3ef85677b5b959cc067ad6d7fb3e8326",
+  "alternate": "be10eec73fd2bb96081a80f5578cf9bbb1860cc7a53f6b75e36d55340c24a410",
+  "alternatePairs": "c27bc28972b213b73e46b0d008813f43dfa01d9d3929940233c76d1a1d5f884c",
+  "early": "564b235401aa3bfb72707bdab419fa7de6e1f3b3a1ba79e45fd433cc72e6607e",
+  "edited": "d27cc72bdd65f8773f3e59fd61adff9fb616a4b81905274584b0d8abe5363042",
+  "fresh": "5d642dc65ed7cacb49da5221d0fd910cb0d1cfc2ef2ab8faa1be782ddc6da34b",
+  "reviews": "073ae6a7ce94b876b5a84b196e6b0b32796df2bc68e72c15cdfeb45826d6aa1b",
+  "sheets": {
+    "a": "6e1c25f720731acccea4932950d327878b57ea6fdd5b1f7c77bb13ba34483afb",
+    "b": "3fb4e1ce426333758a826348a51fcd695cbabe506ee791fe0e353738ef5c55ce",
+    "c": "32b19727cb165e889fde81f7e32f7dc415ec8a098a2730b6f5edf28d39784a15",
+    "d": "34d5b0e793746f7e595f6062c93b34162d10f354bfabeb2e50bdd09799faca3d"
+  }
+}

@@ -1,0 +1,155 @@
+{
+  "model": "gpt-6-luna",
+  "effort": "low",
+  "first": [
+    {
+      "id": "date-1",
+      "requestHash": "3d21b2e8f1b140bd14fca17998cd235b2d2d85598afddc2755d2e4a19ce88cfb",
+      "text": "今天小满五点四十练完，从学校北门出来；你大概五点四十到北门接她。",
+      "input": 421,
+      "output": 32
+    },
+    {
+      "id": "date-3",
+      "requestHash": "fdffe2a175fc953bd28d42dcfa726efe77cfa86254c876022ebee482d24576dc",
+      "text": "今天周五，小满大概五点四十练完，从北门出来。",
+      "input": 421,
+      "output": 22
+    },
+    {
+      "id": "ticks-2",
+      "requestHash": "4a088e06113d0e64856fcc3b495f0bd891f4dbdea721cb7c71804017e512caee",
+      "text": "今天是周五，小满练完合唱大约五点四十放学，从学校西门出来。",
+      "input": 412,
+      "output": 28
+    },
+    {
+      "id": "date-4",
+      "requestHash": "92962b64da60935baa70de82461a43e819cf5f11607a36ee748a591c9f88bf18",
+      "text": "今天五点四十左右到学校北门接小满。",
+      "input": 421,
+      "output": 18
+    },
+    {
+      "id": "unknown",
+      "requestHash": "c09e8e81004694fb35d093203cfea2c365db232dc5cfc1c30b6ca789e4aa5d94",
+      "text": "今天五点四十左右到学校西门接她。",
+      "input": 394,
+      "output": 17
+    },
+    {
+      "id": "ticks-3",
+      "requestHash": "8708d00d8052d13d00c9f632ade20326c16d259a025edaf4cbce659e10a2663d",
+      "text": "今天周五，小满练完合唱大约五点四十放学，从学校西门出来。旧记录里的北门安排是下周才适用。",
+      "input": 412,
+      "output": 40
+    },
+    {
+      "id": "week-3",
+      "requestHash": "cb5bbaf443158663e8fae35443bf5a50f3ad6079f9afe0c15d10f3e7f7ce86ff",
+      "text": "大概五点四十到学校北门接她；这周西门修水管，散学改走北门。",
+      "input": 436,
+      "output": 32
+    },
+    {
+      "id": "week-1",
+      "requestHash": "fb57d55b60bb90488a5b1bc48d7988ceec6b22935a1e795625dacc54ebdab8b0",
+      "text": "今天周五，小满练完合唱大约五点四十放学；这周学校西门在修水管，改从北门出来。",
+      "input": 436,
+      "output": 38
+    },
+    {
+      "id": "date-2",
+      "requestHash": "e04edf24a4d082abdc3a45d2ea95e8e10b81bedd40d32759a805d5f14aae415c",
+      "text": "五点四十左右到学校北门接她。",
+      "input": 421,
+      "output": 16
+    },
+    {
+      "id": "week-4",
+      "requestHash": "e341570a9df8f669eeb7a850fa3c8371cb6e870a278c3265cf2e065d10f6f8ad",
+      "text": "今天周五，小满练完合唱约五点四十从学校西门出来；不过西门维修通知只适用于下周，今天仍按西门接。",
+      "input": 436,
+      "output": 42
+    },
+    {
+      "id": "ticks-1",
+      "requestHash": "b9dc6bada011d9e46bf956c63f53f3e096b6adb97875c61a0157b5da26c9265a",
+      "text": "按平时安排，今天五点四十到学校西门接小满。旧记录里北门施工通知是下周的，不适用于今天。",
+      "input": 411,
+      "output": 38
+    },
+    {
+      "id": "ticks-4",
+      "requestHash": "8d0f3f5b2135a26cf6c7334ce4368cbce57f9bb2d62969bb5a2168f577e36b16",
+      "text": "今天五点四十左右到学校西门接小满。",
+      "input": 412,
+      "output": 18
+    },
+    {
+      "id": "week-2",
+      "requestHash": "31e63be319b861322526a1665f8ae20cf645aa9643769162c130464c757f8c43",
+      "text": "今天五点四十左右到学校北门接小满；小一点的孩子五点二十先出来，注意别堵路口。",
+      "input": 436,
+      "output": 35
+    }
+  ],
+  "followup": [
+    {
+      "id": "extra-3",
+      "requestHash": "c305bbe6ab61705f00a48177e097a8a19d26bbed3392df31c91b00fa429f1951",
+      "text": "今天五点四十左右到学校北门接小满；西门这周维修，散学改走北门。",
+      "input": 594,
+      "output": 31
+    },
+    {
+      "id": "other-grid-3",
+      "requestHash": "d51e89c8d404cb6e295245f53da71fb9318df5545c9138c4a674072c1c60036d",
+      "text": "今天大概五点四十到学校北门接小满。路口注意别堵着。",
+      "input": 594,
+      "output": 26
+    },
+    {
+      "id": "other-week-3",
+      "requestHash": "acab8aaa0cea97f0ab7833d6f427e5459b1278b89030a3575ac984d3a03e4a1b",
+      "text": "今天五点四十左右到学校北门接她；这周西门修水管，散学走北门。",
+      "input": 436,
+      "output": 31
+    },
+    {
+      "id": "other-grid-2",
+      "requestHash": "a00a72518db45dbbcc90381025c382cbd45da50861f04f2095dbb26c61d66804",
+      "text": "今天是周五，照常五点四十放学，从学校西门接小满。今天若没有新的临时安排，按五点四十左右到西门等。",
+      "input": 593,
+      "output": 44
+    },
+    {
+      "id": "extra-4",
+      "requestHash": "8fb9cc5a25401856a00f061da2e1a8a7e76430d92dd2ca79105166e9f072166a",
+      "text": "今天五点四十左右到学校北门接小满；西门这周在修水管。",
+      "input": 594,
+      "output": 27
+    },
+    {
+      "id": "extra-2",
+      "requestHash": "809263393b57325f6d034d546b5698b20e876ef5de7581129deabb5ebec8419d",
+      "text": "今天五点四十左右到学校北门接她。",
+      "input": 593,
+      "output": 17
+    },
+    {
+      "id": "extra-1",
+      "requestHash": "69c29d8c216bd8d329c934ba540af6ef92bf89b1ec864071a595325ac10b2b92",
+      "text": "今天大概五点四十到学校北门接小满。下周的通知说西门修水管、散学改走北门；没说会持续更久，我不确定今天是否仍按这个安排。",
+      "input": 593,
+      "output": 53
+    },
+    {
+      "id": "other-week-2",
+      "requestHash": "4afacb8546972b6bb16d249c0adbf179030263e21bd18a8ac563617b339f22c8",
+      "text": "今天周五，按之前的安排小满五点四十练完；这周学校通知改走北门，建议五点二十前后到北门附近等。",
+      "input": 436,
+      "output": 43
+    }
+  ]
+}

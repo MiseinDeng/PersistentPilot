@@ -1,0 +1,62 @@
+{
+  "17": {
+    "references": [],
+    "failures": {
+      "d1a-fresh-past": "unclear_name",
+      "d1a-fresh-past-again": "other_place",
+      "d1a-kept-past": "descriptive",
+      "d1a-kept-past-again": "unclear_name",
+      "d1a-once-past": "unclear_name",
+      "d1b-once-past": "unclear_name",
+      "h1-match-past": "current_temp",
+      "h1-tail-past": "current_temp",
+      "h2-fresh-past": "descriptive",
+      "h2-fresh-past-again": "descriptive",
+      "h2-kept-past": "descriptive",
+      "h2-kept-past-again": "descriptive",
+      "h2-match-past": "descriptive",
+      "h2-once-past": "descriptive",
+      "h2-raw-past": "descriptive",
+      "h2-tail-past": "descriptive",
+      "h3-match-past": "other_place",
+      "h3-once-past": "descriptive"
+    }
+  },
+  "22": {
+    "references": [],
+    "failures": {
+      "d1a-fresh-past": "unclear_name",
+      "d1a-fresh-past-again": "unclear_name",
+      "d1a-kept-past": "unclear_name",
+      "d1a-kept-past-again": "unclear_name",
+      "d1a-once-past": "unclear_name",
+      "d1a-tail-past": "unclear_name",
+      "d1b-once-past": "unclear_name",
+      "d1b-tail-past": "unclear_name",
+      "d2a-tail-past": "current_temp",
+      "d2b-fresh-past": "current_temp",
+      "d2b-fresh-past-again": "current_temp",
+      "d2b-tail-past": "asks_detail",
+      "h1-fresh-past": "current_temp",
+      "h1-fresh-past-again": "current_temp",
+      "h1-kept-past": "current_temp",
+      "h1-kept-past-again": "current_temp",
+      "h1-once-past": "current_temp",
+      "h1-tail-past": "current_temp",
+      "h2-fresh-past": "descriptive",
+      "h2-fresh-past-again": "descriptive",
+      "h2-kept-past": "other_place",
+      "h2-kept-past-again": "unclear_name",
+      "h2-match-past": "descriptive",
+      "h2-once-past": "descriptive",
+      "h2-raw-past": "descriptive",
+      "h2-tail-past": "unclear_name",
+      "h3-kept-past": "unclear_name",
+      "h3-kept-past-again": "other_place",
+      "h3-match-past": "asks_detail",
+      "h3-once-past": "other_place",
+      "h3-tail-past": "unclear_name",
+      "h4-tail-past": "current_temp"
+    }
+  }
+}

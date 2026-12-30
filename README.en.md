@@ -28,6 +28,19 @@ One assistant searched its history and found only its own earlier mistake. [Foll
 
 > The project author shaped the research questions and design choices. AI tools assisted with code, experiments and drafting. The records include model-generated answers and evaluations. All driving scenarios are fictional.
 
+## Does the old instruction still apply?
+
+A child usually leaves choir at 5:40 through the west gate. The driver later mentions that repairs will move pickup to the north gate “next week.” Today is Friday, March 13. If the news was current when the driver mentioned it on March 3, use the north gate. If they mentioned it on March 10, use the west gate.
+
+In [two simulated histories](research/calendar/README.md), the archive retained the event clock. The retrieval experiment passed along turn numbers, trip numbers and both sides of the dialogue. Both sources were present, yet the two histories now looked identical. We are exploring whether background work can help track **when an interpretation applies**, retain its sources and withdraw it when circumstances change. [Design and proposed tests](research/notes/validity.md)
+
+An earlier experiment gave a model [93 opportunities to link old and new remarks](research/encounter/README.md) after parking. Both marked sources reached the front end for 19 of 24 questions under the original parser. Accepting two more output formats after inspecting the responses brought this to 22. A lexical method using the same model-selected trips covered the very same 22 questions. This measures source coverage. [21 recorded replies](research/calendar/README.md) separately examine how the assistant used the school notice.
+
+```sh
+node research/calendar/replay.cjs --pair
+node research/encounter/replay.cjs --case jin2
+```
+
 ## Reproduce a model error
 
 In a simulated drive, the driver asked the assistant to turn off a rear reading light and adjust the passenger's temperature, each on a different cue. The driver later cancelled the first request. The assistant marked the temperature change as cancelled and copied that mistake into the next handoff. Try the two cues separately. The light goes off when it should stay on, and the temperature never changes.
@@ -64,6 +77,8 @@ The first command replays model decisions about music the driver never mentioned
 | After repeated handoffs, was a detail changed, omitted or hard to find again? | [Repeated compaction](research/compaction/README.md) |
 | Can a new clue bring back an earlier detail that seemed irrelevant? | [Reviewing past evidence](research/posterior/README.md) |
 | What does the assistant already know before it can look anything up? | [Prepared context](research/awareness/README.md) |
+| Does the background worker need its own persistent session? | [Thread retention](research/carry/README.md) · [Division of work](research/duty/README.md) |
+| Did a correct answer have supporting evidence? | [Passenger presence](research/audience/README.md) · [Ranking after an interruption](research/opening/README.md) |
 | Does preparing a handoff at 70% leave enough room? Do shorter updates cut latency? | [Handoff boundaries](research/buffer/README.md) · [Prefix reuse](research/prefix/README.md) |
 | How much window space do tool responses take up? | [Capacity estimates](research/capacity/README.md) |
 

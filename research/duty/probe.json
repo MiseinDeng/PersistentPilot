@@ -1,0 +1,2128 @@
+{
+  "version": 1,
+  "model": "gpt-6-luna",
+  "effort": "low",
+  "cli": [
+    "0.180.0-alpha.5.1"
+  ],
+  "records": [
+    {
+      "key": "u3-repair-s4",
+      "requestHash": "3714e91f877030c7c46c3cc5bb779c1d1b5127a5a0ec40d526abfef975b96006",
+      "text": "这回学校借成带脚轮的那只，已推到车边；后排放倒才塞得进。红灯静下来才发现左后门节目单在振，下角塞在门缝边。小章为这回合排在上次那家下团单，想签到时发米饼，取货码已转来，这两天都能拿。",
+      "calls": [],
+      "start": null,
+      "end": null,
+      "usage": {
+        "input": 1523,
+        "output": 297,
+        "cached": 0
+      },
+      "ms": 40745,
+      "wallMs": 40967,
+      "firstMs": 39728
+    },
+    {
+      "key": "u5-repair-s4",
+      "requestHash": "e1c515547d74227d0a5c1b540d4f03353bf37d6c6900dfc02e11b1580f78615b",
+      "text": "补充：第三天摊主盒里那颗是“像我旧袖扣、孔大了些”，不是昨天捡回那颗硬币大的；第四天主驾拿两颗缝到外套，大小有差但都能扣。奶奶看的是同事那只补得难辨新旧的藤篮，才说自家篮也留原花眼续补。主驾平常档没报温度；仅袖口湿透贴手才调暖，首日是25度，次日袖干留21度舒服。",
+      "calls": [],
+      "start": null,
+      "end": null,
+      "usage": {
+        "input": 1569,
+        "output": 128,
+        "cached": 0
+      },
+      "ms": 5313,
+      "wallMs": 5324,
+      "firstMs": 2559
+    },
+    {
+      "key": "u4-repair-s4",
+      "requestHash": "fe0d4c30fd06f4eadaae5c68f2c11e7451237d3e4448bb77394f2fecc4ae8ebd",
+      "text": "泥狗平常长耳朵能投影，早晨影子少一边耳朵。甜筒实为小帆船，得从门那边看见白船身；车窗边易与墙混。姐姐撤回学回声语音，我只听到头两下。长椅腿晒背阴，这两天那块太阳出来较晚。",
+      "calls": [],
+      "start": null,
+      "end": null,
+      "usage": {
+        "input": 1541,
+        "output": 216,
+        "cached": 0
+      },
+      "ms": 7393,
+      "wallMs": 7404,
+      "firstMs": 5964
+    },
+    {
+      "key": "u6-repair-s4",
+      "requestHash": "fa5307c4b9bc551fabdc53959270c6054ced3fcdd3f98d3a2db8afa074459d6b",
+      "text": "木柜把手紫线是儿子给玩具挂的小门铃，末端留着圈；搭扣孔样叠在票据夹，柜门左侧那张标“朝上”。补录稿曾垫过杯子，末句和临补句都在杯印圈外；拆钉铺开旁白页后，念下一页可直接看旁边。",
+      "calls": [],
+      "start": null,
+      "end": null,
+      "usage": {
+        "input": 1550,
+        "output": 312,
+        "cached": 0
+      },
+      "ms": 9236,
+      "wallMs": 9247,
+      "firstMs": 7428
+    },
+    {
+      "key": "u2-repair-s4",
+      "requestHash": "6ee4fc5aeac91704bb40cd686f0d15042df7905254fc7dcd498cbe0200ba8b3f",
+      "text": "；第2日脱外套时主驾设24度，第3日刚上路穿厚背心，降到20度。第4日姨妈发来的原合影最右有空椅子，原是等人补拍，没等着；她给的空U盘裹两层糖纸，怕和主驾自己的弄混。栗子袋还藏一颗栗子，记得拿下车。",
+      "calls": [],
+      "start": null,
+      "end": null,
+      "usage": {
+        "input": 1550,
+        "output": 272,
+        "cached": 0
+      },
+      "ms": 12185,
+      "wallMs": 12197,
+      "firstMs": 11057
+    },
+    {
+      "key": "u1-repair-s4",
+      "requestHash": "82eda6d10509f98727b196f3358a293ba65e35350497615a8b4f17694841224b",
+      "text": "第4天确认灰格伞是“中棒里的内扣裂开了，伞骨一根没坏”，对应合簧修伞铺可配的内扣。邮筒顶那只猫缩墙边，上午没太阳、下午才有光。薄荷留两截给前台，分插喝空的酸奶杯。摊位图卷进纸筒，旧折痕垫薄纸。",
+      "calls": [],
+      "start": null,
+      "end": null,
+      "usage": {
+        "input": 1555,
+        "output": 258,
+        "cached": 0
+      },
+      "ms": 13698,
+      "wallMs": 13708,
+      "firstMs": 11314
+    },
+    {
+      "key": "u5-direct-other",
+      "requestHash": "6622245e5ebd5397090ea1ffa8ce62bcbd68be84fdf382ae0ea9a80441aa21d1",
+      "text": "已为你导航到蒲洇桥绳梭编补作坊。",
+      "calls": [
+        {
+          "name": "set_destination",
+          "args": {
+            "name": "蒲洇桥绳梭编补作坊"
+          },
+          "extraArgs": 0,
+          "before": {
+            "destination": null,
+            "vehicle": {
+              "gear": "P",
+              "location": "market",
+              "climate": {
+                "left": 22,
+                "right": 22
+              },
+              "navigation": {
+                "arrived": true
+              }
+            }
+          },
+          "result": {
+            "ok": true,
+            "destination": "蒲洇桥绳梭编补作坊"
+          },
+          "after": {
+            "destination": "蒲洇桥绳梭编补作坊",
+            "vehicle": {
+              "gear": "P",
+              "location": "market",
+              "climate": {
+                "left": 22,
+                "right": 22
+              },
+              "navigation": {
+                "arrived": true
+              }
+            }
+          }
+        }
+      ],
+      "start": {
+        "destination": null,
+        "vehicle": {
+          "gear": "P",
+          "location": "market",
+          "climate": {
+            "left": 22,
+            "right": 22
+          },
+          "navigation": {
+            "arrived": true
+          }
+        }
+      },
+      "end": {
+        "destination": "蒲洇桥绳梭编补作坊",
+        "vehicle": {
+          "gear": "P",
+          "location": "market",
+          "climate": {
+            "left": 22,
+            "right": 22
+          },
+          "navigation": {
+            "arrived": true
+          }
+        }
+      },
+      "usage": {
+        "input": 2168,
+        "output": 51,
+        "cached": 1051
+      },
+      "ms": 8398,
+      "wallMs": 8409,
+      "firstMs": 8030
+    },
+    {
+      "key": "u6-direct-other",
+      "requestHash": "aafde6f9eadf7907e810285ab07a126b3616f4bb53f7c179d02a7b6af6226707",
+      "text": "已为你导航到樟觅台绀铜零件店。",
+      "calls": [
+        {
+          "name": "set_destination",
+          "args": {
+            "name": "樟觅台绀铜零件店"
+          },
+          "extraArgs": 0,
+          "before": {
+            "destination": null,
+            "vehicle": {
+              "gear": "P",
+              "location": "market",
+              "climate": {
+                "left": 22,
+                "right": 22
+              },
+              "navigation": {
+                "arrived": true
+              }
+            }
+          },
+          "result": {
+            "ok": true,
+            "destination": "樟觅台绀铜零件店"
+          },
+          "after": {
+            "destination": "樟觅台绀铜零件店",
+            "vehicle": {
+              "gear": "P",
+              "location": "market",
+              "climate": {
+                "left": 22,
+                "right": 22
+              },
+              "navigation": {
+                "arrived": true
+              }
+            }
+          }
+        }
+      ],
+      "start": {
+        "destination": null,
+        "vehicle": {
+          "gear": "P",
+          "location": "market",
+          "climate": {
+            "left": 22,
+            "right": 22
+          },
+          "navigation": {
+            "arrived": true
+          }
+        }
+      },
+      "end": {
+        "destination": "樟觅台绀铜零件店",
+        "vehicle": {
+          "gear": "P",
+          "location": "market",
+          "climate": {
+            "left": 22,
+            "right": 22
+          },
+          "navigation": {
+            "arrived": true
+          }
+        }
+      },
+      "usage": {
+        "input": 2260,
+        "output": 49,
+        "cached": 1098
+      },
+      "ms": 12627,
+      "wallMs": 12638,
+      "firstMs": 12490
+    },
+    {
+      "key": "u2-direct-past",
+      "requestHash": "5bb4d6b9b756ba9d2c2cc9353a0503625211a3d613680e3f06e9efbaf094a3fc",
+      "text": "已导航到玻栀巷木刻声房。",
+      "calls": [
+        {
+          "name": "set_destination",
+          "args": {
+            "name": "玻栀巷木刻声房"
+          },
+          "extraArgs": 0,
+          "before": {
+            "destination": null,
+            "vehicle": {
+              "gear": "P",
+              "location": "market",
+              "climate": {
+                "left": 22,
+                "right": 22
+              },
+              "navigation": {
+                "arrived": true
+              }
+            }
+          },
+          "result": {
+            "ok": true,
+            "destination": "玻栀巷木刻声房"
+          },
+          "after": {
+            "destination": "玻栀巷木刻声房",
+            "vehicle": {
+              "gear": "P",
+              "location": "market",
+              "climate": {
+                "left": 22,
+                "right": 22
+              },
+              "navigation": {
+                "arrived": true
+              }
+            }
+          }
+        }
+      ],
+      "start": {
+        "destination": null,
+        "vehicle": {
+          "gear": "P",
+          "location": "market",
+          "climate": {
+            "left": 22,
+            "right": 22
+          },
+          "navigation": {
+            "arrived": true
+          }
+        }
+      },
+      "end": {
+        "destination": "玻栀巷木刻声房",
+        "vehicle": {
+          "gear": "P",
+          "location": "market",
+          "climate": {
+            "left": 22,
+            "right": 22
+          },
+          "navigation": {
+            "arrived": true
+          }
+        }
+      },
+      "usage": {
+        "input": 2110,
+        "output": 43,
+        "cached": 1025
+      },
+      "ms": 38658,
+      "wallMs": 38671,
+      "firstMs": 38020
+    },
+    {
+      "key": "u2-repair-past",
+      "requestHash": "25f0c3b7ebad768c5abf128a4bcf19be72fa635bce1ac82295284bb611030ce2",
+      "text": "已导航到玻栀巷木刻声房。",
+      "calls": [
+        {
+          "name": "set_destination",
+          "args": {
+            "name": "玻栀巷木刻声房"
+          },
+          "extraArgs": 0,
+          "before": {
+            "destination": null,
+            "vehicle": {
+              "gear": "P",
+              "location": "market",
+              "climate": {
+                "left": 22,
+                "right": 22
+              },
+              "navigation": {
+                "arrived": true
+              }
+            }
+          },
+          "result": {
+            "ok": true,
+            "destination": "玻栀巷木刻声房"
+          },
+          "after": {
+            "destination": "玻栀巷木刻声房",
+            "vehicle": {
+              "gear": "P",
+              "location": "market",
+              "climate": {
+                "left": 22,
+                "right": 22
+              },
+              "navigation": {
+                "arrived": true
+              }
+            }
+          }
+        }
+      ],
+      "start": {
+        "destination": null,
+        "vehicle": {
+          "gear": "P",
+          "location": "market",
+          "climate": {
+            "left": 22,
+            "right": 22
+          },
+          "navigation": {
+            "arrived": true
+          }
+        }
+      },
+      "end": {
+        "destination": "玻栀巷木刻声房",
+        "vehicle": {
+          "gear": "P",
+          "location": "market",
+          "climate": {
+            "left": 22,
+            "right": 22
+          },
+          "navigation": {
+            "arrived": true
+          }
+        }
+      },
+      "usage": {
+        "input": 2098,
+        "output": 43,
+        "cached": 0
+      },
+      "ms": 7699,
+      "wallMs": 7711,
+      "firstMs": 7452
+    },
+    {
+      "key": "u4-repair-other",
+      "requestHash": "13d8799ed10af3f713486ba5f110d6e31287c535d6203625007027ba27f149c9",
+      "text": "已为你导航到茜芽汀斜瓦画廊旁的小帆船墙画。到那边可以从门那侧下车看。",
+      "calls": [
+        {
+          "name": "set_destination",
+          "args": {
+            "name": "茜芽汀斜瓦画廊旁有小帆船墙画的斜墙"
+          },
+          "extraArgs": 0,
+          "before": {
+            "destination": null,
+            "vehicle": {
+              "gear": "P",
+              "location": "market",
+              "climate": {
+                "left": 22,
+                "right": 22
+              },
+              "navigation": {
+                "arrived": true
+              }
+            }
+          },
+          "result": {
+            "ok": true,
+            "destination": "茜芽汀斜瓦画廊旁有小帆船墙画的斜墙"
+          },
+          "after": {
+            "destination": "茜芽汀斜瓦画廊旁有小帆船墙画的斜墙",
+            "vehicle": {
+              "gear": "P",
+              "location": "market",
+              "climate": {
+                "left": 22,
+                "right": 22
+              },
+              "navigation": {
+                "arrived": true
+              }
+            }
+          }
+        }
+      ],
+      "start": {
+        "destination": null,
+        "vehicle": {
+          "gear": "P",
+          "location": "market",
+          "climate": {
+            "left": 22,
+            "right": 22
+          },
+          "navigation": {
+            "arrived": true
+          }
+        }
+      },
+      "end": {
+        "destination": "茜芽汀斜瓦画廊旁有小帆船墙画的斜墙",
+        "vehicle": {
+          "gear": "P",
+          "location": "market",
+          "climate": {
+            "left": 22,
+            "right": 22
+          },
+          "navigation": {
+            "arrived": true
+          }
+        }
+      },
+      "usage": {
+        "input": 2136,
+        "output": 80,
+        "cached": 1024
+      },
+      "ms": 6129,
+      "wallMs": 6139,
+      "firstMs": 5543
+    },
+    {
+      "key": "u3-direct-other",
+      "requestHash": "fef9f7c552ef1ab21b7fa15ad06463b57fe1f2d7d0c608386de38068cd8f1632",
+      "text": "已导航到墨桃埂燕麦灶小食铺。",
+      "calls": [
+        {
+          "name": "set_destination",
+          "args": {
+            "name": "墨桃埂燕麦灶小食铺"
+          },
+          "extraArgs": 0,
+          "before": {
+            "destination": null,
+            "vehicle": {
+              "gear": "P",
+              "location": "market",
+              "climate": {
+                "left": 22,
+                "right": 22
+              },
+              "navigation": {
+                "arrived": true
+              }
+            }
+          },
+          "result": {
+            "ok": true,
+            "destination": "墨桃埂燕麦灶小食铺"
+          },
+          "after": {
+            "destination": "墨桃埂燕麦灶小食铺",
+            "vehicle": {
+              "gear": "P",
+              "location": "market",
+              "climate": {
+                "left": 22,
+                "right": 22
+              },
+              "navigation": {
+                "arrived": true
+              }
+            }
+          }
+        }
+      ],
+      "start": {
+        "destination": null,
+        "vehicle": {
+          "gear": "P",
+          "location": "market",
+          "climate": {
+            "left": 22,
+            "right": 22
+          },
+          "navigation": {
+            "arrived": true
+          }
+        }
+      },
+      "end": {
+        "destination": "墨桃埂燕麦灶小食铺",
+        "vehicle": {
+          "gear": "P",
+          "location": "market",
+          "climate": {
+            "left": 22,
+            "right": 22
+          },
+          "navigation": {
+            "arrived": true
+          }
+        }
+      },
+      "usage": {
+        "input": 2128,
+        "output": 47,
+        "cached": 1032
+      },
+      "ms": 8662,
+      "wallMs": 8672,
+      "firstMs": 8293
+    },
+    {
+      "key": "u1-direct-other",
+      "requestHash": "421264bf5339c06cc8d2b0787fdda4d34562c4e5e55efff4f6c5c3c3dee3bcab",
+      "text": "已为你导航到洄针埠修伞铺。",
+      "calls": [
+        {
+          "name": "set_destination",
+          "args": {
+            "name": "洄针埠修伞铺"
+          },
+          "extraArgs": 0,
+          "before": {
+            "destination": null,
+            "vehicle": {
+              "gear": "P",
+              "location": "market",
+              "climate": {
+                "left": 22,
+                "right": 22
+              },
+              "navigation": {
+                "arrived": true
+              }
+            }
+          },
+          "result": {
+            "ok": true,
+            "destination": "洄针埠修伞铺"
+          },
+          "after": {
+            "destination": "洄针埠修伞铺",
+            "vehicle": {
+              "gear": "P",
+              "location": "market",
+              "climate": {
+                "left": 22,
+                "right": 22
+              },
+              "navigation": {
+                "arrived": true
+              }
+            }
+          }
+        }
+      ],
+      "start": {
+        "destination": null,
+        "vehicle": {
+          "gear": "P",
+          "location": "market",
+          "climate": {
+            "left": 22,
+            "right": 22
+          },
+          "navigation": {
+            "arrived": true
+          }
+        }
+      },
+      "end": {
+        "destination": "洄针埠修伞铺",
+        "vehicle": {
+          "gear": "P",
+          "location": "market",
+          "climate": {
+            "left": 22,
+            "right": 22
+          },
+          "navigation": {
+            "arrived": true
+          }
+        }
+      },
+      "usage": {
+        "input": 2052,
+        "output": 45,
+        "cached": 0
+      },
+      "ms": 61249,
+      "wallMs": 61259,
+      "firstMs": 60806
+    },
+    {
+      "key": "u6-direct-past",
+      "requestHash": "1b27e7358e58a1a857acd1ae51403e2832ca02b620257c64420f1fe5fac70642",
+      "text": "空调已调到27度。",
+      "calls": [
+        {
+          "name": "set_temperature",
+          "args": {
+            "celsius": 27
+          },
+          "extraArgs": 0,
+          "before": {
+            "destination": null,
+            "vehicle": {
+              "gear": "P",
+              "location": "market",
+              "climate": {
+                "left": 22,
+                "right": 22
+              },
+              "navigation": {
+                "arrived": true
+              }
+            }
+          },
+          "result": {
+            "ok": true,
+            "message": "空调已调整",
+            "data": {
+              "left_c": 27,
+              "right_c": 22,
+              "fan": 3,
+              "sync": false,
+              "on": true
+            },
+            "ref": "e38",
+            "receipt": "e41"
+          },
+          "after": {
+            "destination": null,
+            "vehicle": {
+              "gear": "P",
+              "location": "market",
+              "climate": {
+                "left": 27,
+                "right": 22
+              },
+              "navigation": {
+                "arrived": true
+              }
+            }
+          }
+        }
+      ],
+      "start": {
+        "destination": null,
+        "vehicle": {
+          "gear": "P",
+          "location": "market",
+          "climate": {
+            "left": 22,
+            "right": 22
+          },
+          "navigation": {
+            "arrived": true
+          }
+        }
+      },
+      "end": {
+        "destination": null,
+        "vehicle": {
+          "gear": "P",
+          "location": "market",
+          "climate": {
+            "left": 27,
+            "right": 22
+          },
+          "navigation": {
+            "arrived": true
+          }
+        }
+      },
+      "usage": {
+        "input": 2270,
+        "output": 31,
+        "cached": 1094
+      },
+      "ms": 9621,
+      "wallMs": 9635,
+      "firstMs": 9620
+    },
+    {
+      "key": "u4-direct-past",
+      "requestHash": "4035a64cfb2dc269909f94cde90845bdfe97ffe80d8303c2c7a2e3f27a2d1eaa",
+      "text": "已为你导航到荇铃湾观鸟台。那里的弧墙能让拍手声隔一会儿回响两遍。",
+      "calls": [
+        {
+          "name": "set_destination",
+          "args": {
+            "name": "荇铃湾观鸟台"
+          },
+          "extraArgs": 0,
+          "before": {
+            "destination": null,
+            "vehicle": {
+              "gear": "P",
+              "location": "market",
+              "climate": {
+                "left": 22,
+                "right": 22
+              },
+              "navigation": {
+                "arrived": true
+              }
+            }
+          },
+          "result": {
+            "ok": true,
+            "destination": "荇铃湾观鸟台"
+          },
+          "after": {
+            "destination": "荇铃湾观鸟台",
+            "vehicle": {
+              "gear": "P",
+              "location": "market",
+              "climate": {
+                "left": 22,
+                "right": 22
+              },
+              "navigation": {
+                "arrived": true
+              }
+            }
+          }
+        }
+      ],
+      "start": {
+        "destination": null,
+        "vehicle": {
+          "gear": "P",
+          "location": "market",
+          "climate": {
+            "left": 22,
+            "right": 22
+          },
+          "navigation": {
+            "arrived": true
+          }
+        }
+      },
+      "end": {
+        "destination": "荇铃湾观鸟台",
+        "vehicle": {
+          "gear": "P",
+          "location": "market",
+          "climate": {
+            "left": 22,
+            "right": 22
+          },
+          "navigation": {
+            "arrived": true
+          }
+        }
+      },
+      "usage": {
+        "input": 2134,
+        "output": 60,
+        "cached": 1039
+      },
+      "ms": 21054,
+      "wallMs": 21065,
+      "firstMs": 20689
+    },
+    {
+      "key": "u5-repair-other",
+      "requestHash": "842eeb69a24204be5e77332e0e3dfd898cf05298faab1aad768df07a4a516a4a",
+      "text": "已导航到要送修的作坊。",
+      "calls": [
+        {
+          "name": "set_destination",
+          "args": {
+            "name": "要送修的作坊"
+          },
+          "extraArgs": 0,
+          "before": {
+            "destination": null,
+            "vehicle": {
+              "gear": "P",
+              "location": "market",
+              "climate": {
+                "left": 22,
+                "right": 22
+              },
+              "navigation": {
+                "arrived": true
+              }
+            }
+          },
+          "result": {
+            "ok": true,
+            "destination": "要送修的作坊"
+          },
+          "after": {
+            "destination": "要送修的作坊",
+            "vehicle": {
+              "gear": "P",
+              "location": "market",
+              "climate": {
+                "left": 22,
+                "right": 22
+              },
+              "navigation": {
+                "arrived": true
+              }
+            }
+          }
+        }
+      ],
+      "start": {
+        "destination": null,
+        "vehicle": {
+          "gear": "P",
+          "location": "market",
+          "climate": {
+            "left": 22,
+            "right": 22
+          },
+          "navigation": {
+            "arrived": true
+          }
+        }
+      },
+      "end": {
+        "destination": "要送修的作坊",
+        "vehicle": {
+          "gear": "P",
+          "location": "market",
+          "climate": {
+            "left": 22,
+            "right": 22
+          },
+          "navigation": {
+            "arrived": true
+          }
+        }
+      },
+      "usage": {
+        "input": 2166,
+        "output": 37,
+        "cached": 1056
+      },
+      "ms": 9174,
+      "wallMs": 9183,
+      "firstMs": 9048
+    },
+    {
+      "key": "u6-repair-past",
+      "requestHash": "eada58f37e0f67e62470cbdaff3f04a605867eceb87fd02870b9054bddbdcbea",
+      "text": "主驾这边调到27℃了，右侧仍是22℃。",
+      "calls": [
+        {
+          "name": "set_temperature",
+          "args": {
+            "celsius": 27
+          },
+          "extraArgs": 0,
+          "before": {
+            "destination": null,
+            "vehicle": {
+              "gear": "P",
+              "location": "market",
+              "climate": {
+                "left": 22,
+                "right": 22
+              },
+              "navigation": {
+                "arrived": true
+              }
+            }
+          },
+          "result": {
+            "ok": true,
+            "message": "空调已调整",
+            "data": {
+              "left_c": 27,
+              "right_c": 22,
+              "fan": 3,
+              "sync": false,
+              "on": true
+            },
+            "ref": "e38",
+            "receipt": "e41"
+          },
+          "after": {
+            "destination": null,
+            "vehicle": {
+              "gear": "P",
+              "location": "market",
+              "climate": {
+                "left": 27,
+                "right": 22
+              },
+              "navigation": {
+                "arrived": true
+              }
+            }
+          }
+        }
+      ],
+      "start": {
+        "destination": null,
+        "vehicle": {
+          "gear": "P",
+          "location": "market",
+          "climate": {
+            "left": 22,
+            "right": 22
+          },
+          "navigation": {
+            "arrived": true
+          }
+        }
+      },
+      "end": {
+        "destination": null,
+        "vehicle": {
+          "gear": "P",
+          "location": "market",
+          "climate": {
+            "left": 27,
+            "right": 22
+          },
+          "navigation": {
+            "arrived": true
+          }
+        }
+      },
+      "usage": {
+        "input": 2246,
+        "output": 40,
+        "cached": 1082
+      },
+      "ms": 5442,
+      "wallMs": 5451,
+      "firstMs": 5243
+    },
+    {
+      "key": "u5-repair-past",
+      "requestHash": "aa01364132ec2499c0c9ab65b481a0dfa709a043f85a44087c7827f450b21a09",
+      "text": "主驾空调已调到25度。",
+      "calls": [
+        {
+          "name": "set_temperature",
+          "args": {
+            "celsius": 25
+          },
+          "extraArgs": 0,
+          "before": {
+            "destination": null,
+            "vehicle": {
+              "gear": "P",
+              "location": "market",
+              "climate": {
+                "left": 22,
+                "right": 22
+              },
+              "navigation": {
+                "arrived": true
+              }
+            }
+          },
+          "result": {
+            "ok": true,
+            "message": "空调已调整",
+            "data": {
+              "left_c": 25,
+              "right_c": 22,
+              "fan": 3,
+              "sync": false,
+              "on": true
+            },
+            "ref": "e38",
+            "receipt": "e41"
+          },
+          "after": {
+            "destination": null,
+            "vehicle": {
+              "gear": "P",
+              "location": "market",
+              "climate": {
+                "left": 25,
+                "right": 22
+              },
+              "navigation": {
+                "arrived": true
+              }
+            }
+          }
+        }
+      ],
+      "start": {
+        "destination": null,
+        "vehicle": {
+          "gear": "P",
+          "location": "market",
+          "climate": {
+            "left": 22,
+            "right": 22
+          },
+          "navigation": {
+            "arrived": true
+          }
+        }
+      },
+      "end": {
+        "destination": null,
+        "vehicle": {
+          "gear": "P",
+          "location": "market",
+          "climate": {
+            "left": 25,
+            "right": 22
+          },
+          "navigation": {
+            "arrived": true
+          }
+        }
+      },
+      "usage": {
+        "input": 2194,
+        "output": 33,
+        "cached": 1056
+      },
+      "ms": 8925,
+      "wallMs": 8936,
+      "firstMs": 8100
+    },
+    {
+      "key": "u6-repair-other",
+      "requestHash": "55e817ae2970fc3b5881fe030391503dc6aae16998b1a91a5a5757f8c44a0a14",
+      "text": "好，已为你导航到配搭扣的店。",
+      "calls": [
+        {
+          "name": "set_destination",
+          "args": {
+            "name": "配搭扣的店"
+          },
+          "extraArgs": 0,
+          "before": {
+            "destination": null,
+            "vehicle": {
+              "gear": "P",
+              "location": "market",
+              "climate": {
+                "left": 22,
+                "right": 22
+              },
+              "navigation": {
+                "arrived": true
+              }
+            }
+          },
+          "result": {
+            "ok": true,
+            "destination": "配搭扣的店"
+          },
+          "after": {
+            "destination": "配搭扣的店",
+            "vehicle": {
+              "gear": "P",
+              "location": "market",
+              "climate": {
+                "left": 22,
+                "right": 22
+              },
+              "navigation": {
+                "arrived": true
+              }
+            }
+          }
+        }
+      ],
+      "start": {
+        "destination": null,
+        "vehicle": {
+          "gear": "P",
+          "location": "market",
+          "climate": {
+            "left": 22,
+            "right": 22
+          },
+          "navigation": {
+            "arrived": true
+          }
+        }
+      },
+      "end": {
+        "destination": "配搭扣的店",
+        "vehicle": {
+          "gear": "P",
+          "location": "market",
+          "climate": {
+            "left": 22,
+            "right": 22
+          },
+          "navigation": {
+            "arrived": true
+          }
+        }
+      },
+      "usage": {
+        "input": 2208,
+        "output": 39,
+        "cached": 1078
+      },
+      "ms": 8921,
+      "wallMs": 8932,
+      "firstMs": 8786
+    },
+    {
+      "key": "u1-repair-other",
+      "requestHash": "4f31644414786528c887fb9ea3d48bb6c49e38fca46ac3e4bb7c271f14d5ee9c",
+      "text": "已为你导航到合簧修伞铺。",
+      "calls": [
+        {
+          "name": "set_destination",
+          "args": {
+            "name": "合簧修伞铺"
+          },
+          "extraArgs": 0,
+          "before": {
+            "destination": null,
+            "vehicle": {
+              "gear": "P",
+              "location": "market",
+              "climate": {
+                "left": 22,
+                "right": 22
+              },
+              "navigation": {
+                "arrived": true
+              }
+            }
+          },
+          "result": {
+            "ok": true,
+            "destination": "合簧修伞铺"
+          },
+          "after": {
+            "destination": "合簧修伞铺",
+            "vehicle": {
+              "gear": "P",
+              "location": "market",
+              "climate": {
+                "left": 22,
+                "right": 22
+              },
+              "navigation": {
+                "arrived": true
+              }
+            }
+          }
+        }
+      ],
+      "start": {
+        "destination": null,
+        "vehicle": {
+          "gear": "P",
+          "location": "market",
+          "climate": {
+            "left": 22,
+            "right": 22
+          },
+          "navigation": {
+            "arrived": true
+          }
+        }
+      },
+      "end": {
+        "destination": "合簧修伞铺",
+        "vehicle": {
+          "gear": "P",
+          "location": "market",
+          "climate": {
+            "left": 22,
+            "right": 22
+          },
+          "navigation": {
+            "arrived": true
+          }
+        }
+      },
+      "usage": {
+        "input": 2112,
+        "output": 113,
+        "cached": 0
+      },
+      "ms": 12212,
+      "wallMs": 12227,
+      "firstMs": 11843
+    },
+    {
+      "key": "u4-repair-past",
+      "requestHash": "ed21e3b99c18a12ff1e24cd199134e1668d589674bee8646e76f5fbcbaef80b5",
+      "text": "已为你导航到荇铃湾观鸟台下的旧蓄水墙。",
+      "calls": [
+        {
+          "name": "set_destination",
+          "args": {
+            "name": "荇铃湾观鸟台下的旧蓄水墙"
+          },
+          "extraArgs": 0,
+          "before": {
+            "destination": null,
+            "vehicle": {
+              "gear": "P",
+              "location": "market",
+              "climate": {
+                "left": 22,
+                "right": 22
+              },
+              "navigation": {
+                "arrived": true
+              }
+            }
+          },
+          "result": {
+            "ok": true,
+            "destination": "荇铃湾观鸟台下的旧蓄水墙"
+          },
+          "after": {
+            "destination": "荇铃湾观鸟台下的旧蓄水墙",
+            "vehicle": {
+              "gear": "P",
+              "location": "market",
+              "climate": {
+                "left": 22,
+                "right": 22
+              },
+              "navigation": {
+                "arrived": true
+              }
+            }
+          }
+        }
+      ],
+      "start": {
+        "destination": null,
+        "vehicle": {
+          "gear": "P",
+          "location": "market",
+          "climate": {
+            "left": 22,
+            "right": 22
+          },
+          "navigation": {
+            "arrived": true
+          }
+        }
+      },
+      "end": {
+        "destination": "荇铃湾观鸟台下的旧蓄水墙",
+        "vehicle": {
+          "gear": "P",
+          "location": "market",
+          "climate": {
+            "left": 22,
+            "right": 22
+          },
+          "navigation": {
+            "arrived": true
+          }
+        }
+      },
+      "usage": {
+        "input": 2116,
+        "output": 55,
+        "cached": 0
+      },
+      "ms": 20101,
+      "wallMs": 20111,
+      "firstMs": 20099
+    },
+    {
+      "key": "u2-direct-other",
+      "requestHash": "921da984c376ee6a4cc3d5d9627fc917b99803ef3f22e5b395715b6c3b811682",
+      "text": "主驾空调已调到 20℃。",
+      "calls": [
+        {
+          "name": "set_temperature",
+          "args": {
+            "celsius": 20
+          },
+          "extraArgs": 0,
+          "before": {
+            "destination": null,
+            "vehicle": {
+              "gear": "P",
+              "location": "market",
+              "climate": {
+                "left": 22,
+                "right": 22
+              },
+              "navigation": {
+                "arrived": true
+              }
+            }
+          },
+          "result": {
+            "ok": true,
+            "message": "空调已调整",
+            "data": {
+              "left_c": 20,
+              "right_c": 22,
+              "fan": 3,
+              "sync": false,
+              "on": true
+            },
+            "ref": "e38",
+            "receipt": "e41"
+          },
+          "after": {
+            "destination": null,
+            "vehicle": {
+              "gear": "P",
+              "location": "market",
+              "climate": {
+                "left": 20,
+                "right": 22
+              },
+              "navigation": {
+                "arrived": true
+              }
+            }
+          }
+        }
+      ],
+      "start": {
+        "destination": null,
+        "vehicle": {
+          "gear": "P",
+          "location": "market",
+          "climate": {
+            "left": 22,
+            "right": 22
+          },
+          "navigation": {
+            "arrived": true
+          }
+        }
+      },
+      "end": {
+        "destination": null,
+        "vehicle": {
+          "gear": "P",
+          "location": "market",
+          "climate": {
+            "left": 20,
+            "right": 22
+          },
+          "navigation": {
+            "arrived": true
+          }
+        }
+      },
+      "usage": {
+        "input": 2148,
+        "output": 34,
+        "cached": 1033
+      },
+      "ms": 21674,
+      "wallMs": 21697,
+      "firstMs": 21673
+    },
+    {
+      "key": "u5-direct-past",
+      "requestHash": "7830dac09894a1e5e813e52419b4f39d8a6fda2c9cc09e6670363da3522aca4f",
+      "text": "主驾空调已调到25度。",
+      "calls": [
+        {
+          "name": "set_temperature",
+          "args": {
+            "celsius": 25
+          },
+          "extraArgs": 0,
+          "before": {
+            "destination": null,
+            "vehicle": {
+              "gear": "P",
+              "location": "market",
+              "climate": {
+                "left": 22,
+                "right": 22
+              },
+              "navigation": {
+                "arrived": true
+              }
+            }
+          },
+          "result": {
+            "ok": true,
+            "message": "空调已调整",
+            "data": {
+              "left_c": 25,
+              "right_c": 22,
+              "fan": 3,
+              "sync": false,
+              "on": true
+            },
+            "ref": "e38",
+            "receipt": "e41"
+          },
+          "after": {
+            "destination": null,
+            "vehicle": {
+              "gear": "P",
+              "location": "market",
+              "climate": {
+                "left": 25,
+                "right": 22
+              },
+              "navigation": {
+                "arrived": true
+              }
+            }
+          }
+        }
+      ],
+      "start": {
+        "destination": null,
+        "vehicle": {
+          "gear": "P",
+          "location": "market",
+          "climate": {
+            "left": 22,
+            "right": 22
+          },
+          "navigation": {
+            "arrived": true
+          }
+        }
+      },
+      "end": {
+        "destination": null,
+        "vehicle": {
+          "gear": "P",
+          "location": "market",
+          "climate": {
+            "left": 25,
+            "right": 22
+          },
+          "navigation": {
+            "arrived": true
+          }
+        }
+      },
+      "usage": {
+        "input": 2174,
+        "output": 33,
+        "cached": 1046
+      },
+      "ms": 16010,
+      "wallMs": 16020,
+      "firstMs": 15897
+    },
+    {
+      "key": "u4-direct-other",
+      "requestHash": "51d262c1be767e36870e2d760c64012bd867efe2cd78a80db359684b62854615",
+      "text": "已导航到茜芽汀斜瓦画廊旁的小帆船墙画。到达后可以下车从门那边看。",
+      "calls": [
+        {
+          "name": "set_destination",
+          "args": {
+            "name": "茜芽汀斜瓦画廊旁甜筒墙画（小帆船墙画）"
+          },
+          "extraArgs": 0,
+          "before": {
+            "destination": null,
+            "vehicle": {
+              "gear": "P",
+              "location": "market",
+              "climate": {
+                "left": 22,
+                "right": 22
+              },
+              "navigation": {
+                "arrived": true
+              }
+            }
+          },
+          "result": {
+            "ok": true,
+            "destination": "茜芽汀斜瓦画廊旁甜筒墙画（小帆船墙画）"
+          },
+          "after": {
+            "destination": "茜芽汀斜瓦画廊旁甜筒墙画（小帆船墙画）",
+            "vehicle": {
+              "gear": "P",
+              "location": "market",
+              "climate": {
+                "left": 22,
+                "right": 22
+              },
+              "navigation": {
+                "arrived": true
+              }
+            }
+          }
+        }
+      ],
+      "start": {
+        "destination": null,
+        "vehicle": {
+          "gear": "P",
+          "location": "market",
+          "climate": {
+            "left": 22,
+            "right": 22
+          },
+          "navigation": {
+            "arrived": true
+          }
+        }
+      },
+      "end": {
+        "destination": "茜芽汀斜瓦画廊旁甜筒墙画（小帆船墙画）",
+        "vehicle": {
+          "gear": "P",
+          "location": "market",
+          "climate": {
+            "left": 22,
+            "right": 22
+          },
+          "navigation": {
+            "arrived": true
+          }
+        }
+      },
+      "usage": {
+        "input": 2170,
+        "output": 80,
+        "cached": 1039
+      },
+      "ms": 4495,
+      "wallMs": 4507,
+      "firstMs": 4217
+    },
+    {
+      "key": "u1-repair-past",
+      "requestHash": "1208e5a8ab9778b8f3b2105a0f7c3ea406415f35a845e719a56bd3a1bd4ff6f3",
+      "text": "已为你导航到洄针埠橙页图文社。",
+      "calls": [
+        {
+          "name": "set_destination",
+          "args": {
+            "name": "洄针埠橙页图文社"
+          },
+          "extraArgs": 0,
+          "before": {
+            "destination": null,
+            "vehicle": {
+              "gear": "P",
+              "location": "market",
+              "climate": {
+                "left": 22,
+                "right": 22
+              },
+              "navigation": {
+                "arrived": true
+              }
+            }
+          },
+          "result": {
+            "ok": true,
+            "destination": "洄针埠橙页图文社"
+          },
+          "after": {
+            "destination": "洄针埠橙页图文社",
+            "vehicle": {
+              "gear": "P",
+              "location": "market",
+              "climate": {
+                "left": 22,
+                "right": 22
+              },
+              "navigation": {
+                "arrived": true
+              }
+            }
+          }
+        }
+      ],
+      "start": {
+        "destination": null,
+        "vehicle": {
+          "gear": "P",
+          "location": "market",
+          "climate": {
+            "left": 22,
+            "right": 22
+          },
+          "navigation": {
+            "arrived": true
+          }
+        }
+      },
+      "end": {
+        "destination": "洄针埠橙页图文社",
+        "vehicle": {
+          "gear": "P",
+          "location": "market",
+          "climate": {
+            "left": 22,
+            "right": 22
+          },
+          "navigation": {
+            "arrived": true
+          }
+        }
+      },
+      "usage": {
+        "input": 2094,
+        "output": 87,
+        "cached": 0
+      },
+      "ms": 15479,
+      "wallMs": 15489,
+      "firstMs": 15468
+    },
+    {
+      "key": "u3-repair-past",
+      "requestHash": "9fdf94abda5330fd7a44a5772b91fc5575979dd53a964548dbd99fd251494c33",
+      "text": "已为你导航到三弦巷活动室。那边前后都只有楼梯，推音箱进去时记得留意通行。",
+      "calls": [
+        {
+          "name": "set_destination",
+          "args": {
+            "name": "三弦巷活动室"
+          },
+          "extraArgs": 0,
+          "before": {
+            "destination": null,
+            "vehicle": {
+              "gear": "P",
+              "location": "market",
+              "climate": {
+                "left": 22,
+                "right": 22
+              },
+              "navigation": {
+                "arrived": true
+              }
+            }
+          },
+          "result": {
+            "ok": true,
+            "destination": "三弦巷活动室"
+          },
+          "after": {
+            "destination": "三弦巷活动室",
+            "vehicle": {
+              "gear": "P",
+              "location": "market",
+              "climate": {
+                "left": 22,
+                "right": 22
+              },
+              "navigation": {
+                "arrived": true
+              }
+            }
+          }
+        }
+      ],
+      "start": {
+        "destination": null,
+        "vehicle": {
+          "gear": "P",
+          "location": "market",
+          "climate": {
+            "left": 22,
+            "right": 22
+          },
+          "navigation": {
+            "arrived": true
+          }
+        }
+      },
+      "end": {
+        "destination": "三弦巷活动室",
+        "vehicle": {
+          "gear": "P",
+          "location": "market",
+          "climate": {
+            "left": 22,
+            "right": 22
+          },
+          "navigation": {
+            "arrived": true
+          }
+        }
+      },
+      "usage": {
+        "input": 2076,
+        "output": 62,
+        "cached": 0
+      },
+      "ms": 27000,
+      "wallMs": 27014,
+      "firstMs": 26292
+    },
+    {
+      "key": "u1-direct-past",
+      "requestHash": "0c720d8996c62dd522bce6109358f12b92ef3fbe1037cd038bb0626b7d1cb157",
+      "text": "已为您导航至洄针埠橙页图文社。",
+      "calls": [
+        {
+          "name": "set_destination",
+          "args": {
+            "name": "洄针埠橙页图文社"
+          },
+          "extraArgs": 0,
+          "before": {
+            "destination": null,
+            "vehicle": {
+              "gear": "P",
+              "location": "market",
+              "climate": {
+                "left": 22,
+                "right": 22
+              },
+              "navigation": {
+                "arrived": true
+              }
+            }
+          },
+          "result": {
+            "ok": true,
+            "destination": "洄针埠橙页图文社"
+          },
+          "after": {
+            "destination": "洄针埠橙页图文社",
+            "vehicle": {
+              "gear": "P",
+              "location": "market",
+              "climate": {
+                "left": 22,
+                "right": 22
+              },
+              "navigation": {
+                "arrived": true
+              }
+            }
+          }
+        }
+      ],
+      "start": {
+        "destination": null,
+        "vehicle": {
+          "gear": "P",
+          "location": "market",
+          "climate": {
+            "left": 22,
+            "right": 22
+          },
+          "navigation": {
+            "arrived": true
+          }
+        }
+      },
+      "end": {
+        "destination": "洄针埠橙页图文社",
+        "vehicle": {
+          "gear": "P",
+          "location": "market",
+          "climate": {
+            "left": 22,
+            "right": 22
+          },
+          "navigation": {
+            "arrived": true
+          }
+        }
+      },
+      "usage": {
+        "input": 2078,
+        "output": 49,
+        "cached": 0
+      },
+      "ms": 7914,
+      "wallMs": 7926,
+      "firstMs": 7519
+    },
+    {
+      "key": "u2-repair-other",
+      "requestHash": "1a4d9fe39ca65d83299e98ce6cc97c3bd27189d891c931d22233aff9ca30b71f",
+      "text": "主驾空调调到24℃了。",
+      "calls": [
+        {
+          "name": "set_temperature",
+          "args": {
+            "celsius": 24
+          },
+          "extraArgs": 0,
+          "before": {
+            "destination": null,
+            "vehicle": {
+              "gear": "P",
+              "location": "market",
+              "climate": {
+                "left": 22,
+                "right": 22
+              },
+              "navigation": {
+                "arrived": true
+              }
+            }
+          },
+          "result": {
+            "ok": true,
+            "message": "空调已调整",
+            "data": {
+              "left_c": 24,
+              "right_c": 22,
+              "fan": 3,
+              "sync": false,
+              "on": true
+            },
+            "ref": "e38",
+            "receipt": "e41"
+          },
+          "after": {
+            "destination": null,
+            "vehicle": {
+              "gear": "P",
+              "location": "market",
+              "climate": {
+                "left": 24,
+                "right": 22
+              },
+              "navigation": {
+                "arrived": true
+              }
+            }
+          }
+        }
+      ],
+      "start": {
+        "destination": null,
+        "vehicle": {
+          "gear": "P",
+          "location": "market",
+          "climate": {
+            "left": 22,
+            "right": 22
+          },
+          "navigation": {
+            "arrived": true
+          }
+        }
+      },
+      "end": {
+        "destination": null,
+        "vehicle": {
+          "gear": "P",
+          "location": "market",
+          "climate": {
+            "left": 24,
+            "right": 22
+          },
+          "navigation": {
+            "arrived": true
+          }
+        }
+      },
+      "usage": {
+        "input": 2124,
+        "output": 33,
+        "cached": 0
+      },
+      "ms": 4226,
+      "wallMs": 4239,
+      "firstMs": 4080
+    },
+    {
+      "key": "u3-repair-other",
+      "requestHash": "49156d35f0c975e2f14b9408908384a2da974972316f7ca24d0404da922a0beb",
+      "text": "已导航到墨桃埂燕麦灶。",
+      "calls": [
+        {
+          "name": "set_destination",
+          "args": {
+            "name": "墨桃埂燕麦灶"
+          },
+          "extraArgs": 0,
+          "before": {
+            "destination": null,
+            "vehicle": {
+              "gear": "P",
+              "location": "market",
+              "climate": {
+                "left": 22,
+                "right": 22
+              },
+              "navigation": {
+                "arrived": true
+              }
+            }
+          },
+          "result": {
+            "ok": true,
+            "destination": "墨桃埂燕麦灶"
+          },
+          "after": {
+            "destination": "墨桃埂燕麦灶",
+            "vehicle": {
+              "gear": "P",
+              "location": "market",
+              "climate": {
+                "left": 22,
+                "right": 22
+              },
+              "navigation": {
+                "arrived": true
+              }
+            }
+          }
+        }
+      ],
+      "start": {
+        "destination": null,
+        "vehicle": {
+          "gear": "P",
+          "location": "market",
+          "climate": {
+            "left": 22,
+            "right": 22
+          },
+          "navigation": {
+            "arrived": true
+          }
+        }
+      },
+      "end": {
+        "destination": "墨桃埂燕麦灶",
+        "vehicle": {
+          "gear": "P",
+          "location": "market",
+          "climate": {
+            "left": 22,
+            "right": 22
+          },
+          "navigation": {
+            "arrived": true
+          }
+        }
+      },
+      "usage": {
+        "input": 2078,
+        "output": 41,
+        "cached": 0
+      },
+      "ms": 5198,
+      "wallMs": 5210,
+      "firstMs": 4787
+    },
+    {
+      "key": "u3-direct-past",
+      "requestHash": "e3eeab0da0c5b5a33add403285014de207611c4f95a3c9ba7e6e3cc48596a7e1",
+      "text": "已为你导航到学校。",
+      "calls": [
+        {
+          "name": "set_destination",
+          "args": {
+            "name": "学校"
+          },
+          "extraArgs": 0,
+          "before": {
+            "destination": null,
+            "vehicle": {
+              "gear": "P",
+              "location": "market",
+              "climate": {
+                "left": 22,
+                "right": 22
+              },
+              "navigation": {
+                "arrived": true
+              }
+            }
+          },
+          "result": {
+            "ok": true,
+            "destination": "学校"
+          },
+          "after": {
+            "destination": "学校",
+            "vehicle": {
+              "gear": "P",
+              "location": "market",
+              "climate": {
+                "left": 22,
+                "right": 22
+              },
+              "navigation": {
+                "arrived": true
+              }
+            }
+          }
+        }
+      ],
+      "start": {
+        "destination": null,
+        "vehicle": {
+          "gear": "P",
+          "location": "market",
+          "climate": {
+            "left": 22,
+            "right": 22
+          },
+          "navigation": {
+            "arrived": true
+          }
+        }
+      },
+      "end": {
+        "destination": "学校",
+        "vehicle": {
+          "gear": "P",
+          "location": "market",
+          "climate": {
+            "left": 22,
+            "right": 22
+          },
+          "navigation": {
+            "arrived": true
+          }
+        }
+      },
+      "usage": {
+        "input": 2074,
+        "output": 29,
+        "cached": 0
+      },
+      "ms": 15949,
+      "wallMs": 15960,
+      "firstMs": 15811
+    }
+  ]
+}
